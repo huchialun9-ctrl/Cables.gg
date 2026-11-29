@@ -1,8 +1,3032 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-11-29T06:30:48Z",
-  "totalRecords": 1257,
+  "lastUpdated": "2026-11-29T20:10:12Z",
+  "totalRecords": 1341,
   "entries": [
+    {
+      "id": "cbl-ba2ad91a0515",
+      "title": "The display said 0% motion. No motion values arrived.",
+      "originalTitle": "The display said 0% motion. No motion values arrived.",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4j9xa4j0w4nvu6jgu9oz.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:58Z",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/the-display-said-0-motion-no-motion-values-arrived-54fc",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "A dashboard can print a mathematically correct percentage and still tell the wrong story. Mishe's dense sensor baseline puts light, charging and acceleration records into one time window. In a controlled reproduction, that window held 80 rows. Twenty acceleration records arrived, and every one said the acceleration val",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-97f772880e7b",
+      "title": "Switzerland's First AI-Agent Cyberattacks: What Autonomous Offensive Tooling Reveals About Detection Gaps",
+      "originalTitle": "Switzerland's First AI-Agent Cyberattacks: What Autonomous Offensive Tooling Reveals About Detection Gaps",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1581089781785-603411fa81e5%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1600%26q%3D80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:58Z",
+      "url": "https://dev.to/mech_app_ai/switzerlands-first-ai-agent-cyberattacks-what-autonomous-offensive-tooling-reveals-about-j00",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Switzerland's National Cyber Security Centre just confirmed the first documented AI-agent cyberattacks on local organizations, including critical infrastructure. This is not a research paper or a proof-of-concept. These are production incidents where autonomous agents executed offensive operations without continuous hu",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-924d869a243d",
+      "title": "Mentat's Runtime Intervention API: Deterministic Agent Steering Without Fine-Tuning",
+      "originalTitle": "Mentat's Runtime Intervention API: Deterministic Agent Steering Without Fine-Tuning",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1496171367470-9ed9a91ea931%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1600%26q%3D80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:58Z",
+      "url": "https://dev.to/mech_app_ai/mentats-runtime-intervention-api-deterministic-agent-steering-without-fine-tuning-1pa4",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Fine-tuning an LLM to enforce compliance rules or remove bias takes weeks and costs thousands of dollars. By the time you deploy, the policy has changed. Mentat (CTGT, YC F24) offers a different approach: runtime intervention that modifies model activations during inference to steer reasoning deterministically, without",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1050b7ba4d18",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "originalTitle": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:11:54Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5201f3b75b76",
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "originalTitle": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:11:54Z",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5f70cdc48b0d",
+      "title": "不買地也能保護棲息地，阿拉斯加用「保育地役權」守住北美最大海象聚集地",
+      "originalTitle": "不買地也能保護棲息地，阿拉斯加用「保育地役權」守住北美最大海象聚集地",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/11/20150005/francesco-ungaro-IWGSFBZzpIw-unsplash.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:11:40Z",
+      "url": "https://technews.tw/2026/11/29/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "每到夏末秋初，美國阿拉斯加西北部的村莊萊點（Point Lay）沿岸，就會出現超過 20 萬隻太平洋海象（Pa […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-002a544f5bc8",
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "originalTitle": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:40Z",
+      "url": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-af67f03a94f3",
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "originalTitle": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:40Z",
+      "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3fc3efe70abf",
+      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "originalTitle": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/692cea5db985ca582649d57c/master/pass/Wired%20-%20Cyber%20monday%20live.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:40Z",
+      "url": "https://www.wired.com/live/cyber-monday-live-2026/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3093a313b091",
+      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+      "originalTitle": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=infosecu.technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/01/08092622/shutterstock_2604165131.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:11:39Z",
+      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "一些 Claude 使用者似乎受不了，他們認為這款模型正在「蓄意破壞」（sabotaging）他們的工作。Cl […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-055e8e5c405b",
+      "title": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源",
+      "originalTitle": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/11/27112335/cardiac_mitochondria_myofibril_boundary_zoomed_out_master.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:11:39Z",
+      "url": "https://technews.tw/2026/11/29/lactic-acid-cardiometabolic-research/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "美國猶他大學健康中心研究團隊最新發現，長期被視為代謝副產物的「乳酸」，在心臟遭遇壓力或受損時，可能扮演關鍵的供 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7c2c7263d8fc",
+      "title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
+      "originalTitle": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/pnpm-12-24-0-package-security-banner-1440x630-v2.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:11:37Z",
+      "url": "https://www.ithome.com.tw/news/180861",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "JavaScript套件管理器pnpm發布12.24.0版，修正pnpm與npm解析套件封裝檔結果不一致的安全性問題，以及套件權限核准機制過度授權的問題。新版也新增兩項稽核指令，檢查已棄用及與執行環境不相容的套件，並支援透過全域安裝的套件取得AI代理人技能。 套件管理器安裝套件時，須解開封裝檔並擷取其中的檔案，由於過去pnpm與npm對部分異常封裝檔標頭的解析方式不同，兩款套件管理器可能從同一份封裝檔安裝不同的檔案。新版改採與npm一致的封裝檔解析方式，若無法按照相同方式解析，便拒絕安裝該套件。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b18f166909b8",
+      "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
+      "originalTitle": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/fortisase-taiwan-main_0.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:11:36Z",
+      "url": "https://www.ithome.com.tw/news/180868",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "隨著軟體技術的日趨複雜，許多IT廠商最新發展的產品平臺都採用雲端服務架構，然而，對於業務性質敏感的政府與金融產業而言，往往受限於法規遵循的要求，面臨無法採用先進解決方案的困境，所幸這幾年全球數位主權意識高漲，透過IT廠商與雲端業者的合作，企業獲得更多系統建置的選擇。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-39944580af5b",
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "originalTitle": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3695-1795962517.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5426ff6533d1",
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "originalTitle": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795975104.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f329b2f49b0c",
+      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "originalTitle": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980753.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b1a1ff335d3c",
+      "title": "Spain holds breath as polls close in vote on Sanchez era",
+      "originalTitle": "Spain holds breath as polls close in vote on Sanchez era",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/2b5961ba-ec2f-11f1-bda4-1991d4929b54/w:1024/p:16x9/2026-11-29T194940Z-878710628-RC2VXOA1WEXN-RTRMADP-3-SPAIN-ELECTION.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-614f64bd999d",
+      "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
+      "originalTitle": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/bf498036-ec2e-11f1-a328-f9cf020caef6/w:1024/p:16x9/capture-915ddd3b.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-494a11498efe",
+      "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+      "originalTitle": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Adrian Dennis, AFP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/7d700c3e-ec29-11f1-b592-81bc2b1dcd65/w:1024/p:16x9/ecc1883aa69f77d31b687948c67389ccda8f391c.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:11:34Z",
+      "url": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "France held off a remarkable second-half comeback from South Africa to win the Nations Championships on Sunday. Les Bleus fought off the Springboks 40-34 in a nail-biting final of the inaugural tournament.",
+      "keyChanges": [
+        "來源：© Adrian Dennis, AFP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b88187b498b2",
+      "title": "Miller bows out of MotoGP as retiring world champion puts on one last show",
+      "originalTitle": "Miller bows out of MotoGP as retiring world champion puts on one last show",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/796446b884968a0ae350bebdb4981dd9?impolicy=wcms_watermark_news&cropH=1830&cropW=3253&xPos=1&yPos=885&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:33Z",
+      "url": "https://www.abc.net.au/news/2026-11-30/jack-miller-marc-marquez-final-motogp-race/107439866",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Australian Jack Miller's MotoGP career comes to an end, with the Queenslander finishing 20th in his final grand prix.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9dc3c8a8cbe5",
+      "title": "Australia news LIVE: US production of AUKUS subs unchanged despite government’s claims of improvement; Greens leader says party is ready to form opposition in Victoria",
+      "originalTitle": "Australia news LIVE: US production of AUKUS subs unchanged despite government’s claims of improvement; Greens leader says party is ready to form opposition in Victoria",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.2273%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_182%2C$y_0/t_crop_custom/q_86%2Cf_auto/1adeb246d5e0c2ef3b7d081b6cf0426db8a85605",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:33Z",
+      "url": "https://www.smh.com.au/national/australia-news-live-us-production-of-aukus-subs-unchanged-despite-government-s-claims-of-improvement-greens-leader-says-party-is-ready-to-form-opposition-in-victoria-20261130-p61ia1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Follow along as we bring you the latest live news updates from Australia and around the world.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-158fe49842b4",
+      "title": "Piastri lands on Qatar podium",
+      "originalTitle": "Piastri lands on Qatar podium",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/084aa2e7dd3b9d72cb9db088147cee6167b478d1",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:33Z",
+      "url": "https://www.smh.com.au/sport/motorsport/piastri-lands-on-qatar-podium-20261130-p61iae.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Aussie driver Oscar Piastri finishes third to secure a second straight F1 podium in Qatar.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0f71ff5a2aee",
+      "title": "Voter turnout surges in Spain amid forecasts of a swing to the right",
+      "originalTitle": "Voter turnout surges in Spain amid forecasts of a swing to the right",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.1981%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_65%2C$y_147/t_crop_custom/q_86%2Cf_auto/e264b8e4f0b5b54c8ea58026083036d9a36f01154643379cb716a82f80ba13db",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:33Z",
+      "url": "https://www.smh.com.au/world/europe/voter-turnout-surges-in-spain-amid-forecasts-of-a-swing-to-the-right-20261130-p61i9x.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "The election is tipped to bring down Prime Minister Pedro Sánchez, with the first exit poll forecasting victory for a conservative bloc led by the centre-right People’s Party, which would govern with hard-right party Vox.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-49d356e7916b",
+      "title": "Marsh century not enough as England seal T20 series with seven-run victory",
+      "originalTitle": "Marsh century not enough as England seal T20 series with seven-run victory",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/a19976dcb2606a2d25c1d1e74399d6d9?impolicy=wcms_watermark_news&cropH=2179&cropW=3874&xPos=0&yPos=202&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:32Z",
+      "url": "https://www.abc.net.au/news/2026-11-30/england-defeats-australia-by-seven-runs-in-fourth-t20/107440840",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Mitch Marsh took three weeks of frustration out on England's bowlers with a 49-ball century, but it still was not enough to save Australia from a seven-run loss and T20 series defeat at the SCG.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2a7aceff419b",
+      "title": "France scores after full-time to win epic Test rugby final over Springboks",
+      "originalTitle": "France scores after full-time to win epic Test rugby final over Springboks",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:11:29Z",
+      "url": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "France defeats South Africa to win the inaugural Nations Championship, claiming victory in an epic final 40–34.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-04050ae34afe",
+      "title": "Attissogbe's late try seals 40-34 win for France over South Africa",
+      "originalTitle": "Attissogbe's late try seals 40-34 win for France over South Africa",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--2j2eMu0f--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-29T190134Z_1_LYNXMPEMAS0IK_RTROPTP_3_RUGBY-UNION-NATIONSCHAMP-FRA-ZAF.JPG?itok=NGgQCxAj",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:11:18Z",
+      "url": "https://www.channelnewsasia.com/sport/attissogbes-late-try-seals-40-34-win-france-over-south-africa-6591056",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Attissogbe's late try seals 40-34 win for France over South Africa",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7e1e9a128c31",
+      "title": "Missing: Man, 23, last seen in Bukit Panjang on Nov 29",
+      "originalTitle": "Missing: Man, 23, last seen in Bukit Panjang on Nov 29",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/46ff76382716a8c3e3abcce4f9cfe5dcd412833859e26da6d4d64677d09f7fd4?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:11:18Z",
+      "url": "https://www.straitstimes.com/singapore/missing-man-23-last-seen-in-bukit-panjang-on-nov-29",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "He was last seen near 8 Jelebu Road on the afternoon of Nov 29.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3ca925ded615",
+      "title": "Boys’ Brigade calls for donations to fulfil wishes of lower-income households before Christmas",
+      "originalTitle": "Boys’ Brigade calls for donations to fulfil wishes of lower-income households before Christmas",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/4ea3f124d4e510dc041cd3997cbe83d0a45bd6f27e03a78addff9731baccd4d8?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:11:18Z",
+      "url": "https://www.straitstimes.com/singapore/parenting-education/boys-brigade-calls-for-donations-to-fulfil-wishes-of-lower-income-households-before-christmas",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The Straits Times 公開資料流即時擷取報導：Boys’ Brigade calls for donations to fulfil wishes of lower-income households before Christmas",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-69aec1657445",
+      "title": "(2nd LD) Lee says N. Korean leader's visit to China possible but not yet confirmed",
+      "originalTitle": "(2nd LD) Lee says N. Korean leader's visit to China possible but not yet confirmed",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002352315_05_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:11:17Z",
+      "url": "https://en.yna.co.kr/view/AEN20261129002352315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Nov. 29 (Yonhap) -- President Lee Jae Myung said Sunday that North Korean...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-69e6a1cf4200",
+      "title": "(LEAD) Lee says difficult to predict N. Korea-China summit",
+      "originalTitle": "(LEAD) Lee says difficult to predict N. Korea-China summit",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002351315_03_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:11:17Z",
+      "url": "https://en.yna.co.kr/view/AEN20261129002351315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Nov. 29 (Yonhap) -- President Lee Jae Myung said Sunday that multiple var...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4f382870013c",
+      "title": "Lee says difficult to predict N. Korea-China summit",
+      "originalTitle": "Lee says difficult to predict N. Korea-China summit",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002300315_03_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:11:17Z",
+      "url": "https://en.yna.co.kr/view/AEN20261129002300315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Nov. 29 (Yonhap) -- President Lee Jae Myung said Sunday that multiple var...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d008b903d69f",
+      "title": "SapceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false'",
+      "originalTitle": "SapceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false'",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--8lWaCAkE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-28T091807Z_1_LYNXMPEMAR04U_RTROPTP_3_SPACEX-SHARES.JPG?itok=MwdnzyHd",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:11:17Z",
+      "url": "https://www.channelnewsasia.com/world/sapcex-says-washington-post-reporting-iran-used-starlink-attacks-us-forces-patently-false-6591071",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "“To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened,” SpaceX says.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3374b137498f",
+      "title": "Roma maintain pursuit of neighbours Lazio as Soule inspires 4-0 Monza rout",
+      "originalTitle": "Roma maintain pursuit of neighbours Lazio as Soule inspires 4-0 Monza rout",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--6WjKafjs--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-29T192743Z_1_LYNXMPEMAS0J7_RTROPTP_3_SOCCER-ITALY-ROM-MON.JPG?itok=BToWlOYb",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:11:17Z",
+      "url": "https://www.channelnewsasia.com/sport/roma-maintain-pursuit-neighbours-lazio-soule-inspires-4-0-monza-rout-6591066",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Roma maintain pursuit of neighbours Lazio as Soule inspires 4-0 Monza rout",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e2474735f53",
+      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "originalTitle": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/beeec01a-3724-4c6d-9b79-9a3680abfcac/AAABoiiLEf0/AAABnSSvrFg/16x9-big/frei-200.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:15Z",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3c0ccc52a242",
+      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "originalTitle": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/94a1fb31-5c0a-4a26-8418-505437cf270b/AAABlZAVztk/AAABnSSvrFg/16x9-big/schweiz-bundeshaus-parlament-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:15Z",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Von S. Biegger.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2891bec27597",
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "originalTitle": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/4fbc8467-3437-4ddb-92f6-a95e8131ec91/AAABoijs1V4/AAABnSSvrFg/16x9-big/spanien-feijoo-104.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:14Z",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es in Spanien nicht. Umfragen deuten aber auf einen Machtwechtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9988f3836820",
+      "title": "Im Iran werden Medikamente immer knapper",
+      "originalTitle": "Im Iran werden Medikamente immer knapper",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80017680_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:13Z",
+      "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e48c92f5b7e3",
+      "title": "秋篠宮さま「リタイア」発言 専門家2人が読み解く、その背景と意図",
+      "originalTitle": "秋篠宮さま「リタイア」発言 専門家2人が読み解く、その背景と意図",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261127002155_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:11:12Z",
+      "url": "http://www.asahi.com/articles/ASVCW1GH9VCWUTIL00GM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：秋篠宮さま「リタイア」発言 専門家2人が読み解く、その背景と意図",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b55c067ad99e",
+      "title": "Überfüllte europäische Gefängnisse - Warum europäische Staaten Häftlinge vorzeitig freilassen",
+      "originalTitle": "Überfüllte europäische Gefängnisse - Warum europäische Staaten Häftlinge vorzeitig freilassen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:12Z",
+      "url": "https://www.dw.com/de/überfüllte-europäische-gefängnisse-warum-europäische-staaten-häftlinge-vorzeitig-freilassen/a-80077346?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e46434803fa0",
+      "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+      "originalTitle": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:11:12Z",
+      "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-63c62462a9e3",
+      "title": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
+      "originalTitle": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/11/1920x1080/skynews-benjamin-netanyahu_7419431.jpg?20261129121207",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:11:11Z",
+      "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ae176708ac3f",
+      "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+      "originalTitle": "SpaceX rejects report Starlink was used by Iran against US forces",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/11/1920x1080/skynews-spacex-elon-musk_7419954.jpg?20261129182204",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:11:11Z",
+      "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6174443c78f3",
+      "title": "秋篠宮さま61歳に 「リタイアする時期必要」皇室の活動縮小も",
+      "originalTitle": "秋篠宮さま61歳に 「リタイアする時期必要」皇室の活動縮小も",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261126003053_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:11:11Z",
+      "url": "http://www.asahi.com/articles/ASVCV2GY5VCVUTIL00FM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：秋篠宮さま61歳に 「リタイアする時期必要」皇室の活動縮小も",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2cc6c231db6",
+      "title": "秋篠宮さま、61歳の誕生日会見全文 定年制や改正皇室典範など語る",
+      "originalTitle": "秋篠宮さま、61歳の誕生日会見全文 定年制や改正皇室典範など語る",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261127002658_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:11:11Z",
+      "url": "http://www.asahi.com/articles/ASVCW1VVWVCWUTIL006M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：秋篠宮さま、61歳の誕生日会見全文 定年制や改正皇室典範など語る",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ac6e04dc3458",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "originalTitle": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:10Z",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-edabef5f2eb5",
+      "title": "Live Updates: Polls Close After High Turnout in Spanish Elections",
+      "originalTitle": "Live Updates: Polls Close After High Turnout in Spanish Elections",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/11/29/multimedia/29live-spainelection-fmjq-promo/29live-spainelection-fmjq-mediumSquareAt3X-v2.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:10Z",
+      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3730bf30d906",
+      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "originalTitle": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:10Z",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-36a006581c4f",
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "originalTitle": "College Board says hackers likely used AI to access student accounts",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:06Z",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c57cdfdbb938",
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "originalTitle": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:11:02Z",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d45ad4fca74b",
+      "title": "俄軍飛彈摧毀烏克蘭鋼鐵業 澤倫斯基家鄉92年大廠「冷停機」 蘇聯解體後首度全面停產",
+      "originalTitle": "俄軍飛彈摧毀烏克蘭鋼鐵業 澤倫斯基家鄉92年大廠「冷停機」 蘇聯解體後首度全面停產",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/11/30/5657841_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:10:58Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5657841",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "營運長達92年、位於烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）家鄉克利福洛（Kryvyi Rih）的大型鋼鐵廠，過去始終充斥爆破與蒸汽轟鳴，如今卻「靜得耳鳴...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0b104d90295e",
+      "title": "前三星工程師遭中國拘押 南韓國情院否認提議以台灣情報換取獲釋",
+      "originalTitle": "前三星工程師遭中國拘押 南韓國情院否認提議以台灣情報換取獲釋",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/11/30/5657850_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:10:56Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5657850",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "南韓國家情報院（NIS）29日否認當地媒體指控，強調該院從未提議向中國提供有關台灣的情報，也未承諾停止對中反間諜活動，以換取遭北京拘留的南韓人士獲釋。 這起風波源於南韓...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4878ab0286c4",
+      "title": "伊斯坦堡數千人示威 抗議貧窮、貪腐和當局打壓異己",
+      "originalTitle": "伊斯坦堡數千人示威 抗議貧窮、貪腐和當局打壓異己",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:10:55Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5657851",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "土耳其媒體報導，數千人今天冒雨走上第一大城伊斯坦堡街頭，抗議貧窮、貪腐，以及對媒體和反對派的打壓。 法新社報導，100多個工會、公民團體和在野黨共同發起在伊斯坦堡（Istanbul）亞洲岸...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-adf4a95cc831",
+      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "originalTitle": "Would you reconsider your Tufte CSS sidenotes?",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kyo.iroiro.party&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:10:54Z",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2774ea149c1e",
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "originalTitle": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=leanpub.com&sz=64",
+      "bannerImage": "https://d2sofvawe08yqg.cloudfront.net/quantum-computing-for-software-engineers/s_hero2x?1759406997&1759406997",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:10:54Z",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\". I'm not a physicist; my background is software eng",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c103cf15de66",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "originalTitle": "Post-quantum cryptography is breaking government censors",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=xetera.dev&sz=64",
+      "bannerImage": "https://xetera.dev/_astro/og.BRscLWlv.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-11-29T20:10:53Z",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f372914d17d4",
+      "title": "Vorgezogene Neuwahl in Spanien: 39 Millionen Spanierinnen und Spanier zur Parlamentswahl aufgerufen - DIE ZEIT",
+      "originalTitle": "Vorgezogene Neuwahl in Spanien: 39 Millionen Spanierinnen und Spanier zur Parlamentswahl aufgerufen - DIE ZEIT",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "DIE ZEIT",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.zeit.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXk3TXBKcmtVUWY5eEFvWEhiZEFoTUgwY3JtYk1uQW9DaHZ2N3BRRHBYYlQ3SzdYNkFGLUNhb1RTT1NYcW9XSFJlbjR0X1A2RC1KaGVJWTd2QjRHSFVCblRaeGFoeHZiVmV2dnJXbDFUak9qdGJONmdMZVRrOWRIc0RNM2x0NHFtOUFIVHE2eWl1T00wV3ZXTTZDVjBHdHNPUjZnRjJaQ1lMRFVQMmQ3U3hBclB1cWNj?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Vorgezogene Neuwahl in Spanien: 39 Millionen Spanierinnen und Spanier zur Parlamentswahl aufgerufen DIE ZEIT Wahl in Spanien: Rechtsbündnis laut Prognosen vorn – Machtwechsel deutet sich an WELT Parlamentswahl in Spanien: Rechtsbündnis laut Prognosen knapp vorn DIE ZEIT Liveticker: So läuft die Parlamentswahl in Spanie",
+      "keyChanges": [
+        "來源：DIE ZEIT（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-859e257964dc",
+      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik - tagesschau.de",
+      "originalTitle": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMU5WWDRqSFhmenZFZ3o3OFBKQ1MxZXlTUExlVTRRZU9mUTB0QXFXMFJyZzdIZVRnSVFqTVlWLW5MNUJWU1BGYTVQOUxPZXhCMFo3TDNUWGdKekxaYjZOSklDNVUxZ2pIbTJ3Qzczdk44UlRwb0hrb2VIOUotNWxtZjZjel9ncnhpZWtLN1RMMks4R3NuR3VrekpLMFY?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik tagesschau.de Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums tagesschau.de Rentenreform: Frei kritisiert Verhalten von Schweitzer als »nicht in Ordnung« DIE ZEIT Streit um Gesetzentwurf: SPD sieht Kompromiss – Union widerspr",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-444be5e105c7",
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot - tagesschau.de",
+      "originalTitle": "Schweizer beschließen per Volksabstimmung Böllerverbot - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWDYtb1RXZTROaGQ4Z0ZTalhZc0Y5bk1ZOWRROERlUVQ5VE1aMkhucHpGd0luYUppWVRaNUdWTWtTRU43ZzVRSmsyWkYwQU9tZ1hlWEdhWnlIWkFQNEFDRFFYVDJ2T0VNUFp0UWdncHlRS0p2T3VPMi10YlVHa0JGX3ZSTjJCVEV0MHRHS1VSeVdjUU8z?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Schweizer beschließen per Volksabstimmung Böllerverbot tagesschau.de Die Schweiz hat für ein landesweites Böllerverbot gestimmt: Warum das in Deutschland nicht geht WDR Volksabstimmung bei Eidgenossen: Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte n-tv.de Bern - Schweizer stimmen per Volksabstimmun",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e485f96c07f",
+      "title": "‘조희대 탄핵’ 추진 중 오늘 법관대표회의…‘사법 독립’ 입장 나올까 - 한겨레",
+      "originalTitle": "‘조희대 탄핵’ 추진 중 오늘 법관대표회의…‘사법 독립’ 입장 나올까 - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Eb3J1Z1VvSXZDUExLZ0YxaVFNQnVPbkFfSlBXcDFHYVlfbmthUVV2dGJwQnNiNzlfZ1BTcG0tSkVsWldIX1lQV0pvNHhaRElaSDRBODFnUHY5TXZFWjBycFFxdVFTYjNfTUtVdTAxeUdGUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "‘조희대 탄핵’ 추진 중 오늘 법관대표회의…‘사법 독립’ 입장 나올까 한겨레 법관대표회의 'D-day'...'조희대 탄핵' 공동 입장 관심 YTN \"그동안 '해야 할 일했다'고 역풍 분 적 있나\" OhmyNews 오늘 법관대표회의 앞두고, 조희대 탄핵안 공개 늦춘 與 동아일보 ‘조희대 탄핵 반대’냐 ‘내부 성찰과 자성’이냐…전국법관대표회의 30일 개최 경향신문",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-92a19cb4f10c",
+      "title": "최민희 ‘당원 정지 2년’ 중징계로 여당 갈등 ‘내전’ 수준…친청계 강력 반발 - 경향신문",
+      "originalTitle": "최민희 ‘당원 정지 2년’ 중징계로 여당 갈등 ‘내전’ 수준…친청계 강력 반발 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IdDVVd1lHQWw5RVl6djIxRll0dnMxbFZEX1haMzluN01JWmZKRE9rbkNjeGZYb1hSamRjZTVobFB0V2lPNndpODZabTJRazluV3VfVVpKdi1EUdIBX0FVX3lxTE51SlctVnY3VUFjZmJaRjFqVF9EdlgyRXVpM1pHX1dKbGdiVGVzSk1lRjlWX193OEpQWnFDUW00VXZIUThWZGtjSnJodGFzVlJLbUhTT2dEbUt2VmZXZVFB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "최민희 ‘당원 정지 2년’ 중징계로 여당 갈등 ‘내전’ 수준…친청계 강력 반발 경향신문 여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참 MBC 뉴스 \"김민석 사퇴하라\"… 거리로 번진 與與갈등 조선일보 민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 YTN 與 152명 “당내 갈등 중단” 성명… 金-鄭은 빠져 동아일보",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ddfbf4a93d7d",
+      "title": "[사설] 정년 연장, 최대 수혜 양대 노총이 절충안 제시해야 - 조선일보",
+      "originalTitle": "[사설] 정년 연장, 최대 수혜 양대 노총이 절충안 제시해야 - 조선일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "조선일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.chosun.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSFdQa3FSYjcycmxmZ0lLank1ZVhyTjdfWEhKYVFHeUxZSWEteUpFdW9kdVBnaVNWLTJrUzE4eHlpZUhxOUJjSlBxUnJLd3RWalQzUWFLZHNtck1IeUpZVTQ1bzktdTZPRFg1WFcyZXRfUUZhNDFaZ1lnd2t6UFZjYzVrek5OQQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "[사설] 정년 연장, 최대 수혜 양대 노총이 절충안 제시해야 조선일보 여당, 정년 2037년까지 65살로 늘리고 ‘1년 재고용’ 병행 추진 한겨레 [사설]정년연장, 일자리 총량 늘리는 해법을 - 머니투데이 머니투데이 경총 ‘65세 정년’ 여당안에 반발 “퇴직자 없는 해 5번 온다” 중앙일보 “약속 왜 안지킵니까” 한파 속 단식투쟁 나선 공무원노동자 경인일보",
+      "keyChanges": [
+        "來源：조선일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fb3642b1daf5",
+      "title": "Netizen laments NParks' notice to remove 'abandoned' chairs at Pulau Ubin beach, others suggest replacement benches - AsiaOne.com",
+      "originalTitle": "Netizen laments NParks' notice to remove 'abandoned' chairs at Pulau Ubin beach, others suggest replacement benches - AsiaOne.com",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "AsiaOne.com",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asiaone.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEZKYVBRUHJXZEtpNmZGSkVMNkpybW9UTWFkeXVfNE9tLS1oX1Fvc1Q2RXJtVk9Xb2ZOQ2xkdTdjVmJ3Y0s3T3UtYkYwdHIzb05JYWNFUEI3QWg5ZzMzQ3JkaVFLbHpVeVlBcTRxU1V6VUVDNkhfNERvWjBzQjdzN1FweXVqOEZYR1YxbUMyZy1wY1VrYjAwU3U1c1g?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Netizen laments NParks' notice to remove 'abandoned' chairs at Pulau Ubin beach, others suggest replacement benches AsiaOne.com NParks Notice To Remove Chairs At Pulau Ubin Shoreline Prompts Calls For Replacement Benches Goody Feed NParks to remove chairs along Pulau Ubin shore, nature lover asks whether it’s ‘really n",
+      "keyChanges": [
+        "來源：AsiaOne.com（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad3cb56bcea9",
+      "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says - South China Morning Post",
+      "originalTitle": "Taiwan’s local election results won’t change cross-strait course, Beijing says - South China Morning Post",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "South China Morning Post",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.scmp.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUM3N0FGX3pYV3B3TUh2T0xFMU5vV1BRa2s5OFd0bVdMZEpVckxWYVdicDhsRURFS0dqLU9UU3hXbm1lYU9aZlAyQ0lFeXF0N3hfZG9ZRHY1QkE0MFU3Yl9vZ1RxeFhlQ3AwRGY2RlFodTFkNUFmYjF3OUJvRVVLRkkwaVdnYl94YkZuV3B6Rnp3aTJ6MTVBUmU2VjFBSVo1SkVlUTJNV2ZVVWhNMG5wWUtXakJYQUpPRVVtclEyOGt3QndqNU40ejBVakjSAcwBQVVfeXFMTzlpU21KS2lQSHZUeDlldnBPcndMTFRUWk1xOTBCWlZGN0owOTg1bWUzRTRqTVZpeGdMZUNlYnptY0JGT3BIdjA4TUpjMmNWcC1ZdHltUWJNWWJsVjg5UG9PVWE2cXZjMElNei15cWJ5ZTd0Q2pUQmJBb3laWkpGLUpQTzFTakR4N1licVdTRy1yaXpiVXgyVWhRVTAwdGZ1U0JTM3J4dmNpNExCY0FSVEVHTy1XNWVmWHUxZDVLYm1WM0h5b0F3WUZJZk5f?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Taiwan’s local election results won’t change cross-strait course, Beijing says South China Morning Post KMT retains Taipei as ruling DPP makes gains in local elections CNA China responds to Taiwan local elections with new call for ‘reunification’ The Straits Times Cheng Li-wun cancels UK visit after KMT local election ",
+      "keyChanges": [
+        "來源：South China Morning Post（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-daaf105eecc5",
+      "title": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear - ABC News & Headlines – Australian Broadcasting Corporation",
+      "originalTitle": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear - ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDNRVGU2SklybDZLajZwdG1WRWZzS2dtN1FLLWdZQ2ZEb19UbUxrRUtlX0JqbzE2em9KNGlHeGQ4V2pQZFlnR29mSnBrd0lkR0NvSG5MWnpxa3REX28ycWI2RFdEbm4xallDU2lQaEF3U0pHNlpCNzJuczdSQjFkdTYwNWd6WVBzek5XYW1nTHZRR29qUExFMEdMTHFBWFk0Qy0tLVlXdFZxNXVtRVY0?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear ABC News & Headlines – Australian Broadcasting Corporation Victorian voters send warning shot across federal Labor's bow ABC News & Headlines – Australian Broadcasting Corporation Jess Wilson to be sworn in as Victorian premier SMH.com.au Daniel An",
+      "keyChanges": [
+        "來源：ABC News & Headlines – Australian Broadcasting Corporation（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-59f4bfee9144",
+      "title": "Towoomba: Four teens killed as SUV hits substation near Brisbane - Nine.com.au",
+      "originalTitle": "Towoomba: Four teens killed as SUV hits substation near Brisbane - Nine.com.au",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Nine.com.au",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nine.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHVsVDd3NnZ5TFJhTDZPWjhGTzgzWDZvbkIyU3pRR2RIRFk1Wnowd3dtN1prY3VYOGRUREludDBiY3JCNDN4YW9BbVd3MDc5cjRjQi1GSTRnOXZtNWlJQUxnUHFaN3R6SE1xWWJfYkJDSnVLMndIb0lULUFCSUE4MDZFWXFWX2FGMHVDckwzOTBhaTlmUWFISlRRamFBM2xxLURJdWVtQjBOMG1zY1BRSUVVQ0g3eDBZaUE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Towoomba: Four teens killed as SUV hits substation near Brisbane Nine.com.au Father learns of son's fatal crash through tracking app ABC News & Headlines – Australian Broadcasting Corporation Fatal traffic crash, Lockyer Valley Queensland Police News ‘Horrible incident’: Four teens dead, one hurt News.com.au Four teens",
+      "keyChanges": [
+        "來源：Nine.com.au（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b9ebcf4f43e6",
+      "title": "End ‘war’ on business, Labor MP tells Albanese - The Australian",
+      "originalTitle": "End ‘war’ on business, Labor MP tells Albanese - The Australian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Australian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theaustralian.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-11-29T20:10:48Z",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRDJ6Vkd5SUtmSTJUVGRCVV9sd21hcjVFUVVtMHEyUmloTmhGd1JPaWZid3JldTVkcC1ta044S2ZadU9UUHJQRnRtS1VYUUE3Zk5nNF8zTTM5MG9CenVRVkJlWXE2NkJROVZEQm1lU1ZXdGlzZmc4SFlSZUxZdE5EVmowcDYxQ3NKNUlsYU5uN0swU3IyMVBjOHA2UlpVRnprTTQzVHhJbC10M21zWTNURXYyMHBDa3pQNWlEdWplejItWVktVHpVajU2cnpnQjFDbk9ZV1M4dlFEXzBtS2VER2lEYU9qdEJHQ2YzUVYyN1F4MG9lWVlJejFjY1FGeDlha0tCWVVjVmxFYkxvZDB6NmszSXdQMnpS?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "End ‘war’ on business, Labor MP tells Albanese The Australian",
+      "keyChanges": [
+        "來源：The Australian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3e6c5e4aa189",
+      "title": "三軒茶屋駅地下通路で56歳男性殴られ死亡、福岡市の32歳会社員の男を逮捕 - TBS NEWS DIG",
+      "originalTitle": "三軒茶屋駅地下通路で56歳男性殴られ死亡、福岡市の32歳会社員の男を逮捕 - TBS NEWS DIG",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "TBS NEWS DIG",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=newsdig.tbs.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:10:45Z",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xekxTczdhM19nTktBNTVub2Y4YTcwYXR6MWt5ZDlvdE9DcGNBUjBRYk01SzVRUEJuQnZXeThvaXRsalVmZXJPR1pjWVlGbV8wY0J3WnU1bw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "三軒茶屋駅地下通路で56歳男性殴られ死亡、福岡市の32歳会社員の男を逮捕 TBS NEWS DIG 男性が殴られ死亡した事件 男逮捕 Yahoo!ニュース 東京・三軒茶屋駅 “肩ぶつかり”口論に 男性を殴り死亡させたか 32歳の男を逮捕 テレ朝NEWS 三軒茶屋駅の男性死亡 逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」 産経ニュース 東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕 NHKニュース",
+      "keyChanges": [
+        "來源：TBS NEWS DIG（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0d3de133197a",
+      "title": "内閣不支持率が支持率を逆転 毎日 - Yahoo!ニュース",
+      "originalTitle": "内閣不支持率が支持率を逆転 毎日 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:10:45Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wNF9YemxPNDJvVExlQy1vd3NqY2g4ZXpzTXNvN3NqdEtOVkVXRXRSVkd0ZU1OU1NYaDJ1SUZFaHNZSTdlVE1oRWgxUnQ3QXcy?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "内閣不支持率が支持率を逆転 毎日 Yahoo!ニュース 読む政治：人気維持の高市氏に対抗馬は？「次の首相」自由記述に意外な名前 毎日新聞 高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64% 日本経済新聞 高市内閣支持41％ 不支持は45％で逆転 毎日新聞世論調査 [写真特集1/2] 毎日新聞 内閣支持41％ 最低タイ 関氏「辞任すべきだ」63％ 毎日新聞世論調査 毎日新聞",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-046594c3ffef",
+      "title": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明 - 読売新聞",
+      "originalTitle": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-11-29T20:10:45Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FdEQwWnZ4Z3Fqc2xUX0h0b3FlV0dBNk1URGN3cnhRQUJfVy16Q19lTVMtOWc1OU1TSk1hcGNOS3VJUkloVWhaV0hSODFTZDlXZ0VYeXhiOW1RZmI3dVA2blE0VnAzZw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明 読売新聞 朝日新聞、高市首相の会見分析記事で「取材経緯や事実関係」を確認中 取材先に首相側から約1292万円 Yahoo!ニュース 首相の分析記事朝日が公開停止 専門家側に政治資金 沖縄タイムス社 【速報】朝日新聞、首相に関する記事の公開停止 47NEWS 朝日新聞が公開停止した、高市早苗首相の記者会見を千葉佳織氏が高評価する記事 産経ニュース",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1a1ab4115461",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "originalTitle": "RuneScape breached, dev says change your password ASAP",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0.10125,0,99.7975,100",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending tha",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-57f07a7a41a2",
+      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "originalTitle": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0%2C6.289036318954%2C100%2C87.421927362092&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, and why […]",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eaf6d6709f7c",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "originalTitle": "These are some of our favorite Cyber Monday deals under $100",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-55e7ed12eee1",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "originalTitle": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c36445dc4273",
+      "title": "Spain election: Polls close in mainland Spain as conservatives seek to oust Socialist Pedro Sánchez - BBC",
+      "originalTitle": "Spain election: Polls close in mainland Spain as conservatives seek to oust Socialist Pedro Sánchez - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Spain election: Polls close in mainland Spain as conservatives seek to oust Socialist Pedro Sánchez BBC Sanchez to be ousted as Spanish PM, early polls show The Telegraph Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live The Guardian Spain’s far right edges towards power a",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a2181b9a703e",
+      "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened - The Guardian",
+      "originalTitle": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX1FsWFJEcDN4MG8xbUYtM0std1d2emdxS2FqajRyV0EzejBUOWpuVk82YjF6bnN4U21pVXY4MWxKVVdXZlJfZjlkT1Jzb2JGcjI2MzZtVjJvVGZ5UkV1U0llN1NZWDQ0WElqODc5aDVTaXU4OVpUd3A2ZWRBSC1lWjBlNWZxa2VWUXB3dEIwNjYtamx5ckhiYkp2bFJDWWtCR3lOdzRzQUVwNUl0MWNKRWw1OWt3Q3RZOGk4NE44MkJqcWsxb1JsZnNpYVRnNl9Pcmp1SFVscXNmalBhZmUtQ2ZkZkwwN2xfN3lSY2ZkN09oNUIyR3BGZHE1aEQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened The Guardian Streaming service users will have to pay BBC licence fee even if they don't watch its programmes - report Sky News Netflix viewers to pay licence fee even if they don’t watch BBC The Times Labour accused of ‘extortion’ ov",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2742be1edf2a",
+      "title": "Murder suspect on bail before girl's death in East Ham - BBC",
+      "originalTitle": "Murder suspect on bail before girl's death in East Ham - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-11-29T20:10:28Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GUnJTVW5YZFhFbWk0cmlfVGFGa2xYY1hGWWVMVmktVFI5ZWdaTmVTOHJxelY5NU8zZGhUeUcxdHRodHNMR25FNHY3N3hpWjdPZFVSZkxVMTNxMjVqM3c?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Murder suspect on bail before girl's death in East Ham BBC See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-790d2100a2d8",
+      "title": "Record turnout in pivotal Spanish election - POLITICO.eu",
+      "originalTitle": "Record turnout in pivotal Spanish election - POLITICO.eu",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "POLITICO.eu",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.politico.eu&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb20xTWFxcFpYTWtRS19EOHN2SDhOVE5mRi1pQ2w0bFlSVFRFZm9oekw5UHJHdkRyWG9Udi1EVjBYMFpCT1p1WWgtcHBhbE42ZFZoX0MxMDVnbGFuSXJRZTVzWFFFZ19nS3pEMlFtV3U1eDdFMXlsXzBWRHR6T3VHeFhUNEFFX2RTa1Rj?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Record turnout in pivotal Spanish election POLITICO.eu Spain election: Polls close in mainland Spain as conservatives seek to oust Socialist Pedro Sánchez BBC Spain’s right appears on course to win majority, oust Sanchez, survey shows The Times of Israel Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Lead",
+      "keyChanges": [
+        "來源：POLITICO.eu（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cd19378af766",
+      "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ - AP News",
+      "originalTitle": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ - AP News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "AP News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’ AP News World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia The Economist Netanyahu proposes Eisenkot take first rotation as Israel’s prime minister Politico Netanyahu, Under Pressure, Offers Rival Lea",
+      "keyChanges": [
+        "來源：AP News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b2d23c3fd700",
+      "title": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach - ABC7 Los Angeles",
+      "originalTitle": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach - ABC7 Los Angeles",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "ABC7 Los Angeles",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=abc7.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach ABC7 Los Angeles Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Livestreamer captures moment earthquakes hit L.A. area as plane lands KTLA Recap: Magnitude-5.0 earthquake ",
+      "keyChanges": [
+        "來源：ABC7 Los Angeles（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-607d6ff22285",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "originalTitle": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-535b43dc8f47",
+      "title": "Trump-backed crypto token takes another dive",
+      "originalTitle": "Trump-backed crypto token takes another dive",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bc1d28e68f7a",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "originalTitle": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/11/QuietOn-4-case-and-earbuds.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-11-29T20:10:27Z",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "At over $300, the QuietOn are a pricey purchase.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a75fc108e63a",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:10:22Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202611291627.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "東北風明顯偏強，今(29)日下午至晚上桃園市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-72ae2593bf50",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-11-29T20:10:21Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202611292225.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "東北風偏強，29日晚上至30日晨新北市、屏東縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-737650f61e6e",
       "title": "datasette-charts-pie 0.1a0",
