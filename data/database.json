@@ -1,8 +1,2960 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-06T06:40:05Z",
-  "totalRecords": 2278,
+  "lastUpdated": "2026-12-06T20:05:55Z",
+  "totalRecords": 2360,
   "entries": [
+    {
+      "id": "cbl-d849a5991da9",
+      "title": "Your Agent's Thinking Isn't an Audit Log. Claude 3.7 Named Its Hint 25% of the Time",
+      "originalTitle": "Your Agent's Thinking Isn't an Audit Log. Claude 3.7 Named Its Hint 25% of the Time",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh3wunybfn1oe1yroxnax.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:26Z",
+      "url": "https://dev.to/gabrielanhaia/your-agents-thinking-isnt-an-audit-log-claude-37-named-its-hint-25-of-the-time-2f74",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Book: LLM Observability Pocket Guide Also by me: Thinking in Go (2-book series) — Complete Guide to Go Programming + Hexagonal Architecture in Go My project: Hermes IDE | GitHub — an IDE for developers who ship with Claude Code and other AI coding tools Me: xgabriel.com | GitHub The thinking card reads well. \"The retry",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3a141fd9ff7d",
+      "title": "Our iframe widget fit its frame in every case we tested. We had tested 1 result out of 81.",
+      "originalTitle": "Our iframe widget fit its frame in every case we tested. We had tested 1 result out of 81.",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4rp9curty4jd95apvmwv.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:26Z",
+      "url": "https://dev.to/fitnote_bra/our-iframe-widget-fit-its-frame-in-every-case-we-tested-we-had-tested-1-result-out-of-81-3g0h",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "We publish a small bra size calculator that other sites can embed. It is an iframe with a fixed height. A frame that resizes itself needs a script on the host page, and the point of this widget was that a site owner pastes plain HTML and nothing else: src = \"https://your-site.example/embed/calculator\" title = \"Bra size",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f2f0fa3735d8",
+      "title": "Why we built LumoAuth: identity for people and AI agents",
+      "originalTitle": "Why we built LumoAuth: identity for people and AI agents",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1pv4dy7mqh7r4d7nto9y.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:26Z",
+      "url": "https://dev.to/lumoauth/why-we-built-lumoauth-identity-for-people-and-ai-agents-3b54",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "We started LumoAuth because identity platforms model two kinds of principal: a person and an OAuth client. An AI agent is neither. An agent acts for a person, runs as a workload, calls tools that it was not written for, and makes decisions that nobody reviewed. Existing products answer that with a client ID, a long-liv",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2167db246b49",
+      "title": "Business secretary warns against laws to slow AI development",
+      "originalTitle": "Business secretary warns against laws to slow AI development",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:07:21Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f82d35d502d7",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "originalTitle": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:07:21Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-74d70c1e44b7",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "originalTitle": "Do you need a back-up bank account? Why millions of people already have one",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:07:21Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a7d0b15a4d0b",
+      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "originalTitle": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=finance.technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2025/12/10155942/mariia-shalabaieva-0SqsTxWhgNU-unsplash.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:07:08Z",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "針對外媒報導 Nvidia 因應美國出口管制措施，要求部分台灣 AI 伺服器合作夥伴暫停出貨，並點名仁寶、華碩 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b36abd9cb4eb",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "originalTitle": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:07:08Z",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-77f58086e966",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "originalTitle": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/master/pass/The-Best-Space-Heaters-for-Portable-Warmth.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:07:08Z",
+      "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fa9e08539557",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "originalTitle": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:07:08Z",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0d93a4a882a4",
+      "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+      "originalTitle": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/11/23144051/Bayesline.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:07:07Z",
+      "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "隨著人工智慧（AI）大幅提升小型團隊產出程式碼的速度，紐約金融科技新創 Bayesline 正將「快速決策」與 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6571204c3eb4",
+      "title": "火星隕石首度發現石榴石，比罌粟籽還小的碎片藏著紅色星球的地質謎團",
+      "originalTitle": "火星隕石首度發現石榴石，比罌粟籽還小的碎片藏著紅色星球的地質謎團",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/01142658/Tanya-Kizovski_Eclogite.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:07:06Z",
+      "url": "https://technews.tw/2026/12/07/scientists-find-a-garnet-bearing-clast-in-martian-meteorite/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "在館藏於加拿大皇家安大略博物館的一顆火星隕石內部，科學家意外挖出一座微觀尺度的地質寶庫。研究團隊在分析編號為「 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2766cf8ea1a6",
+      "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+      "originalTitle": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:04Z",
+      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "France 24 法國國際廣播新聞 公開資料流即時擷取報導：🔴 Israel's Eisenkot announces he has enough votes to form a government",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-831cbe61a0cc",
+      "title": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
+      "originalTitle": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/713a5262-f197-11f1-b988-bb901a9e300d/w:1024/p:16x9/2026-11-19T181122Z-636554490-RC23ROASOQGB-RTRMADP-3-FRANCE-POLITICS.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:04Z",
+      "url": "https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Centre-left candidate Raphaël Glucksmann holds major rally in Paris.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f567bf66660d",
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+      "originalTitle": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/d2ec80ca-f192-11f1-8f7b-6f4f4903fd92/w:1024/p:16x9/EN-20261206-160335-160526-CS.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:04Z",
+      "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1fdb150debaf",
+      "title": "Piastri has his smile and confidence back, just in time to fire in 2027",
+      "originalTitle": "Piastri has his smile and confidence back, just in time to fire in 2027",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/0977f4d4c8054950a218391b6b703742?impolicy=wcms_watermark_news&cropH=2247&cropW=3995&xPos=0&yPos=208&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.abc.net.au/news/2026-12-07/oscar-piastri-ends-f1-season-with-three-podiums/106998778",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Oscar Piastri struggled for consistency in 2026, but his refusal to quit has given him the momentum to return to the top of F1.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-300f7bb8c12f",
+      "title": "Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale",
+      "originalTitle": "Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/b67496174ff54516b6b463afdeb8cffd?impolicy=wcms_watermark_news&cropH=1731&cropW=3078&xPos=0&yPos=27&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Lani Pallister makes swimming history, adding the 200m freestyle title to the 400, 800 and 1,500m crowns on the final day of the world short course titles.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9901b1883389",
+      "title": "Piastri loses lead on penultimate lap as Verstappen wins season finale",
+      "originalTitle": "Piastri loses lead on penultimate lap as Verstappen wins season finale",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/326d84c7042fd51acd0f0b93c264f53d?impolicy=wcms_watermark_news&cropH=2352&cropW=4182&xPos=0&yPos=218&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Oscar Piastri has finished second in the Abu Dhabi Grand Prix, losing the lead to race-winner Max Verstappen on the penultimate lap. Follow live.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-66e271d43397",
+      "title": "NSW resident to be quarantined after possibly contracting Ebola while in Congo",
+      "originalTitle": "NSW resident to be quarantined after possibly contracting Ebola while in Congo",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.2799%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_32/t_crop_custom/q_86%2Cf_jpg/4d74abd10d034b2fd4d7ec205fdf0d6c1e19a783",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.smh.com.au/national/nsw/nsw-resident-to-be-quarantined-after-possibly-contracting-ebola-while-in-congo-20261207-p61k9o.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "If diagnosed, it would mark the first confirmed case of Ebola in Australia.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-984457f0bb15",
+      "title": "Israel’s Eisenkot announces new government, set to oust Netanyahu",
+      "originalTitle": "Israel’s Eisenkot announces new government, set to oust Netanyahu",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.2353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_20/t_crop_custom/q_86%2Cf_auto/d4ab2433b6f65ca1467d800b68fa8fa4877b3b9bb4f973c88473bbdf4ef29e11",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.smh.com.au/world/middle-east/israel-s-eisenkot-says-he-has-formed-new-government-just-ahead-of-deadline-20261207-p61k9m.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "A parliamentary vote will now determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9e3e7466cdf4",
+      "title": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings",
+      "originalTitle": "Australian official ‘lied consistently’ over Manchester City’s ‘sham’ financial dealings",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.6292%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/36b33a859fa1778246950d3d8bc6f1e734774686",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.smh.com.au/sport/soccer/australian-official-lied-consistently-over-manchester-city-s-sham-financial-dealings-20261207-p61k9l.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Simon Pearce, the Sydney-based Melbourne City vice-president and a founding APL board member, was a “principal guiding hand” behind the $1.8 billion scheme, according to an investigating independent commission.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c8edf3b8c4e7",
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "originalTitle": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b00856e-1795196270.jpg?resize=1200%2C675",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b15daf2090c2",
+      "title": "Schumer’s victory: The Establishment Strikes Back",
+      "originalTitle": "Schumer’s victory: The Establishment Strikes Back",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796585396.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb9df5691627",
+      "title": "Eisenkot secures agreement to form a government in Israel",
+      "originalTitle": "Eisenkot secures agreement to form a government in Israel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261110__D7276G8__v1__HighRes__IsraelPoliticsParliament-1796287620.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:07:03Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after Israel's October election.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9d1f2312d383",
+      "title": "28-year-old to be charged over scam involving impersonation of government officials",
+      "originalTitle": "28-year-old to be charged over scam involving impersonation of government officials",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/a5320359b755c9c7aff221577cf15ad6d95ee5f6e8aea58e7a570a7800f0988c?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:02Z",
+      "url": "https://www.straitstimes.com/singapore/28-year-old-to-be-charged-over-scam-involving-impersonation-of-government-officials",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "He was arrested on Dec 5.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3687bc6380c2",
+      "title": "About 8,500 low-income families to each receive $400 in e-vouchers from CDAC to defray living expenses",
+      "originalTitle": "About 8,500 low-income families to each receive $400 in e-vouchers from CDAC to defray living expenses",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/afdc65056d8a47539095acf378833be5e3fbdd24133c245293e36ba5112403d4?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:02Z",
+      "url": "https://www.straitstimes.com/singapore/community/about-8500-low-income-families-to-receive-400-in-e-vouchers-from-cdac-to-defray-living-expenses",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "This comes while the council faces growing deficits as it widens its safety net for more needy recipients.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-346a1963746c",
+      "title": "Singapore and Oman upgrade mutual diplomatic representation",
+      "originalTitle": "Singapore and Oman upgrade mutual diplomatic representation",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/1e67285862366d831d354e7434925b6d0ca238130057a804875a849c12cc6688?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:02Z",
+      "url": "https://www.straitstimes.com/singapore/singapore-and-oman-upgrade-mutual-diplomatic-representation",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Both countries also signed seven pacts on areas like trade and halal certification.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f6df520b0cb4",
+      "title": "(LEAD) Daegu mayor questioned over alleged gov't interference in YTN privatization",
+      "originalTitle": "(LEAD) Daegu mayor questioned over alleged gov't interference in YTN privatization",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072203590001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://en.yna.co.kr/view/AEN20261206001751315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 6 (Yonhap) -- Daegu Mayor Choo Kyung-ho was summoned for questioning...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-97d199c1f07f",
+      "title": "Lee moves into Cheong Wa Dae residence after renovations completed",
+      "originalTitle": "Lee moves into Cheong Wa Dae residence after renovations completed",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120605540001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://en.yna.co.kr/view/AEN20261206001800315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 6 (Yonhap) -- President Lee Jae Myung has moved into the official pr...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-96b882165d5d",
+      "title": "Daegu mayor questioned over alleged gov't interference in YTN privatization",
+      "originalTitle": "Daegu mayor questioned over alleged gov't interference in YTN privatization",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072203590001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://en.yna.co.kr/view/AEN20261206001700315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 6 (Yonhap) -- Daegu Mayor Choo Kyung-ho was summoned for questioning...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d8dbe196cf32",
+      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+      "originalTitle": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--3jA0UkTx--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-02T134112Z_1_LYNXMPEMB11AT_RTROPTP_3_ISRAEL-POLITICS.JPG?itok=4NYynwIl",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Israel's Eisenkot announces new government, set to unseat Netanyahu",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f0804a639a7a",
+      "title": "Spain handed favourable Euro 2028 route, co-hosts must qualify",
+      "originalTitle": "Spain handed favourable Euro 2028 route, co-hosts must qualify",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--xMhGQ_KG--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-06T192406Z_1_LYNXMPEMB50GC_RTROPTP_3_SOCCER-EURO-DRAW.JPG?itok=BxSmozW0",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://www.channelnewsasia.com/sport/spain-handed-favourable-euro-2028-route-co-hosts-must-qualify-6608156",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Spain handed favourable Euro 2028 route, co-hosts must qualify",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-71f5301c3d20",
+      "title": "Zelenskyy in UK for visit aimed at 'strengthening' cooperation",
+      "originalTitle": "Zelenskyy in UK for visit aimed at 'strengthening' cooperation",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--XXjceJvE--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/07/afp_20261014_d3ar89y_v1_highres_britainukraineconflictdiplomacy.jpg?itok=1ph0R3di",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:07:01Z",
+      "url": "https://www.channelnewsasia.com/world/volodymyr-zelenskyy-vist-uk-andy-burnham-6608131",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Zelenskyy in UK for visit aimed at 'strengthening' cooperation",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b89da4c10ce3",
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "originalTitle": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/17b32d81-ce4a-4219-bc83-5b8d96451ddf/AAABleiqmYs/AAABnSSvrFg/16x9-big/riad-107.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:59Z",
+      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff - sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ab633349a150",
+      "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+      "originalTitle": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/7837fc57-9450-420c-8ed2-8ab3c2284488/AAABokzBtzk/AAABnSSvrFg/16x9-big/meloni-le-pen-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:58Z",
+      "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6faddb5ca4b4",
+      "title": "Eisenkot will Israel mit Minderheitsregierung führen",
+      "originalTitle": "Eisenkot will Israel mit Minderheitsregierung führen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/af9e8c86-3686-4e76-8ed5-6143e66d8082/AAABokzU698/AAABnSSvrFg/16x9-big/eisenkot-128.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:57Z",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er werde eine Minderheitsregierung bilden. Damit wäre die rechtsreligiöse Regierung Netanjahu Geschichte.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb314883d7b3",
+      "title": "Erinnerungskultur und AfD: Hat Deutschland versagt?",
+      "originalTitle": "Erinnerungskultur und AfD: Hat Deutschland versagt?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/76974085_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:56Z",
+      "url": "https://www.dw.com/de/erinnerungskultur-und-afd-hat-deutschland-versagt/a-80130764?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Deutschland wollte aus den Verbrechen des Nationalsozialismus lernen. Doch mit dem Aufstieg der AfD stellen Historiker, Überlebende und Minderheitenvertreter nun grundlegende Fragen.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4c10fd4ce811",
+      "title": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
+      "originalTitle": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:56Z",
+      "url": "https://www.dw.com/de/wef-millionen-jobs-kommen-hinzu-weiterbildungslücke-wächst/a-80152975?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Bis 2032 dürften laut einer Studie des Weltwirtschaftsforums deutlich mehr Arbeitsplätze entstehen als wegfallen. Doch vielen Menschen fehlt die nötige Qualifikation für neue Stellen.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-280ba97886da",
+      "title": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
+      "originalTitle": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:56Z",
+      "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die Grünen fordern auf ihrem Parteitag, mehr auf die verunsicherten Menschen zuzugehen. Die mögliche Wahl eines AfD-Kandidaten zum Regierungschef in Sachsen-Anhalt liegt wie ein Schatten über dem Treffen",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c71eb238b8c7",
+      "title": "前橋市「クマの行動、想定外」 静かな住宅街に響き渡った5発の銃声",
+      "originalTitle": "前橋市「クマの行動、想定外」 静かな住宅街に響き渡った5発の銃声",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261206003040_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:54Z",
+      "url": "http://www.asahi.com/articles/ASVD63R8LVD6UTNB00KM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：前橋市「クマの行動、想定外」 静かな住宅街に響き渡った5発の銃声",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-67ecf2cabc19",
+      "title": "滝川クリステルさんの車が警備員と息子に衝突 港区のスーパー駐車場",
+      "originalTitle": "滝川クリステルさんの車が警備員と息子に衝突 港区のスーパー駐車場",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261206002644_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:54Z",
+      "url": "http://www.asahi.com/articles/ASVD6323NVD6UEFT00LM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：滝川クリステルさんの車が警備員と息子に衝突 港区のスーパー駐車場",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3d73007c903f",
+      "title": "JR中野駅西側で新駅舎と南北通路が開業 周辺で進むタワマン再開発",
+      "originalTitle": "JR中野駅西側で新駅舎と南北通路が開業 周辺で進むタワマン再開発",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261206001813_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:54Z",
+      "url": "http://www.asahi.com/articles/ASVD61TRWVD6OXIE00HM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：JR中野駅西側で新駅舎と南北通路が開業 周辺で進むタワマン再開発",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cbcc606a7221",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "originalTitle": "California could be the first state to require standards for powerful AI models",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7b6c88ed80cc",
+      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "originalTitle": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a380fd273b1c",
+      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "originalTitle": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4a4178c63da7",
+      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+      "originalTitle": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f255bc56c0ef",
+      "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+      "originalTitle": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/10/1920x1080/skynews-gadi-eisenkot-yashar_7380023.jpg?20261018165046",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b3a5d47382fc",
+      "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+      "originalTitle": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-bondi-sydney_7425890.jpg?20261206105259",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:53Z",
+      "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-566cf0f8164a",
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "originalTitle": "Israeli strike kills Hamas military chief in Gaza",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:49Z",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8db1927af274",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "originalTitle": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:45Z",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-690daadeb73d",
+      "title": "「為什麼總是年紀大的人做決定？」法國高中生籲下修投票年齡至16歲引論戰",
+      "originalTitle": "「為什麼總是年紀大的人做決定？」法國高中生籲下修投票年齡至16歲引論戰",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/07/5665016_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:06:41Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5665016",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "在歷經數個月街頭示威、要求改善校園學習環境後，法國部分高中生進一步呼籲修法，讓16歲與17歲的青少年能在明年的總統大選中投票。 法新社報導，在一場巴黎示威活動中，17歲...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c62d6d6048c0",
+      "title": "飛航追蹤資料：美國註冊政府專機降落莫斯科 未公布訪問行程",
+      "originalTitle": "飛航追蹤資料：美國註冊政府專機降落莫斯科 未公布訪問行程",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:06:40Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5665026",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "飛航追蹤資料顯示，一架在美國註冊的波音757-200型政府行政專機今晚降落俄羅斯首都莫斯科。 路透社報導，這架註冊編號為N874TW、由美國司法部營運的飛機，從拉脫維亞首都里加（Riga）...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e06b4293a88",
+      "title": "甘比亞選委會：現任總統巴羅贏得第3任期",
+      "originalTitle": "甘比亞選委會：現任總統巴羅贏得第3任期",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-06T20:06:38Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5665027",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "西非國家甘比亞選舉委員會宣布，總統巴羅今天以39%的得票率贏得第3個任期，獲得新的民意授權，在執政10年後繼續掌權。 法新社報導，獨立選舉委員會（Independent Electoral...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-04c051c848ef",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "originalTitle": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=carette.xyz&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:06:35Z",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2a277be37ec7",
+      "title": "Embedded Rust from Scratch",
+      "originalTitle": "Embedded Rust from Scratch",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=rodrigodd.github.io&sz=64",
+      "bannerImage": "https://rodrigodd.github.io/assets/embedded-rust-from-scratch/pic32cm-pl-curiosity-nano.webp",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-06T20:06:35Z",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ff5c3ae049ba",
+      "title": "South Korean minister nominee apologises for Singapore remarks - CNA",
+      "originalTitle": "South Korean minister nominee apologises for Singapore remarks - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:06:30Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHF3VDI5cHN0Q1pNdHNsYmh4Qm5MYzdzLWdhZ2pzVFhiUDJJZktiRkswdVo0WDFQMU5YOVlleng2Z2Q4N1RRbnZ6VlJfcUhaYWVwS0lqazBod2txMUtSSmY0WlV5UDBHQmk2akFwdFJWdE9tZFpqQ29FZEw1YzFVSkl4SjB5cWd3NzBlS2lhc2dtRXM?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "South Korean minister nominee apologises for Singapore remarks CNA Interior minister nominee's education, past and even IQ under fire as opposition questions credibility Korea JoongAng Daily South Korean minister nominee slammed over ‘filthiest’ Singaporeans comment South China Morning Post People Power Party Demands H",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d9031c74f5b5",
+      "title": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions - CNA",
+      "originalTitle": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:06:30Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGNzM0x5MFUtYkhROGVPdHBJSGJWTmNSLWRmZnhGbmIwTVEwcnc1a0Fia041Wk9wcXR6cjFxcmp0MHpLYmJSWWpYR01OV3B4MEg5QllZUF81Q0J4WEhUaE8zQmdxVEUyb18zd1FIZ2ZtNkYwTmF6eThxZXkycVRmcE5iQ1pXNzZhQzJZRkFhb2hneDhLNWNQVWlQYkJZMGlmTEdMbWp3cWZUcjFaYV9FQVVaTFBYQQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions CNA Johari, Amir to assess impact of US chip export restrictions - Anwar Malaysiakini Anwar to discuss US chips restrictions with Indonesian president Free Malaysia Today Malaysia to diversify investment sources amid potential US chip curbs, s",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-44eceee09c8d",
+      "title": "Fewer budget airlines, higher fares? What Jetstar Airways' exit could mean for Singapore travellers - CNA",
+      "originalTitle": "Fewer budget airlines, higher fares? What Jetstar Airways' exit could mean for Singapore travellers - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-06T20:06:30Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFZ5SmZidHItTkpieVJZdGpFc2VoMUhfUUZLeFd5RDZsOHpJcklqRGhQVkswazVYN2Iydy1xVkxXc3BocmtCeGQ4RnJZakZwd3BNUjRENzRrWnBwS3BrNnMwSkQ0UU1laXh5WjlNbTRFU09SLVA5d2c5YWtkMW93TlFJVnFtYlpxRHROQ0l1RG5xS1dIS19hcndJV0JFYWROVFB6VQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Fewer budget airlines, higher fares? What Jetstar Airways' exit could mean for Singapore travellers CNA Jetstar to cease Singapore flights from mid-2027 AsiaOne.com Jetstar to Exit Singapore's Changi Airport Routes Wisevoter Jetstar Withdraws Singapore Flights From Three Australian Cities but Retains Bali Services Rus ",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a05b2650eb22",
+      "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt - tagesschau.de",
+      "originalTitle": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96cG5pdUZfREt5bUVKVFQ2eC1zU3RfSkZ4bmU1M1FfbS1hSG1ka21iXzJNZ0hZejlHbWRMR09ZeEpOWk1uM1ZfQ3dkb2Uwa2lBMmRnd1EycnQtOXQwV2Rjc2lqcEgzWmpEU05qZQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt tagesschau.de Ministerpräsidentenwahl in Sachsen-Anhalt: CDU plant eigenen Kandidaten gegen Siegmund BILD Ministerpräsidenten-Wahl: So will die CDU Ulrich Siegmund im letzten Moment ausbremsen WELT Sachsen-Anhalt: Überraschende Wendung – CDU bleibt ",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2b82c4363e25",
+      "title": "Grünen-Parteitag debattiert über KI: Grüne wollen europäischen Ausbau von künstlicher Intelligenz - taz.de",
+      "originalTitle": "Grünen-Parteitag debattiert über KI: Grüne wollen europäischen Ausbau von künstlicher Intelligenz - taz.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "taz.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=taz.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVHNWbGJ3LVJMVFdoZF9ZRnlxRmhFWl9WRm9GZ19sUGUyT25vblVSa1JCbG9fTEtOZGJJckpMZEtQUko5ZTBMRHZlY0xYUEhNUlpYYS1VU3NPNDlvWU0wYzN1VWtYanFiZ0dxU3BxOA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Grünen-Parteitag debattiert über KI: Grüne wollen europäischen Ausbau von künstlicher Intelligenz taz.de Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr tagesschau.de Kommentar: Die Grünen – „Wirtschaftspartei“ mit doppeltem Boden Handelsblatt Acht Lehren des Grüne-Parteitags: Geht's auch ohne eine Annalen",
+      "keyChanges": [
+        "來源：taz.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb34944befbc",
+      "title": "Streit um Nähe zur AfD: Wagenknecht bedauert Austritt von BSW-Gründungsmitgliedern - Tagesspiegel",
+      "originalTitle": "Streit um Nähe zur AfD: Wagenknecht bedauert Austritt von BSW-Gründungsmitgliedern - Tagesspiegel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Tagesspiegel",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesspiegel.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbi1McElPS2t1STd5SUc4NzZGT1k1NW1FQmlaMVl0VUZTWklhMG93NFFNYUFoUHVmWE5CMFpPTGQ3TEc5VGZsOWhHaWg2bFA0bGU1M25lZWViWURZZjBYdW1URkEzN0d6RTFwaUozcUJjQlpEaWFvcGFJNUNsZ1F3SURhTXBId1gwNTJQTEtOaVowTzhOanFmeEpjbDFhZ2VUeFNfdnFQazZuLVZFaG5ob01zMFhJYldxQUNQVGtGeVNIWEI1aVJnTXpEYWFweUZE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Streit um Nähe zur AfD: Wagenknecht bedauert Austritt von BSW-Gründungsmitgliedern Tagesspiegel Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken tagesschau.de BSW: Frühere Vertraute legen gegen Wagenknecht nach - weitere Austritte Spiegel Wegen AfD-Kurs: Weitere Mitglieder erklären Austritt aus BSW STE",
+      "keyChanges": [
+        "來源：Tagesspiegel（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-aa9faade12dc",
+      "title": "‘비주류 수장’ 자처한 정청래…여당 내홍 격화 불가피 - 한겨레",
+      "originalTitle": "‘비주류 수장’ 자처한 정청래…여당 내홍 격화 불가피 - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ob0JuS0pHcDlBWXc0Y3ZnZU5YSU93NC1kbE95NmtBYklJVkdpR3Z4R2JaNDlZeS1zZWs0Nkwwc2pPNkhfUGRSeldjbnFVOTJDYTlPa1RHOWgwTm50OS02OWFtbktFbF9fLVRHc1VQcWc4X2df?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "‘비주류 수장’ 자처한 정청래…여당 내홍 격화 불가피 한겨레 靑 만찬 하루 전날, 정청래 ‘反김민석’ 깃발 동아일보 만찬 전날 \"할 말 하겠다\"…반기 든 정청래, ‘마이웨이’ 예고 JTBC [사설] 민생은 아우성인데 계파 갈등에 허우적대는 여당 세계일보 정청래, 김민석 체제에 반기 ...“당 개혁·쇄신 앞장 설 것” YTN",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e7c214a4195d",
+      "title": "한준호 학력 의혹 엄호 나선 민주당, “방어 어려워” 당혹감도…‘지명 철회·강행 다 나쁘지 않다’는 국힘 - 경향신문",
+      "originalTitle": "한준호 학력 의혹 엄호 나선 민주당, “방어 어려워” 당혹감도…‘지명 철회·강행 다 나쁘지 않다’는 국힘 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQ0FqNHp3bVBNYlRvVHhJVFJaUHA5V01rMG9xRFVUZWlLeUF5cDFZbDF3WjNjSzJvMjRubFNRZ25vNFFnSl9KRVYxbkZMQnF5dEQyZXFIcW5rd9IBX0FVX3lxTE1rbzFnSXhLN2ZMOW45aTFBbncyN0dNbzdzeTlwSmtPSXVkcEozZkpNWndSMVQySG10QUpIdFduWDBjck5Ca0syV3hmZEktdDJxTDRCaE1GWjRld2tnai1N?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "한준호 학력 의혹 엄호 나선 민주당, “방어 어려워” 당혹감도…‘지명 철회·강행 다 나쁘지 않다’는 국힘 경향신문 주진우 \"한준호 석사논문 덧셈·뺄셈도 틀려\"‥국힘, 연일 총공세 MBC 뉴스 한준호, 인종 차별-싱가포르 비하 논란… 뒤늦게 외신 통해 “경솔한 표현에 사과” 동아일보 ‘학력 누락’으로 고발당한 한준호···법조계 “범죄 혐의 성립 쉽지 않을듯” 경향신문 민주, 한준호 학력 논란에 \"오세훈도 편입\"…오세훈 측 \"물타기 말라\" 연합뉴스TV",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7290bc6f24a8",
+      "title": "희생자 수 맞춰 13명이 쐈다... 美 81년만에 ‘응보 총살형’ - 조선일보",
+      "originalTitle": "희생자 수 맞춰 13명이 쐈다... 美 81년만에 ‘응보 총살형’ - 조선일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "조선일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.chosun.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-06T20:06:29Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNXBJYnJwSmtKMTczMU82YV8tWS14Wk5jSE0wZm9ZdnJvZGZTRElDTzlhU2Z1U2pMWENnbFotQkxFTFdua1BndjhnMFdaT2tGS1BWVWQ0OV9vS2hCVlpoV3Q1UFJfZnJFV3pNRU9vdTF1LXdRU01MSGdXOGN4Njg3amx3T0wtOC1faF93ZGtQYXY4dzQzTUxuYm03S3Zsdw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "희생자 수 맞춰 13명이 쐈다... 美 81년만에 ‘응보 총살형’ 조선일보 美, 군기지 총기난사범 81년만에 총살형… 사형 찬반논란 재점화 동아일보 미군, 81년 만에 총살형 집행…단죄의 극단화 ‘트럼프식 정의’ 경향신문 미군, 81년 만에 총살형 집행…트럼프, 생중계는 취소 머니투데이 미군, 2차대전후 첫 총살…군의관 출신 ‘13명 살해범’ 처형 서울경제",
+      "keyChanges": [
+        "來源：조선일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d870ec702e9",
+      "title": "「捕獲できていれば今日の被害なかった」クマ襲撃2人軽傷で前橋市長陳謝 緊急銃猟で駆除 - 産経ニュース",
+      "originalTitle": "「捕獲できていれば今日の被害なかった」クマ襲撃2人軽傷で前橋市長陳謝 緊急銃猟で駆除 - 産経ニュース",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "産経ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sankei.com&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:26Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12OEVhY0hrdU1rVWRmMy1HeDdGVi10VGFlZkNBZzk3MDVWRWQ3ZEFmVWdrUF92U2p6OFFVRkltR3dFaHo0VGpnU2hjNHNmbVY0akR2Sk1senNKWjRWRndWZXZXbUhySTFuSTNyLUpZS0ZBWUhyTlE?oc=5",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "「捕獲できていれば今日の被害なかった」クマ襲撃2人軽傷で前橋市長陳謝 緊急銃猟で駆除 産経ニュース 前橋市のクマ巡る対応 専門家指摘 Yahoo!ニュース ■クマ襲撃で2人軽傷 沖縄タイムス社 クマ1頭を緊急銃猟で駆除 前橋･小川市長が謝罪「被害が出てしまった」 住民2人が襲われけが 雨による水位上昇を嫌がりクマが逃げ出したとの見立て示す ｄメニューニュース 排水路出口の板に引き破った形跡 前橋でクマに襲われ2人けが [写真特集3/12] 毎日新聞",
+      "keyChanges": [
+        "來源：産経ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dcf05d83049e",
+      "title": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行 - 読売新聞",
+      "originalTitle": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:26Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQR1hmc0dpT2JPNGx1MzNnLWVKWEtwblU4WS1Ha1B6c0Q3b1RwSHR6SU5LcTZKUWpSQldqU0tKTGZhUGJrZEhiYTZpMzA3blBmZ3VpU0kwZTV1Q0pMdk1BeGln?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行 読売新聞 元少佐の銃殺刑を執行 アメリカ軍 Yahoo!ニュース 米軍、第2次大戦中以来の銃殺刑を執行 立ち会いの記者「非現実感」 [トランプ再来] 朝日新聞 米軍、基地襲撃の死刑囚に銃殺刑を執行 BBC 米軍が13人殺害の元軍医に銃殺刑執行 死刑制度議論にも影響 NHKニュース",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3c57e61c34da",
+      "title": "ネタニヤフ暫定首相「ハマス軍事部門トップ殺害」、今回で５人目…政権交代の動きけん制か - 読売新聞",
+      "originalTitle": "ネタニヤフ暫定首相「ハマス軍事部門トップ殺害」、今回で５人目…政権交代の動きけん制か - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-06T20:06:26Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12NWZFM3NiOVBKLTJCbUpuTnlteVJkWVFaWUhLeFBVUGxzMWlOdm4tNjB1Mk9oa2syMU8wWDk2ZnFUM0M0dGQzLVBPamRIS0I0b0JBZFY3V0pXVFFyenVCNGpn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "ネタニヤフ暫定首相「ハマス軍事部門トップ殺害」、今回で５人目…政権交代の動きけん制か 読売新聞 イスラエル、ハマス軍事トップを殺害 ネタニヤフ氏「報い受けさせる」 日本経済新聞 退陣危機ネタニヤフ氏 ガザ攻撃発表 テロ行為関与のハマス軍事部門トップを標的に（テレビ朝日系（ANN）） Yahoo!ニュース イスラエル軍、ガザ地区北部を空爆 ハマスの軍事トップを殺害 毎日新聞 現地と日本の橋渡し役に ガザに派遣された救急医の思い 朝日新聞",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7b26d954d252",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "originalTitle": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bf7a359e585c",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "originalTitle": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9ec6bd68a3e3",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "originalTitle": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0043986f58cc",
+      "title": "Tottenham Hotspur 1-1 Arsenal: How the players rated - BBC",
+      "originalTitle": "Tottenham Hotspur 1-1 Arsenal: How the players rated - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xdWwwNFZpcDV1bW94SU9pTWdfYms0ZGJmQnFBaVhacWZRT0RKYzJrdklFQkhrdFcxRkF1SENxV0tLLXdPYUQxXzR4QkVOWFpPZmJwSTdOZ3RXeTRlSUxob3BlamhqZGxo?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Tottenham Hotspur 1-1 Arsenal: How the players rated BBC Gabriel rescues derby point for Arsenal after Kudus’ spectacular Spurs strike The Guardian Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions' ESPN Vote for your Player of the Match | Spurs 1-1 Arsenal Tottenham Hotspur Spurs 1-1 Arsenal: ",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4b440494b9bc",
+      "title": "Eisenkot to become Israel’s new PM, ousting Netanyahu and promising change - The Guardian",
+      "originalTitle": "Eisenkot to become Israel’s new PM, ousting Netanyahu and promising change - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaTVrbU5ZLVl0UXFrY2gyWmk1TTYyckxzemdiNmxtbGplNWVqbmdHRGNEN3o1QnNzQ3BCdmNXVllBRi1KWTI4TS10WW9GUHFxSGU3UGo3RXNDOHo5d2p6cGxNbjkwU0xvaEtERnl5MkpJREZLV1E0ekUzeTg3ZGlpR2V6TnBsdVNCUFNOM3phd0dKMF9rQkpWRTJnT01TOUJhSXQzd2NR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Eisenkot to become Israel’s new PM, ousting Netanyahu and promising change The Guardian Israel latest: Eisenkot says he has reached deal to become next PM Sky News Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government CNN Eisenkot tells Herzog he has formed a government, paving way for Neta",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-462f09b76fb7",
+      "title": "UK business secretary rejects calls for new law to regulate AI - The Guardian",
+      "originalTitle": "UK business secretary rejects calls for new law to regulate AI - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-06T20:06:10Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "UK business secretary rejects calls for new law to regulate AI The Guardian See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-89313d7b090e",
+      "title": "Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News",
+      "originalTitle": "Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NBC News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nbcnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWJIcm12aF9DOEVxcGhGaFhINk5qQWVWc0p0dGNtdkRzaHk0Y3lRWVBRMHZNY040cUFOYzJFRURKeURxVU42YzZLUGdmWVkwOGZOc2NlcWM3V0pZVUp0TE5sZEtpOWdzMjhaWV9LVWZ5ZldmR3k2cVpBUnEyaW5xLVdybTNaQTg0UktkS1AzRFoyY0dBXzRSSEx0aDh4dw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Sen. Chuck Schumer says he will not seek re-election in 2028 NBC News Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader The Guardian Schumer’s Decision Comes After Mounting Criticism From Other Democrats The New York Times Senate Democratic leader Chuck Schumer won't seek reelection in 2",
+      "keyChanges": [
+        "來源：NBC News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-76bb48f2261e",
+      "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "originalTitle": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Reuters",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief PBS Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad The New York Times Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A t",
+      "keyChanges": [
+        "來源：Reuters（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ebccf19c5c1f",
+      "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government - CNN",
+      "originalTitle": "Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government - CNN",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CNN",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cnn.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government CNN Live Updates: Gadi Eisenkot Reaches Deal to Form Government in Israel The New York Times Israel’s Eisenkot says he has formed a coalition to oust Benjamin Netanyahu NBC News Eisenkot tells President Herzog he succeeded in forming a g",
+      "keyChanges": [
+        "來源：CNN（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-074218f02862",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "originalTitle": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4571459639fb",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "originalTitle": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a520eea4cefa",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e51bd08dfc58",
+      "title": "Apple could build an App Store for AI agents",
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, ess",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7996753beef3",
+      "title": "The uncredited father of the CD has died",
+      "originalTitle": "The uncredited father of the CD has died",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0%2C10.737667300434%2C100%2C78.524665399133&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would ha",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-405a733c0c06",
+      "title": "YouTube is demonetizing AI music",
+      "originalTitle": "YouTube is demonetizing AI music",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-06T20:06:09Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' vo",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-da7101e9cf44",
       "title": "Why ChatGPT does not recommend my website: six causes, in the order to check them",
