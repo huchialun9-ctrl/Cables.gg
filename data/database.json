@@ -1,8 +1,3176 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-12T05:30:43Z",
-  "totalRecords": 3256,
+  "lastUpdated": "2026-12-12T21:50:22Z",
+  "totalRecords": 3344,
   "entries": [
+    {
+      "id": "cbl-122b762030b3",
+      "title": "Retainer billing with Google Sheets and Apps Script: one statement per client, chased to the due date",
+      "originalTitle": "Retainer billing with Google Sheets and Apps Script: one statement per client, chased to the due date",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq4axp13jadsz5frjrvox.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:46Z",
+      "url": "https://dev.to/aibizautomation/retainer-billing-with-google-sheets-and-apps-script-one-statement-per-client-chased-to-the-due-33l",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Aggregate monthly hours, render a PDF statement from a Docs template, chase the due date in stages, and mark the money when it lands in the ledger. AI disclosure. This post was drafted with an AI assistant from design notes, sheet layouts and reference code, then reviewed and corrected before publishing. Tagged #ABotWr",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8da8d827594d",
+      "title": "Designing AI-Powered Medication Reconciliation Across Disconnected Healthcare Systems",
+      "originalTitle": "Designing AI-Powered Medication Reconciliation Across Disconnected Healthcare Systems",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fau1j96k7uskdsa513d5y.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:46Z",
+      "url": "https://dev.to/onyedikachi_onwurah_00ba3/designing-ai-powered-medication-reconciliation-across-disconnected-healthcare-systems-468h",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Medication reconciliation becomes more complex when patients receive care from multiple healthcare facilities with different electronic prescribing and documentation systems. A medicine may appear in several records, but the associated instructions may differ. For example, one system may contain an updated dosage follo",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fbd678662e91",
+      "title": "When copying text from a PDF gives you symbols: why it happens, and a short check",
+      "originalTitle": "When copying text from a PDF gives you symbols: why it happens, and a short check",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp0b19c06d75ptp2twuqm.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:46Z",
+      "url": "https://dev.to/fetchloom/when-copying-text-from-a-pdf-gives-you-symbols-why-it-happens-and-a-short-check-2jc4",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "The PDF looks normal on screen. You copy a paragraph, or run it through a text extractor, and get this: 3 \\x01\\x04\\x05\\x06\\x04\\x07 \\x01\\t\\n\\x04\\x07 \\x01\\x0b\\x0c \\r\\x0e\\x0f\\x10\\x11\\r\\n 1\\x18\\x08\\x1e\\x1f That is the start of page 3 of the World Health Organization's constitution in Arabic, as published on the WHO website",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3035709a4109",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "originalTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Technology 科技新聞",
+      "sourceId": "src-gb-bbc-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:51:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "keyChanges": [
+        "來源：BBC Technology 科技新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-462adde8e8ab",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "originalTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:51:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b1594889c786",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "originalTitle": "Data centers are eyesores. Better design could help more than just their looks",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:35Z",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ce290ee9ba4f",
+      "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+      "originalTitle": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:31Z",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7dfc8d5c25e4",
+      "title": "熱木星怎麼來的？研究：銀河系潮汐與寬雙星聯手把巨行星推向主星",
+      "originalTitle": "熱木星怎麼來的？研究：銀河系潮汐與寬雙星聯手把巨行星推向主星",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/07113657/hot-Jupiter.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://technews.tw/2026/12/13/galactic-tidal-forces-may-help-create-hot-jupiters/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "熱木星是指軌道位置十分接近主星、公轉週期短於 10 天的氣體巨行星，但它們如何抵達如此靠近主星的位置，至今仍是 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2f5714950182",
+      "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+      "originalTitle": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2025/07/15095650/SunAndPSPCover_Landscape.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "太陽黑子相撞產生的龐大能量，可能是太陽最強烈爆發的推手。美國國家科學基金會國家大氣研究中心（NSF NCAR） […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d62a94f48ee0",
+      "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
+      "originalTitle": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2025/10/16102052/Nuscale-Power-SMR.US_.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://technews.tw/2026/12/12/texas-345m-nuclear-energy-x-energy-grants/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "美國德州加速推動先進核能產業發展，德州先進核能辦公室（TANEO）近日宣布，透過德州先進核能發展基金，向 14 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cbb9b8669096",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "originalTitle": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-672fda56281e",
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "originalTitle": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/master/pass/trappist.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0626a38f3862",
+      "title": "The Arctic Gets a Failing Report Card for 2026",
+      "originalTitle": "The Arctic Gets a Failing Report Card for 2026",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b1a63147618cd7046ba42b2/master/pass/GettyImages-1288858789.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:27Z",
+      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7c1af62bb05e",
+      "title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+      "originalTitle": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/tw_ets_960x420.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:51:24Z",
+      "url": "https://www.ithome.com.tw/news/181260",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "環境部於周五（12/11）宣布啟動總量管制排放交易（Emissions Trading System，ETS）試行計畫，在現行碳費制度的基礎上，進一步建立碳排放交易市場。環境部與臺灣碳權交易所、歐洲能源交易所（EEX）合作建置碳排放交易試行平臺，將於2027年及2028年展開為期兩年的試行計畫，初估涵蓋19家企業集團、36家公司及約127座工廠，試行期間的拍賣及交易均不涉及實際金流收付。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3ae9ddcb38bf",
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "originalTitle": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dc2f9cec2c47",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "originalTitle": "Belgrade rallies to help victims of deadly factory explosions",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-21.34.29-1797111383.png?resize=1200%2C675",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad2a9596d7ee",
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "originalTitle": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797111281.jpg?resize=1200%2C675",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-71661e2ed01b",
+      "title": "Iran's Mojtaba Khamenei declines title of top religious authority",
+      "originalTitle": "Iran's Mojtaba Khamenei declines title of top religious authority",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Vahid Salemi, AP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/5e8cb464-f671-11f1-a6cc-79671445f994/w:1024/p:16x9/AP26300806078295.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Iran's supreme leader Ayatollah Mojtaba Khamenei rejected calls by ​some ‌clerics ⁠and supporters to act as ‌a Marja, a top authority in Shia Islam, Iran's state media reported on Saturday. Khamenei has not appeared in public since his appointment as supreme leader and communicates only through written messages broadca",
+      "keyChanges": [
+        "來源：© Vahid Salemi, AP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-aeb51a112dde",
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "originalTitle": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Saul Loeb, AFP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/6755f4ec-f587-11f1-a9d2-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E24Q6ZX-v1-HighRes-776604130.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian buses killed 25 people. Trump said he urged Ukrainian President Volodymyr Zelensky to travel to Moscow for peace negociations in a tense phon",
+      "keyChanges": [
+        "來源：© Saul Loeb, AFP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb4661e477f8",
+      "title": "Accident or Sabotage? Serbia’s factory disaster",
+      "originalTitle": "Accident or Sabotage? Serbia’s factory disaster",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/d2880026-f64e-11f1-9fce-2733bb4eb9ba/w:1024/p:16x9/the-Prva-Iskra-Baric.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:51:23Z",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "There are significant rescue operations still ongoing as we go to air in the Serbian town of Barič, about 30 kilometres south-west of Belgrade.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c492e6b84998",
+      "title": "Aussie athletics prodigy sets 2027 target ahead of LA Olympics",
+      "originalTitle": "Aussie athletics prodigy sets 2027 target ahead of LA Olympics",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/a1559c552caf75b90fb8bbf55319053c?impolicy=wcms_watermark_news&cropH=2302&cropW=4092&xPos=0&yPos=72&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:22Z",
+      "url": "https://www.abc.net.au/news/2026-12-13/athletics-cameron-myers-2027-world-championships-australia/107492930",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The Olympics may loom on the horizon, but Cameron Myers has unfinished business to take care of before turning his attention to the 2028 Games in Los Angeles.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-398f5758ec3a",
+      "title": "Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first",
+      "originalTitle": "Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/bb18371fa6d5fddd85b4f7b1c745baa0?impolicy=wcms_watermark_news&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:22Z",
+      "url": "https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Corey Rocchiccioli's rollercoaster debut continues, and Matt Renshaw puts an old adage to the test as Australia battles to an unwanted Cummins-era first. Here are the quick hits from day four of the first Test in Perth.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d4470eb79324",
+      "title": "Less than a minute to open scoring for Newcastle",
+      "originalTitle": "Less than a minute to open scoring for Newcastle",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ac5c5884b40d917697bc42fca4c85ff48c8b0907",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:22Z",
+      "url": "https://www.smh.com.au/sport/soccer/less-than-a-minute-to-open-scoring-for-newcastle-20261213-p61lzw.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Newcastle took just 55 seconds to open the scoring over Ipswich City in their 3-0 rout.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f834b40aa8b9",
+      "title": "Perth Test: Day four wrap",
+      "originalTitle": "Perth Test: Day four wrap",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/475987006f740dc1dfb46daf67c5cb5db0a3e3b7",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:22Z",
+      "url": "https://www.smh.com.au/sport/perth-test-day-four-wrap-20261213-p61lzs.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Dan Brettig and Adam Collins break down the fourth day’s play at stumps in Perth.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-219e43c4331e",
+      "title": "New Zealand closing in on victory",
+      "originalTitle": "New Zealand closing in on victory",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/fe9f354327705332cc8a013bf677f25a89b7a67a",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:22Z",
+      "url": "https://www.smh.com.au/national/new-zealand-closing-in-on-victory-20261213-p61lzr.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Australia is being chased down by New Zealand, who look like the only side who will be able to take victory in Perth for the first Test.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7851611c2af8",
+      "title": "HPB fitness trackers will sport new function that nudges sedentary users to move",
+      "originalTitle": "HPB fitness trackers will sport new function that nudges sedentary users to move",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/800348c46d11138c7fdfc880930ea864d39cc7d11f47d9f534b4112a2b8df56e?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:21Z",
+      "url": "https://www.straitstimes.com/singapore/health/hpb-fitness-trackers-will-sport-new-function-that-nudges-sedentary-users-to-move",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The Health Promotion Board plans to buy at least 400,000 trackers over two years.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c107b017e588",
+      "title": "Big Bash season launches in India as Scorchers down Renegades",
+      "originalTitle": "Big Bash season launches in India as Scorchers down Renegades",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/1ca83fe22f4ee6585f6f48fd08c1065a?impolicy=wcms_watermark_news&cropH=2512&cropW=4466&xPos=0&yPos=233&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:51:21Z",
+      "url": "https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The BBL season opens in India, as the Scorchers overcome a shaky start to down the Renegades.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8ca7b0b3bd7f",
+      "title": "Teochew pioneer Seah Eu Chin’s grave under study for retention in new Toa Payoh West neighbourhood",
+      "originalTitle": "Teochew pioneer Seah Eu Chin’s grave under study for retention in new Toa Payoh West neighbourhood",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/9c94873654ae463aee1941cabf2cd1737430dff988bb7b7d8d5e5e8f1f3bb916?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:20Z",
+      "url": "https://www.straitstimes.com/singapore/teochew-pioneer-seah-eu-chins-grave-under-study-for-retention-in-new-toa-payoh-west-neighbourhood",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Seah was buried in December 1883, after he died aged 78.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f0070f51f271",
+      "title": "Singapore cyberdefenders cancel year-end leave, work longer as AI-fuelled attacks surge",
+      "originalTitle": "Singapore cyberdefenders cancel year-end leave, work longer as AI-fuelled attacks surge",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/1958305e0b6e7b990e524faa682330babe48935e001e6393627e3ba7ff03ec42?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:20Z",
+      "url": "https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Data breaches across the Republic began escalating around October.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0f75dc2c1d45",
+      "title": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
+      "originalTitle": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/12/AEN20261212002100320_02_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://en.yna.co.kr/view/AEN20261212002100320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 12 (Yonhap) -- North Korea on Saturday criticized Japan's recent dep...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b35cacc6a13b",
+      "title": "(LEAD) College students rise up against chief justice's impeachment",
+      "originalTitle": "(LEAD) College students rise up against chief justice's impeachment",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/cms/2026/10/01/06/PCM20261001000006990_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://en.yna.co.kr/view/AEN20261212001351315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 12 (Yonhap) -- Students at major universities are speaking out again...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6c22fed6b5d5",
+      "title": "Gwangju FC staying put in K League 1 for '27 after winning playoffs",
+      "originalTitle": "Gwangju FC staying put in K League 1 for '27 after winning playoffs",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/12/AEN20261212001900315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://en.yna.co.kr/view/AEN20261212001900315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 12 (Yonhap) -- Gwangju FC will stay put in the top league in South K...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2e0e3cd382f6",
+      "title": "Man City’s title hopes take another hit in chaotic Chelsea draw",
+      "originalTitle": "Man City’s title hopes take another hit in chaotic Chelsea draw",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--4D8wbm-b--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T213839Z_1_LYNXMPEMBB0M0_RTROPTP_3_SOCCER-ENGLAND-MCI-CHE.JPG?itok=olHVAKm9",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://www.channelnewsasia.com/sport/man-citys-title-hopes-take-another-hit-in-chaotic-chelsea-draw-6712516",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Man City’s title hopes take another hit in chaotic Chelsea draw",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2c4e24a4292e",
+      "title": "Morocco's Lekjaa wins fourth term as federation chief with eyes on 2030 World Cup",
+      "originalTitle": "Morocco's Lekjaa wins fourth term as federation chief with eyes on 2030 World Cup",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--CV2U60L4--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-12T212009Z_1_LYNXMPEMBB0LT_RTROPTP_3_SOCCER-MOROCCO-LEKJAA.JPG?itok=SL9SRkFm",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://www.channelnewsasia.com/sport/moroccos-lekjaa-wins-fourth-term-federation-chief-eyes-2030-world-cup-6712496",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Morocco's Lekjaa wins fourth term as federation chief with eyes on 2030 World Cup",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-70fc8f5150f5",
+      "title": "What to order this Christmas: Festive takeaways, roast meats and desserts in Singapore",
+      "originalTitle": "What to order this Christmas: Festive takeaways, roast meats and desserts in Singapore",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--a67oBwb6--/c_crop,h_714,w_1269,x_1,y_188/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/09/h1-xmas-takeaways_credit_level_33.jpg?itok=lPF2lGkx",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:51:19Z",
+      "url": "https://www.channelnewsasia.com/luxury/experiences/christmas-takeaways-singapore-2026-6647711",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Hosting Christmas at home? We’ve got the lowdown on festive spreads that require little more of you than setting the table.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-40a76afa04a3",
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "originalTitle": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/4a55202a-6bc9-4b40-b307-b206371b2818/AAABomq5QuI/AAABnSSvrFg/16x9-big/bart-de-wever-106.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:18Z",
+      "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b358e9b576b8",
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "originalTitle": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:17Z",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben meist friedlich.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b5446a3cd00a",
+      "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+      "originalTitle": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/178916ab-db8a-4ba4-ac9d-a4a65a052c0f/AAABomt7b_A/AAABnSSvrFg/16x9-big/puigdemont-390.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:16Z",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cdbfa3774f33",
+      "title": "紀子さま、佳子さま、悠仁さま 首里城再建祝う琉球芸能を鑑賞",
+      "originalTitle": "紀子さま、佳子さま、悠仁さま 首里城再建祝う琉球芸能を鑑賞",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261212003124_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:51:13Z",
+      "url": "http://www.asahi.com/articles/ASVDD3692VDDUQIP01HM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：紀子さま、佳子さま、悠仁さま 首里城再建祝う琉球芸能を鑑賞",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dd70eec9e814",
+      "title": "Barič: Liegt Serbiens Rüstungsindustrie in Schutt und Asche?",
+      "originalTitle": "Barič: Liegt Serbiens Rüstungsindustrie in Schutt und Asche?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:13Z",
+      "url": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die verheerende Explosion in der Munitionsfabrik Prva Iskra in Barič bei Belgrad hat Auswirkungen auf einen bedeutenden Wirtschaftszweig Serbiens: Die Rüstungsindustrie. Die wichtigsten Fragen und Antworten.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8b8fcea758a6",
+      "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "originalTitle": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80209169_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:13Z",
+      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Verwüstete Gebäude, brennende Wohnhäuser und überfüllte Krankenhäuser: Nach den Explosionen in einer Rüstungsfabrik in Barič bei Belgrad herrscht Ausnahmezustand. Die Ursache des Unglücks ist noch unklar.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b80a2577d217",
+      "title": "Cyberangriffe auf zahlreiche Fluglinien",
+      "originalTitle": "Cyberangriffe auf zahlreiche Fluglinien",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/77508399_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:51:13Z",
+      "url": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-64f774481fcc",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "originalTitle": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-225751452bfb",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "originalTitle": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a491355bdc2f",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "originalTitle": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-betancourt-lpfq/00int-betancourt-lpfq-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-34a40201cdf9",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "originalTitle": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5cd8ed6b540d",
+      "title": "トイレ行列問題って 男女差・学校・小便器・解決策…記事まとめ読み",
+      "originalTitle": "トイレ行列問題って 男女差・学校・小便器・解決策…記事まとめ読み",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261212003527_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "http://www.asahi.com/articles/ASVDD3R8BVDDULLI00DM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：トイレ行列問題って 男女差・学校・小便器・解決策…記事まとめ読み",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-53c18695007e",
+      "title": "ドラッグストアでミニカー84点盗んだ疑い、22歳男を逮捕 京都市",
+      "originalTitle": "ドラッグストアでミニカー84点盗んだ疑い、22歳男を逮捕 京都市",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261212004002_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:51:12Z",
+      "url": "http://www.asahi.com/articles/ASVDD4D6NVDDPIHB00FM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：ドラッグストアでミニカー84点盗んだ疑い、22歳男を逮捕 京都市",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e130c4ecdcb3",
+      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "originalTitle": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:08Z",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fb2025a41ac7",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "originalTitle": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:51:04Z",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3e131753336b",
+      "title": "翻版委內瑞拉? 美施壓古巴高層流亡",
+      "originalTitle": "翻版委內瑞拉? 美施壓古巴高層流亡",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/106.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:59Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1782070",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "媒體報導年底可能展開軍事行動 〔編譯管淑平／綜合報導〕美國升高對古巴施壓，力促其領導人流亡，否則可能面臨類似今年初對委內瑞拉的軍事干預行動。紐約時報、大西洋月刊十一日各自引述消息人士披露此事；大西洋月刊指出，行動最快可能本月獲得批准並啟動。 大西洋月刊引述六名了解規劃的消息人士說，「以古巴高層…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-69c8a4aa0aaf",
+      "title": "今年底明年初兩階段停火 俄烏初步同意",
+      "originalTitle": "今年底明年初兩階段停火 俄烏初步同意",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/111.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:58Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1782073",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "〔編譯張沛元／綜合報導〕美國總統川普十一日宣布，俄羅斯總統普廷同意在年底及明年初分兩階段短暫停火，俄烏也將交換共三四〇四名戰俘。烏克蘭總統澤倫斯基表示支持停火提議，並再次邀請川普訪問烏克蘭。不過，俄烏雙方對耶誕節期間是否停火仍有歧見。 耶誕節是否停火仍有歧見 川普在社群媒體發文指出，普廷同意十二…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-64dacf45be3b",
+      "title": "11死1642傷! 塞爾維亞軍工廠爆炸 小鎮快夷平",
+      "originalTitle": "11死1642傷! 塞爾維亞軍工廠爆炸 小鎮快夷平",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/107.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:58Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1782071",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "〔編譯張沛元／綜合報導〕東歐國家塞爾維亞首都貝爾格勒西南方約廿多公里的小鎮巴瑞奇（Baric）的一座國防工業公司的炸藥工廠十二日發生爆炸，造成至少十一人死亡與一六四二人受傷；爆炸巨響連數公里外都清晰可聞，烈火照亮天空，還殃及附近一座工廠、一處卡車停車場與許多民宅。當局已下令疏散全鎮居民，並著手調查肇…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c9ce35096815",
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "originalTitle": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=diff.wikimedia.org&sz=64",
+      "bannerImage": "https://diff.wikimedia.org/wp-content/uploads/2021/07/1-1024px-Wikimedia_Foundation_Servers_2015-54.jpg?fit=1024%2C683",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-12T21:50:57Z",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-77f47a504899",
+      "title": "Decision models in GitHub Copilot",
+      "originalTitle": "Decision models in GitHub Copilot",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "GitHub Changelog",
+      "sourceId": "src-global-github-changelog",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://blog.github.com/changelog-social/new-releases.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:56Z",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "API 變動"
+      ],
+      "aiSummary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "keyChanges": [
+        "來源：GitHub Changelog（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7e9b212fa348",
+      "title": "Incumbent GPS cements Sarawak dominance with landslide state election win - CNA",
+      "originalTitle": "Incumbent GPS cements Sarawak dominance with landslide state election win - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2NoOWdMN0g2SUNENENmNFpXOUZVQUQxOGJoQzJUTDgta21DVXdISlQxeUxYTnd1TWl2TG1ZTDNXVHdfdVA5RFBDZW9RYVR6czVMX0FRS25RRk5LU2NJekVrYkpMRHQ3OElRUndIX0NfZENxQ1V1ZWw3WGFpVnMzdkp2Vzg5YzhzdWdFUkFmWWtvN05VZzdrV2w4VEhKbW1tLUhZRFVqOFJGQ0x6TmFn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Incumbent GPS cements Sarawak dominance with landslide state election win CNA Sarawak votes in state election with two-thirds of seats up for grabs CNA Sarawak election: GPS officially secures 77 seats to surpass simple majority, misses clean sweep The Straits Times Polls close at Malaysia’s oil-rich Sarawak as ruling ",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d64c1a7a4b30",
+      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - CNA",
+      "originalTitle": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDdLVEZTV1JRRnlUOVVaa1FfOVg1c2ZfaW9iTldLME9iU1BrR3lZQUoyeGQwZ0YwTVVERXlvTWZQOGJXYk5Qb1ZFOFNySE5fSTNZNEIwS1lZZTl1Q3gtaHRSS1pFMUdHc20xMUJNNUlqV290TFoxbmxCWkNHVWFZQjVGaV9TVWNyTUJoemRlaV91ZVRtaER4Qw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 CNA Over 20 Chinese employees at two Chinese firms injured in Serbian arms factory explosion: Chinese Embassy 联合早报 Massive explosion in Serbian factory injures 1300, at least 7 dead CGTN Huge blast levels Serbian explosives factory, killing at least 11 ",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c3eb11b85804",
+      "title": "Premier League live updates: Manchester City host Chelsea - ESPN Singapore",
+      "originalTitle": "Premier League live updates: Manchester City host Chelsea - ESPN Singapore",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ESPN Singapore",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.espn.com.sg&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFp3SGM3Vm5NNmhYeXFmaDhPSmtRM0YwN0wtb3VQZk9EZlpSSUNJenN1S1lMTkc5SlRDcS1wbER2cFhFS1lmTTUxNUJibHBvbWV1c3E5eE80X1ZBUVBSdVFwSEFZc2hHTGFPMGNnQ0pFa2I0bkJtdDRBUDR5WFNkb3lmbk5tWndZX2Q1U0ZRVnU3WExIdENLTm50UGhDbV9qLWlSQkNDbno?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Premier League live updates: Manchester City host Chelsea ESPN Singapore Match Summary BBC Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal ESPN Man City held in 3-3 thriller by Chelsea, Liverpool draw with Leeds CNA Double VAR drama leaves Manchester City and Chelsea all square after c",
+      "keyChanges": [
+        "來源：ESPN Singapore（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5601d5b34552",
+      "title": "The Bondi attack called for a moment of political unity – instead we got a year of bitter division - The Guardian",
+      "originalTitle": "The Bondi attack called for a moment of political unity – instead we got a year of bitter division - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV19XanF0aVNya3p1dmhBNnpJUC1kUUk1ZjRkSFZXMjdkOXRCTkMxRDg4WU1uUzMwbDJXQ0VsOC1ka2JKaDRGUGQ4YWRodnN0NlY5TS1GT0xwTm45dUJqUHZGeDZDRF8tck95LW1MNVZ4SU1tcVZ2MmQ3M3dNaTZqWm1kV0gtRGY2TkgxYUQ3Tzl0eW1uMDVVQjJxRzRidldkbHpDb1RXTC1FcFUzRko0Vk9YdWtsN0FvbjdVOHdn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The Bondi attack called for a moment of political unity – instead we got a year of bitter division The Guardian Mementos from Bondi embody 'hope and compassion' out of darkness ABC News & Headlines – Australian Broadcasting Corporation Tele reporter arrived at Bondi moments after shooting The Daily Telegraph ‘I don’t w",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-884794a3a0c1",
+      "title": "Journalist David Meagher on grieving the death of his brother Peter Meagher who was killed in the Bondi Massacre - The Age",
+      "originalTitle": "Journalist David Meagher on grieving the death of his brother Peter Meagher who was killed in the Bondi Massacre - The Age",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Age",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theage.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTFQYkZuTTJXdnEwRUdkQ2RHX2dzbS0wRVN1c0NRWUdfWldVWXhGWW1RejV1VUE5VGFTRzA4bzdsVmVfbm5pejN5NnB0X0hVVHRDQzZZQ3lHZjRmNlNfSUQwQ2Q0Z1kyVm9MNEdnMnRfdV9RRFFwTl9QUWFSdnNpZGhxclRVT1p4VnItNzVmZ3hkU3NYUFlwMXAtRDFaX0w4Q3l0SUNWMUZXeFNfbnVsMTVlajZxeVhqTFA2N3h4TUxVeWVfWmFYbjNGdjlLZXcxRGI0VFFrQkpnSUlxVTcwN0dqMnZTOWM?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Journalist David Meagher on grieving the death of his brother Peter Meagher who was killed in the Bondi Massacre The Age",
+      "keyChanges": [
+        "來源：The Age（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-552fa3d48385",
+      "title": "Crash miracle: I believed my twin was dead for an hour - The Courier Mail",
+      "originalTitle": "Crash miracle: I believed my twin was dead for an hour - The Courier Mail",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Courier Mail",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.couriermail.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-12T21:50:53Z",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSTRFeGY2MUpybEJjR2pNMUtFclo0Nnh0Z3hac1dpTlVOTWpPU0hhLXhVX1BVdzg4SUhMYlVNNm1QUTUzRGhlckEzZ0N6NzRfSmFuNHQ4REtIUXZQc21LRFcxWDJBek1jRkxUSkdSNDZYUlpDaktkaEtpSW9iS3l2WXdTeUYydWw1ay01MXI4WmZXUUl3cXpJVU9PblBmUWJmZURXTlYzeWw1ZHJXTG1xT3JESWM0c3NsLWVpYVl6ekF3bU9yQXFYTnB6WUFVRXBBalFhd1pBT05EOTBzSDctNlNHNnN3RWdNYk95QVpGYmVESUt0MzItTjNB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Crash miracle: I believed my twin was dead for an hour The Courier Mail Family of young woman who survived fatal horror crash 'praying for a miracle' ABC News & Headlines – Australian Broadcasting Corporation Chelsea Wiggins remains fighting for life one week after horror Lockyer Valley quadruple fatal 7NEWS",
+      "keyChanges": [
+        "來源：The Courier Mail（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-41e7de28d89d",
+      "title": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik - tagesschau.de",
+      "originalTitle": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR0ZKUzlRcG43Wk5XaGlXRVRQQ2RMUGYwcWRGX2paUWhNWW1pSDJFTEI0YnRWNzJUaE9WSUdUenp5QXNEdmVVVW1icTF1WDVPT2V2WUJtd1lhd3BfaEljYUFCdkhKbjU1ZVM2TVl4Wi1nMVZsY3J1NUhVVkxRUWtsNTBOVXVIdDctdHdRMFdBVVd5WVdMWm5UbHpIMkpUZzg?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik tagesschau.de Serbien: Präsident Aleksandar Čupić warnt vor Spekulationen über die Ursache von Explosion in Munitionsfabrik Spiegel 1300 Verletzte in Serbien: Explosionen in Sprengstofffabrik – Verteidigungsminister schließt Sabotage nicht ",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0a3e739a23d8",
+      "title": "Nach Siegmund-Wahl: ++ Tausende Menschen gehen für die Prüfung eines AfD-Verbots auf die Straße ++ Liveticker - WELT",
+      "originalTitle": "Nach Siegmund-Wahl: ++ Tausende Menschen gehen für die Prüfung eines AfD-Verbots auf die Straße ++ Liveticker - WELT",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "WELT",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.welt.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMTJ3Mm9adDVfWVh1NDFwSzBrSmpNRlJzUDN1Wl9mN2RZZU5yQTJ1UHFqOXVvWS1qejdoRk5qT1JzNk9NNzBfRlBEYllMUUdleWtfaUpMamFNaFdDOHV5eE5vajk3RXZhYUtUSDRSTWlXajlqc3VSbkxGbzJDZ3JJbUF3MlhLTFhJZTM0enZOTjdXNERyc0RxWjZ4bVdQdjVPY1ZjMkoxUFdWWmtBSk81cVFRb2Z0c1J6U3Q5X1NxU3ZlRGV1aGlDNFMwNGtJc2JHeHVtY2RkWWxPbFhodmtsRG11XzE1cmxibnFMRWVwUUNseWxWYzNXaTljbzA2VlhXcTRGME1wUUlSQUJkSjd3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nach Siegmund-Wahl: ++ Tausende Menschen gehen für die Prüfung eines AfD-Verbots auf die Straße ++ Liveticker WELT AfD-Ministerpräsident in Sachsen-Anhalt: Veranstalter melden 130.000 Menschen bei bundesweiten Demos gegen AfD DIE ZEIT Protest: Tausende Demonstranten bilden Lichtermeer gegen AfD BILD Bundesweite Protest",
+      "keyChanges": [
+        "來源：WELT（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d61f75c4e7e4",
+      "title": "SPD-Präsidium nominiert Schwesig für Parteivorsitz - derStandard.de",
+      "originalTitle": "SPD-Präsidium nominiert Schwesig für Parteivorsitz - derStandard.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "derStandard.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.derstandard.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlFaTy1YWWdGaTMzRkJkaW00LW92QXYzdmJjTWFVa05lYjI0VkVMNEZtbWpMZmdrUkxxbXdkZi1FU3pPVThHb0FrUkxfNzE5TzljR2dELTUzODRKRG5qM2FHM08tNXRVMUE2dUgtay1YMkNtRkhFaFM0QXgzWk1QWjNuTnpVVkhSal9aSEZGbDdkTUZhTnltdUp2a2g4emxfajJHSWNKb2Zjd1o1R0tzNDlR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "SPD-Präsidium nominiert Schwesig für Parteivorsitz derStandard.de SPD: Spitze des NRW-Landesverbands will Hubertus Heil als Parteichef verhindern Spiegel Leipzigs OB Jung offenbar als SPD-Co-Chef im Gespräch MDR.de Schwesig darf ihren Co-Chef an der SPD-Spitze selbst nominieren - aber Kandidaten gibt es kaum tagesschau",
+      "keyChanges": [
+        "來源：derStandard.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8ca74e31c31e",
+      "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리? - 조선일보",
+      "originalTitle": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리? - 조선일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "조선일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.chosun.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcElfc3Q0U1puc2dtUnc5c1Z3NFpVYmVFQ3JDLXVYb243TmdMLUFXUVZyZUtEWUVrUjhBeF81NXAzMWQyVnl2N013LXpLckZwTWk0QmJQMjFaRTJ4bWlpMFVZR2NaMU5XS3JWVmM5U2hOUnNCZ2VxaTZR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리? 조선일보 ‘曺 탄핵’ 비판 여론에… 민주 “취지 오해” vs 국힘 “기상천외한 ‘마일리지 탄핵’” 세계일보 대학 이어 고교서도 시국선언…“이게 그대들 외치던 국민정부냐” 동아일보 국힘 \"민주당 의원 형이 찬성한 탄핵안, 동생이 소장인 헌재서 심판\" JTBC '曺탄핵'에 국힘 내홍 잠잠…張강경투쟁에 비당권파도 일단 동참 연합뉴스",
+      "keyChanges": [
+        "來源：조선일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-29388d583c14",
+      "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류 - 한겨레",
+      "originalTitle": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류 - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류 한겨레 \"지지율 20%대로 떨어질라\"…與, 한준호 논란에 '속앓이' 연합뉴스 청문회 뒤 날린 ‘문자 한 통’…소명하려다 되레 논란만 JTBC 이력 과장 풍자한 ‘한주노 놀이’ 사이트⋯“평범한 일상을 화려한 스펙으로!” 국민일보 ‘靑 아바타’ 한준호, 거짓말 쏟아져도 대통령엔 ‘믿을맨’ 조선일보",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-60dc5592334a",
+      "title": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아 - 경향신문",
+      "originalTitle": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-12T21:50:52Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아 경향신문 미 연방정부 셧다운 피했다…이란전 ‘지출 제한’ 빠진 임시예산안 통과 한겨레 美민주, 셧다운 막을 예산안에 협조…이란전 예산 차단 추진 뉴시스 \"스콧, 예산안 심의 단축 거부 철회\"…美 상원, '셧다운' 막을 길 열렸다 머니투데이 美셧다운 막을 임시예산안 표결지연…서머타임법 변수 돌출 연합뉴스",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-86d570ee81fe",
+      "title": "セルビア 防衛産業の工場で大規模爆発相次ぐ 11人死亡 1600人以上けが - テレ朝NEWS",
+      "originalTitle": "セルビア 防衛産業の工場で大規模爆発相次ぐ 11人死亡 1600人以上けが - テレ朝NEWS",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "テレ朝NEWS",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.tv-asahi.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:50:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aNmczZmpTeFNBbnlMdGhlRHYtVHBjSUl2WW04Q3JHcXBDWlNndlBaSVFLN043YmtWcFdDMnZJMlZWdkNsaGVTbElSd0xENXBWVkNUUFVKb3BRNFJ6bWNQQmplSmhIM0xxLVUzY1I2T3NRRlRxUGpSOG53?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "セルビア 防衛産業の工場で大規模爆発相次ぐ 11人死亡 1600人以上けが テレ朝NEWS セルビア大規模爆発で7人死亡、1300人超負傷 警察発表（CNN.co.jp） Yahoo!ニュース セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが NHKニュース セルビアの爆薬製造工場で大規模爆発 死傷者1600人以上 朝日新聞 セルビアの工場で大規模爆発 11人死亡 けが1700人超 テレ朝NEWS",
+      "keyChanges": [
+        "來源：テレ朝NEWS（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b36cc848e771",
+      "title": "米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス - 読売新聞",
+      "originalTitle": "米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:50:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWXJ4ZkxqY3lDS0NKWC1ySFdKQVlscnBYZF9pYlg3UDlvem14cGQzOGpLM3lEWjlIdHo3NTl6NWEwclNCVHRzV0lJVENtYWtnOEdtT2lOaTVJLS1WRFV6UUdn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス 読売新聞 全国のニュース KBC九州朝日放送 トランプ大統領と習近平国家主席 15日に夕食会を開催へ アメリカでのG20首脳会議終了後に 米中首脳の会談は今年4回目 TBS NEWS DIG APEC首脳会議出席のため中国・深圳に到着し、習近平国家主席（右）の出迎えを受けるトランプ米大統領＝11月18日（共同） 産経ニュース トランプ大統領と習近平国家主席＝11月、深セン（ロイター＝共同） - 米中首脳、15日に夕食会 今年4回目、対話姿勢鮮明 - 写真・画像(1/1) 西日本新聞me",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-775d15e52848",
+      "title": "陸自3尉死亡「袋かぶせられた」と証言 私的訓練の参加者 傷害致死容疑など視野 - 産経ニュース",
+      "originalTitle": "陸自3尉死亡「袋かぶせられた」と証言 私的訓練の参加者 傷害致死容疑など視野 - 産経ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "産経ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sankei.com&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-12T21:50:48Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSMGxGOFBtZk14U2FPVWxyYzBMUUFzT1gxSjc3azVrMUNqZjFyaGJ2MnhqNmFKWWMwa3BxSWM3Uk5STllONGFobkdqRWhfM291dWxqYmJXNU9yXzVHdDBwaTdrZFVkV09UY2dFWXp2VU15YUlodkE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "陸自3尉死亡「袋かぶせられた」と証言 私的訓練の参加者 傷害致死容疑など視野 産経ニュース 死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示（読売新聞オンライン） Yahoo!ニュース 現場に居合わせた隊員「いじめのようだった。頭に袋、拷問模した訓練」 自衛官死亡 テレ朝NEWS 事件発覚のきっかけは、医療機関による検視要請 自衛官参加の松本市の私的｢訓練｣ 信濃毎日新聞デジタル 自衛隊員死亡「私的訓練」にヒゲの隊長や防衛省OBが違和感を抱くワケ ダイヤモンド・オンライン",
+      "keyChanges": [
+        "來源：産経ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-81861d19a434",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 - BBC",
+      "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:34Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC Serbia explosion latest: At least 11 killed and 1,770 injured after blast at explosives factory Sky News Serbia factory blast: What we know about the disaster and its implications Al Jazeera Serbia announces three days of mourning as 11 killed,",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3700d635572e",
+      "title": "Man arrested on suspicion of attempted kidnapping of three-year-old girl on busy street - The Independent",
+      "originalTitle": "Man arrested on suspicion of attempted kidnapping of three-year-old girl on busy street - The Independent",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Independent",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.independent.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:34Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmctYW5ET2dtOFdhaEZ1TE5TNDZLZ1BmWVUxTkk4Y2RxMFlVdTBJcl81S1drTlp2eUMzbDB6Z2dicW1uSlZzNU1UdkRyYkZXYkZSVW9McFNXWENfZUx2NmMwLXZpY0xyTlY3S1FwRjBnY3dweHFmX1RHTU5zWWRoT2xyZ0s4VUFyMVdlWTRLLUJYblFMZml3eFpzVTVmUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Man arrested on suspicion of attempted kidnapping of three-year-old girl on busy street The Independent Man arrested over Streatham attempted kidnapping BBC Man arrested on suspicion of trying to kidnap three-year-old girl in south London The Guardian Police issue urgent CCTV appeal after man allegedly tries to abduct ",
+      "keyChanges": [
+        "來源：The Independent（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-da3482a4cdbe",
+      "title": "Starmer feels betrayed by Ed Miliband: ‘he stabbed Keir in the chest’ - The Times",
+      "originalTitle": "Starmer feels betrayed by Ed Miliband: ‘he stabbed Keir in the chest’ - The Times",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Times",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.thetimes.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:34Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHNuQUtRZHZJREdITkllVXN5REw3VUp2cDVjd2xBNWNIeHBvaHFBQUFucUZ2MUxTMVNFemJGOEFITVllcnNIRWlVX0ZpY010WFNRSTdWNDdoTVBrM2tWRmgzMGVSeG10Y3Y0N05QS3JnNE9iaFdSLUxOb0QzN01jSzZiankzMG5EeHFLX0xSYnY5dDg3T3Zr?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Starmer feels betrayed by Ed Miliband: ‘he stabbed Keir in the chest’ The Times",
+      "keyChanges": [
+        "來源：The Times（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c285d90b683a",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:33Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b18e895e648a",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "originalTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:33Z",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "A number of people are dead and hundreds injured, local officials say.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-04260abc5654",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "originalTitle": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-12T21:50:33Z",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0c34a5732dad",
+      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
+      "originalTitle": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway NPR Rallies and vigils being held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang CNN Philadelphia crowds join nationwide \"We Are All Jacky\" rallies honoring Brooklyn chef beaten to death on NYC subway CBS Ne",
+      "keyChanges": [
+        "來源：NPR（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-940911e28f49",
+      "title": "Here’s why 14 senators voted ‘no’ on the House-backed government funding bill - The Hill",
+      "originalTitle": "Here’s why 14 senators voted ‘no’ on the House-backed government funding bill - The Hill",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Hill",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3YwTllCOXZPSjVtaU9NSWtuakRraGRjdmtpT0lhV0VwM3BJeHBDa25Ncm43TVZJUXo0azRhbEwzSlQ5a3NDOGVnR0NJc3VHU055VjhNUVgzM3p2dEpCckg1Y1gwcGVnUjhybTZrTUdpUWRrUGVCWVhqRTJYNFFFRWZEc9IBiAFBVV95cUxNNkNQV081cU0zRmVaN0h4ckFDLWMwYzlkbFdFVVNwempQbm9kS0VacVZxMDVmZGtZbENuYTB5OW1xTVp4bElHcjJfbEROLUxjRk50dzliOURnSE1kV1VFd1NWN2RZb2JkbVVuZjRtM3ItT1dnRnQ4SXlBYl84VnZqVzc2Z25MckJs?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Here’s why 14 senators voted ‘no’ on the House-backed government funding bill The Hill Trump signs bill that keeps the government open and averts shutdown PBS A budget brawl exposed deep divides among Republicans The Economist Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature AP Ne",
+      "keyChanges": [
+        "來源：The Hill（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9214f8c037d7",
+      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards - The Guardian",
+      "originalTitle": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFpDT0tnV2RhNE5pYVZwUW1SSUNQT3Q4VUdUT0tjSXBPVC1kMk5qN0Fab29RV0dNb0IyVmVVcWw1elhoc0lwWEpPSDZacVBIUVNBd011UC1GSFpqZE95ZFFySzBkOWp2ajZDQVVnSnNiYWJadnZpYU1KR2VEQmZMQWQzRHU?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards The Guardian Gunman Kills One in Milwaukee Mosque Shooting WSJ A 21-year-old volunteered to stand watch. His community says he saved countless lives during deadly mosque attack. NBC News 19-year-old man kills 1 and wounds anothe",
+      "keyChanges": [
+        "來源：The Guardian（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9986b1bacca3",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cd06f3775db2",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "originalTitle": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b378d7fad358",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "originalTitle": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dd7270ceb528",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "originalTitle": "Researchers derailed AI cyberattacks with video games",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form o",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-277ed48e4ead",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "originalTitle": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0%2C10.741445188627%2C100%2C78.517109622746&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cfc5f2f4adf5",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "originalTitle": "OpenAI’s new water and power numbers are missing the big picture",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-12T21:50:32Z",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of tele",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-424a241bee67",
+      "title": "降雨",
+      "originalTitle": "降雨",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:28Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612121852.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "由於降雨趨於緩和，發生大雨或豪雨的機率降低，故解除豪雨特報。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6a4a77837328",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:28Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612121629.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "東北風偏強，12日下午至晚上新北市、桃園市、屏東縣、宜蘭縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-40df1e22bbaf",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-12T21:50:27Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612122223.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "東北風偏強，12日晚上至13日晨新北市、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-1b54a543fd24",
       "title": "How humpback whales beat the heat in tropical waters",
