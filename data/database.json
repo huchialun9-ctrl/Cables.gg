@@ -1,8 +1,2636 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-19T04:31:40Z",
-  "totalRecords": 4596,
+  "lastUpdated": "2026-12-19T11:41:44Z",
+  "totalRecords": 4669,
   "entries": [
+    {
+      "id": "cbl-aeadbd97d840",
+      "title": "Why shifting every candle by $100 makes a useful ATR test",
+      "originalTitle": "Why shifting every candle by $100 makes a useful ATR test",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70bvg95mxj8r7lu06er8.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:43:16Z",
+      "url": "https://dev.to/bonv/why-shifting-every-candle-by-100-makes-a-useful-atr-test-164",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Here’s a small test you can write for a trading chart without downloading market data. Take a set of candles, add 100 to every price, and calculate Average True Range (ATR) again. The chart moves up. The indicator should stay put. Why it works True range is the largest of three distances. The high minus the low The abs",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-05c933d9eb24",
+      "title": "Salesforce Account Teams: Sharing the Right Records With the Right People",
+      "originalTitle": "Salesforce Account Teams: Sharing the Right Records With the Right People",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfhcdgxyt7cupmu0ln5r.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:43:16Z",
+      "url": "https://dev.to/rohanmehta/salesforce-account-teams-sharing-the-right-records-with-the-right-people-4pe5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Account Teams are one of those Salesforce features that quietly solve a problem every growing org hits: an account is never really owned by one person. A sales rep owns the relationship, a solutions engineer owns the technical evaluation, support owns the open cases, and finance cares about the contract. Without Accoun",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-51aad81b9d33",
+      "title": "Make your SQS consumer safe to retry",
+      "originalTitle": "Make your SQS consumer safe to retry",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzs4ff729so5ug57n5m6.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:43:16Z",
+      "url": "https://dev.to/sagrawal486/make-your-sqs-consumer-safe-to-retry-1j9g",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "SQS standard queues deliver each message at least once. Not exactly once. That's in the documentation, and almost every consumer I've read is still written as if it said the other thing. The failure is quiet. A consumer takes a message, writes a row, deletes the message, everything looks fine. Then one day a visibility",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0ed2c3eace3b",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:43:02Z",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-746270e862e3",
+      "title": "〈大衛像〉都已經 500 歲了，為何 Netflix 電影拿來開玩笑還會被告？",
+      "originalTitle": "〈大衛像〉都已經 500 歲了，為何 Netflix 電影拿來開玩笑還會被告？",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/14162004/David-Michelangelo.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:58Z",
+      "url": "https://technews.tw/2026/12/19/why-is-netflix-being-sued-over-jokes-about-michelangelo-david/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "還記得 Netflix 動作電影〈鬼影特攻：以暴制暴〉（Six Underground）中，有一幕是劇中角色在 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bff3e1a1e707",
+      "title": "同問題換個語言問 AI，耗電量可能差上百倍",
+      "originalTitle": "同問題換個語言問 AI，耗電量可能差上百倍",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/11145250/369901-PBELV6-969.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:58Z",
+      "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "最近美國密西根大學（University of Michigan）電腦科學家發現，同道題目換種語言問 AI，耗 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ccd84a31c8ba",
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "originalTitle": "Best AT&T Plan (2026): From Value to Elite",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:58Z",
+      "url": "https://www.wired.com/story/best-atandt-plan/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "We explain all the options and highlight the best AT&T plans for different folks.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-926cbcdf13ee",
+      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "originalTitle": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:58Z",
+      "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-735e2a9af8bb",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "originalTitle": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:58Z",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5a70dc9471c9",
+      "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+      "originalTitle": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2021/12/22163615/shutterstock_1344001745.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:57Z",
+      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "最新研究指出，人工智慧正從購物助手變成零售商維繫顧客關係的新變數。隨著越來越多消費者在購物時使用 AI 比價、 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-59f62a05fce9",
+      "title": "安碁資訊分析AI如何改變資安檢測能力",
+      "originalTitle": "安碁資訊分析AI如何改變資安檢測能力",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/acsi-ai_red_teaming-2026-12-main.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:54Z",
+      "url": "https://www.ithome.com.tw/news/181489",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "安碁資訊近期推出進階紅隊演練暨AI紅隊安全評估服務，為了說明公司為何要擴展相關業務，他們回顧當前AI應用面臨的風險與AI驅動攻擊的發展趨勢，以及AI紅隊演練能夠解決的問題。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d193ffa7373",
+      "title": "French cities ramp up as students urge better school conditions",
+      "originalTitle": "French cities ramp up as students urge better school conditions",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:53Z",
+      "url": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Alice de Brito, UNEF Vice President, is our guest.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b2ae7c938da2",
+      "title": "France faces a new day of protests amid Christmas shopping rush",
+      "originalTitle": "France faces a new day of protests amid Christmas shopping rush",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/3321b980-fb91-11f1-84f0-b345180e84f4/w:1024/p:16x9/EN-20261219-080141-080327-CS.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:53Z",
+      "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2cc1b0950f43",
+      "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+      "originalTitle": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Seth Wenig, AP/ File picture",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/e756165a-fb8f-11f1-9167-c96e65c7c051/w:1024/p:16x9/AP26118593147333.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:53Z",
+      "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be announced in June.",
+      "keyChanges": [
+        "來源：© Seth Wenig, AP/ File picture（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-78b15e60773c",
+      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "originalTitle": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-UNIFIL-1912-1797679196.png?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:52Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-50a7d4feab19",
+      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "originalTitle": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26421c3f8b-1797669404.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:52Z",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e96482b88bf",
+      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "originalTitle": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797678475.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-19T11:42:52Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7c8b552f26c5",
+      "title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
+      "originalTitle": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/d5b03f8a600239823fdc5694efddd02b?impolicy=wcms_watermark_news&cropH=2053&cropW=3650&xPos=0&yPos=53&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:51Z",
+      "url": "https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ccf24bdd7637",
+      "title": "Heartbreak as Inglis falls one run short of century",
+      "originalTitle": "Heartbreak as Inglis falls one run short of century",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/253f25fbe73a6dac945fbd541771b79034ed1b45",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:51Z",
+      "url": "https://www.smh.com.au/national/heartbreak-as-inglis-falls-one-run-short-of-century-20261219-p61nqn.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Josh Inglis has been dismissed for 99 on day three in Adelaide.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8f34dce22026",
+      "title": "Christmas Derby LIVE: Leckie makes strong return from injury as City, Victory draw 0-0",
+      "originalTitle": "Christmas Derby LIVE: Leckie makes strong return from injury as City, Victory draw 0-0",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.4545%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_185%2C$y_0/t_crop_custom/q_86%2Cf_auto/6626b50e73292db39d9bb6c115944cf87d1b3369",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:51Z",
+      "url": "https://www.smh.com.au/sport/soccer/christmas-derby-live-melbourne-victory-and-melbourne-city-face-off-at-aami-park-after-rough-start-to-a-league-season-20261219-p61nq7.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Melbourne Victory and Melbourne City take to AAMI Park for their annual Christmas Derby. Follow along live.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-581509b5d92e",
+      "title": "Head’s heroics and Inglis’ grit can’t obscure an unflattering picture for Australia",
+      "originalTitle": "Head’s heroics and Inglis’ grit can’t obscure an unflattering picture for Australia",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.6355992702739913%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_244%2C$y_232/t_crop_custom/q_86%2Cf_auto/223787037dc7d7af53fc84dbae633ade583c6d33",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:51Z",
+      "url": "https://www.smh.com.au/sport/cricket/head-s-heroics-and-inglis-grit-can-t-obscure-an-unflattering-picture-for-australia-20261219-p61npi.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "As well as Travis Head and Josh Inglis played on day three, a lack of big partnerships continues to eat away at Australia’s Test team.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-30049ad1117e",
+      "title": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
+      "originalTitle": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/0429dff7a6c912b8b7ca41f48c37a729?impolicy=wcms_watermark_news&cropH=450&cropW=800&xPos=0&yPos=14&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:50Z",
+      "url": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-79e759b0f7ba",
+      "title": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
+      "originalTitle": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/2bc4ec49b6d52b58b2b981a20839a16c?impolicy=wcms_watermark_news&cropH=1651&cropW=2936&xPos=150&yPos=130&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:50Z",
+      "url": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-511db3355da9",
+      "title": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+      "originalTitle": "Seedly hit by data breach; some users’ financial account details, personal information exposed",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/5eabff5147ef3e203ddf74a4a04aff48b8fb041875bfdedfbab1c36f56d09c7f?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:49Z",
+      "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Seedly is a Singapore-based personal finance platform.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-474910743936",
+      "title": "Israel braces for new Netanyahu-backed protest on Saturday",
+      "originalTitle": "Israel braces for new Netanyahu-backed protest on Saturday",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--LkSQpmEj--/c_crop,h_1125,w_1999,x_1,y_105/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/afp-20261217-e2vc9y2-v1-highres-israelpoliticsprotest.jpg?itok=pXC9LxQd",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:48Z",
+      "url": "https://www.channelnewsasia.com/world/israel-new-protest-netanyahu-eisenkot-6727006",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "The now-opposition chief previously declared that he would be at protests, before failing to turn up and blaming security concerns.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-783c0fdad5b2",
+      "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
+      "originalTitle": "Grocery chain Aldi suffers cybersecurity incident in Australia",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--g2psgpgZ--/c_crop,h_1125,w_1999,x_1,y_90/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/19/afp-20250502-2213107793-v2-highres-discountgrocerychainalditoopen225storesinusi.jpg?itok=eRvZdLHJ",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:48Z",
+      "url": "https://www.channelnewsasia.com/world/aldi-cybersecurity-incident-australia-grocery-chain-6726991",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "More than 50 Australian organisations have been hit since Nov 30, according to a list compiled by an Australian cybersecurity company.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ea78d09f11a6",
+      "title": "Mourinho closes door on Endrick's exit hopes",
+      "originalTitle": "Mourinho closes door on Endrick's exit hopes",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--Apg2FSlo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T101952Z_1_LYNXMPEMBI07Q_RTROPTP_3_SOCCER-CHAMPIONS-OLY-RMA.JPG?itok=LDnFShZd",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:48Z",
+      "url": "https://www.channelnewsasia.com/sport/mourinho-closes-door-endricks-exit-hopes-6726986",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Mourinho closes door on Endrick's exit hopes",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d55c6a650740",
+      "title": "How disease forecasting is helping Singapore stay ahead of flu and Covid-19",
+      "originalTitle": "How disease forecasting is helping Singapore stay ahead of flu and Covid-19",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/5c50f3ed31b7767cc51a0d078b18b79893c8d06f61b7c54da70dcbdd82adf62d?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:48Z",
+      "url": "https://www.straitstimes.com/singapore/health/how-disease-forecasting-is-helping-singapore-stay-ahead-of-flu-and-covid-19",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "A national surveillance programme for acute respiratory infection collects more than 300 swabs a week.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-80ff576b975e",
+      "title": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
+      "originalTitle": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219004300315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:47Z",
+      "url": "https://en.yna.co.kr/view/AEN20261219004300315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 19 (Yonhap) -- Senior diplomats of South Korea and the United States...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d800937b0934",
+      "title": "Rival parties give mixed assessments of Lee-Trump summit",
+      "originalTitle": "Rival parties give mixed assessments of Lee-Trump summit",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219004200315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:47Z",
+      "url": "https://en.yna.co.kr/view/AEN20261219004200315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 19 (Yonhap) -- The ruling Democratic Party (DP) and the main opposit...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5a97385ff28f",
+      "title": "BTS expresses condolences over killing of Chinese man in New York",
+      "originalTitle": "BTS expresses condolences over killing of Chinese man in New York",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219003500315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:47Z",
+      "url": "https://en.yna.co.kr/view/AEN20261219003500315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 19 (Yonhap) -- K-pop supergroup BTS on Saturday expressed its condol...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-523fa4b2b98c",
+      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "originalTitle": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/7776bee1-cf2b-4960-b428-079e26737d5f/AAABoo1kr4Y/AAABnSSvrFg/16x9-big/chuck-schumer-126.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:46Z",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f191f519ea46",
+      "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "originalTitle": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:45Z",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-76f5bdfc9479",
+      "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+      "originalTitle": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/cc1463d6-d6eb-45bd-8115-482b4b7dd718/AAABoo3q96w/AAABnSSvrFg/16x9-big/israel-protest-feuer-fahne-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:44Z",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d3760262a911",
+      "title": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
+      "originalTitle": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/76724077_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:43Z",
+      "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e5e329aef3dc",
+      "title": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
+      "originalTitle": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:43Z",
+      "url": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8e49d9b77b65",
+      "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+      "originalTitle": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:42Z",
+      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4b8cea429cee",
+      "title": "高校生エール甲子園で3校表彰 今年創設、身近な社会問題解決に挑む",
+      "originalTitle": "高校生エール甲子園で3校表彰 今年創設、身近な社会問題解決に挑む",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261219002068_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-19T11:42:41Z",
+      "url": "http://www.asahi.com/articles/ASVDM2PNKVDMUTIL01WM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：高校生エール甲子園で3校表彰 今年創設、身近な社会問題解決に挑む",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1a077115756e",
+      "title": "一方通行を逆走しひき逃げか 歩行中の女性はねられ死亡 横浜・中区",
+      "originalTitle": "一方通行を逆走しひき逃げか 歩行中の女性はねられ死亡 横浜・中区",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261219002085_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-19T11:42:41Z",
+      "url": "http://www.asahi.com/articles/ASVDM2QJ0VDMULOB002M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：一方通行を逆走しひき逃げか 歩行中の女性はねられ死亡 横浜・中区",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-881f84fda953",
+      "title": "右脇腹に包丁、78歳女性の遺体が見つかる 群馬・太田市の住宅で",
+      "originalTitle": "右脇腹に包丁、78歳女性の遺体が見つかる 群馬・太田市の住宅で",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261219002551_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-19T11:42:40Z",
+      "url": "http://www.asahi.com/articles/ASVDM340LVDMUHNB001M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：右脇腹に包丁、78歳女性の遺体が見つかる 群馬・太田市の住宅で",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0ac14672bccd",
+      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "originalTitle": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:39Z",
+      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-730bc69bdc39",
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "originalTitle": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:39Z",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-32d6b10edbd4",
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "originalTitle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:39Z",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2ad54fb223d7",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:35Z",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-14b27643e376",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "originalTitle": "High fuel costs are eating into city budgets, which has a domino effect",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:42:31Z",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-027adf94252b",
+      "title": "劍橋出櫃校監捲師生爭議！親吻男研究生遭認定未經同意 校方出手了",
+      "originalTitle": "劍橋出櫃校監捲師生爭議！親吻男研究生遭認定未經同意 校方出手了",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/php6NWp9c.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:27Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677984",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "英國名校劍橋大學爆出高層師生關係爭議。據《路透》報導，現任校監、英國首位公開出櫃的同性戀國會議員史密斯（Chris Smith），因遭到嚴重不當行為指控，已暫時停止部分官方職務...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d41c3cfcb65",
+      "title": "因應網安威脅猖獗 馬來西亞網路交易即日起上限1萬馬幣",
+      "originalTitle": "因應網安威脅猖獗 馬來西亞網路交易即日起上限1萬馬幣",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5678027_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:26Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678027",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "馬來西亞銀行業各公會團體表示，因應政府宣布提高國家網路安全威脅等級，馬國各銀行19日採取預防性措施，部分數位支付交易金額暫時被設定上限1萬馬來西亞令吉（約台幣7萬9100元）。...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-163c8ef732cb",
+      "title": "法國航太設備大廠「賽峰集團」1工廠失火 原因不明",
+      "originalTitle": "法國航太設備大廠「賽峰集團」1工廠失火 原因不明",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5678050_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:42:25Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678050",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "法國航太設備與國防工業大廠「賽峰集團」（Safran）的1座位於法國東部的工廠19日驚傳火警，地方當局已呼籲民眾遠離該區。目前還不清楚失火原因與財損，也不確定是否有人員傷亡。賽...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-90237a927f95",
+      "title": "New Victorian Labor leader warns federal government to heed lessons from state election wipe-out - The Guardian",
+      "originalTitle": "New Victorian Labor leader warns federal government to heed lessons from state election wipe-out - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:18Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU0ZhVll0U1Q0SW5yNVZHQ3R2VkJhUVZKcDFuZkxxVXY5d2MzUVJORWtQcmtwbnNnaUp6UXB5UGlMZFlZWHo4dldtVXZvcG9JX1hNVVJDazNINmNfNnNRUGpaZnd1dXcxd2FMRi1acFR5REZ2dE9rZWF1dFExSWJsdC1QbEg2RDVBWmxKU3Zhb2kyVU5zSGphQjk5Y0ktdTFvU3VocWpLSG45ZjR6dlljdXJoaDR1TlE3Y3ZJWktqSVlnZHJvYW14Qm5Dc2MzSVJCWWIxQklzM0pIX0ZhVFh0SlFR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "New Victorian Labor leader warns federal government to heed lessons from state election wipe-out The Guardian ‘Tearing apart our own’: New Labor leader Gabrielle Williams takes on toxic party culture The Age 'Long road' ahead despite Labor leadership rebrand The Canberra Times Victorian election: Gabrielle Williams to ",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a2190c612916",
+      "title": "Real test of government begins now antisemitism royal commission’s report has been released - The Age",
+      "originalTitle": "Real test of government begins now antisemitism royal commission’s report has been released - The Age",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Age",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theage.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:18Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXJRbEtWZ05hYkxRZ1k2X21KN3RIWHlPR0t1bXJuQWtabjR4cXJMaTJVc3FvQzBnSFh2M3o0T196NnpSN0JOV0t2TTRqSG1xN1BhTDBVTjdGclI1N2QtblgtaGg1V0g2V25pb2JuQ2ZGOF9oRVN3QU1FZFpzYlRiLXFhb3p0a2NRdnNLMDFOSjBWekU0TFJUWXgzd2VtRVJfeG9UYmFmYWFEUHFjeHVrdlN1dzd4WnNFOEdBcnRzMk9CN0paNjk0RmtyODFhclh3MEpyOGg2NEhoR083RHZ6MQ?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Real test of government begins now antisemitism royal commission’s report has been released The Age Security veterans reject Bondi inquiry's 'no intelligence failure' ABC News & Headlines – Australian Broadcasting Corporation Stones from a glass house: US envoy’s condemnation of Australia unhelpful at best SMH.com.au ‘",
+      "keyChanges": [
+        "來源：The Age（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3e6246ef5c29",
+      "title": "Premier defends response to allegations against new Liberal MP, as accuser speaks - ABC News & Headlines – Australian Broadcasting Corporation",
+      "originalTitle": "Premier defends response to allegations against new Liberal MP, as accuser speaks - ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-19T11:42:18Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSDVZTFp2NHgybUpNaENUZV9TYW9WREhwV3RNSGt0X1paamJzX2hIbnhJU0VPUkt4WDF4Y2RsVHRPcHVNdWdPZEhXN3BreXRpVUctNG9YSHhtWGZkeWxBcUpveEVVTnR6RVNGLU01TFpTbXdiak9CeGptdzBCUU82MkNBOWxvOFRJVXR6LWFQbmhISHhMSmNCT1ZYY2g4QUJEcW53cjNmTTBjQQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Premier defends response to allegations against new Liberal MP, as accuser speaks ABC News & Headlines – Australian Broadcasting Corporation Victorian Liberal MP alleged to have groomed teenager sent on leave The Guardian 'Disturbing': new government hit by grooming scandal The Canberra Times Liberal MP on leave over a",
+      "keyChanges": [
+        "來源：ABC News & Headlines – Australian Broadcasting Corporation（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-31f580594670",
+      "title": "S’pore’s first F-35B jet unveiled at ceremony in Texas; will be based in Arkansas - The Straits Times",
+      "originalTitle": "S’pore’s first F-35B jet unveiled at ceremony in Texas; will be based in Arkansas - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTJkSm1iYzN2czNNd09uRGlRZDNYWUxEb24wajliYkdVeU03cklzSG1DU0RmbnkxYXpSSUtESURPUzJMbG9DYUFXRmxBY3diQjhkWXIxbXZRelhlamw2ZXlqbFlyZEE0LW8yVVdwa1dYb1pib2tzc0Fucy1OYlAtakhlREtSRnRpY1JRUUFHQUNEVllGUHYyNU9oMWFSbmlSdGhxZklvUXRfdjQ4bm5nUTRMa2hINUQ5?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "S’pore’s first F-35B jet unveiled at ceremony in Texas; will be based in Arkansas The Straits Times Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027 CNA RSAF Rolls Out First F-35B Fighter Aircraft MINDEF Singapore Singapore’s first F-35B fighter jet rolls out in US, tests require",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2e6beec4a1dc",
+      "title": "'It was too late to withdraw': Indonesian caught up in Russia's war just wants to return home - CNA",
+      "originalTitle": "'It was too late to withdraw': Indonesian caught up in Russia's war just wants to return home - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkFBc0dyekJKTzYtcC15azZlTzdfMVFCZy1sSVota2dGX0RTY2VrNVFpWVFVUFhfeGdKSmU0UF9pT09JRFVVcERlRjdpWkN2YmhabVc5VkVwc3ktbmktQjlEWFp0dlZwcm1iektnTEQ2eTBsTjIzcHhELVhkV1kzYWdlVktQdERiUzRXalRvV3RBZGF1OEZSdDF5UkdJdjFCR1QxeDgtZ3pSZDA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "'It was too late to withdraw': Indonesian caught up in Russia's war just wants to return home CNA 46 Indonesians sent to Russia as mercenaries, two others rescued and repatriated 联合早报 Indonesia Says 46 Citizens Recruited as Russian Mercenaries Through Fake Job Offers Jakarta Globe KP2MI steps up oversight to prevent me",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c8d8d230a101",
+      "title": "Shanghai's viral bakery Hot Crush to open first Singapore outlet at VivoCity, Lifestyle News - AsiaOne.com",
+      "originalTitle": "Shanghai's viral bakery Hot Crush to open first Singapore outlet at VivoCity, Lifestyle News - AsiaOne.com",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "AsiaOne.com",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asiaone.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-19T11:42:17Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRktBWkt2bVFyc2t0QjVJeS1pYUs4c1Z0NlRuTmRmNzQ0VUFnZU5Ra1VTZHZpcm9xaFJISEFZM3BWMGktR1gzaWFlaUM0VERsRTNOb1dPRXVyaDhSbUM4YzJUbXgzdlg1TnhBQm5BZUZKUGxzZ0NtOTdSZUUwcmYyYTZ3bC1mb0FrM1BwMU9sTUdIcjJkemtr?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Shanghai's viral bakery Hot Crush to open first Singapore outlet at VivoCity, Lifestyle News AsiaOne.com",
+      "keyChanges": [
+        "來源：AsiaOne.com（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-352057e8f1e1",
+      "title": "車の下敷きになって女性死亡 マンホール転落した女児意識不明 運転していた30代男を現行犯逮捕 車は複数のポール倒して園内に突っ込んだか… 大阪・岸和田市（MBSニュース） - Yahoo!ニュース",
+      "originalTitle": "車の下敷きになって女性死亡 マンホール転落した女児意識不明 運転していた30代男を現行犯逮捕 車は複数のポール倒して園内に突っ込んだか… 大阪・岸和田市（MBSニュース） - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1dWJLalhLcG5WVE1ud3U5ZXhwYndTbTlEWGlrQTRHVjdkTWtNc1FxeG0xT3dzSk1mcmVoczFqOFI4Q21fMFZzWEpjNUdDXzRSc09KeU9HSDhhcDJTalVEY3NjUE9ad1JkNm9jRlRMa1dTdXFHM0dMNGJYMTdHVEE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "車の下敷きになって女性死亡 マンホール転落した女児意識不明 運転していた30代男を現行犯逮捕 車は複数のポール倒して園内に突っ込んだか… 大阪・岸和田市（MBSニュース） Yahoo!ニュース 公園に車 女性死亡し女児が穴転落 Yahoo!ニュース 車の下敷きで女性死亡、マンホールに転落の女児は意識不明 大阪 日本経済新聞 大阪・岸和田の公園で女性が車の下敷き、搬送後に死亡確認…女児は穴に転落 読売新聞 【速報】公園で車の後輪に30代位の女性が挟まれ死亡 未就学児とみられる子どもがマンホールに転落 車の運転手は過失運転致傷容疑で逮捕 大阪・岸和田市 ktv.jp",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c71033babda1",
+      "title": "明日の夜は東京でも雪に 週明けの朝までに積雪の可能性 - ウェザーニュース",
+      "originalTitle": "明日の夜は東京でも雪に 週明けの朝までに積雪の可能性 - ウェザーニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ウェザーニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=weathernews.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mcHc0V19DcmpDcmloR3h3VWxjZXJJRlpVRW5HYkZFS3ZpQldiTnNVaGF0d01YT0phS2VIZnJsMEZmWnFqZVFGLU5TTnl1WTQxRTRabA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "明日の夜は東京でも雪に 週明けの朝までに積雪の可能性 ウェザーニュース 大雪予想、神奈川の高速道路や国道で通行止めの可能性 ２０日午前から実施 カナロコ 降雪予報に伴い20日のJR中央東線の特急あずさ 上下11本が計画運休（ＳＢＣ信越放送） Yahoo!ニュース 北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも NHKニュース 関東の平野部で積雪の恐れ 20日(日)夜～21日(月)朝は積雪や路面の凍結に注意(気象予報士 吉田 友海) tenki.jp",
+      "keyChanges": [
+        "來源：ウェザーニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a387c3e24532",
+      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut - tagesschau.de",
+      "originalTitle": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWW1zMERObTdBWGtZUVpEdVZVdVZpc3VFMEtGQnQwY1R5RTFuWUhtWUlhdVlhb0FZa0lnd3ZqbkNOUEVJaDFkU1U4QjlLN0l5dnotSXYzWlc4TFFSNkpjZE1iZFlkcjNjVDRyTDY5Z1NCN3NJSEJXVVlMUWhyX1VKYktEOGc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut tagesschau.de Breitscheidplatz: Bundeskanzler Merz erinnert an Anschlag am Berliner Breitscheidplatz DIE ZEIT Meinung: Die Lage am Morgen – Hätte dieser Terroranschlag verhindert werden können? Spiegel Fünf Schlüsselstellen im Fall Amri Die Versäumnisse",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a743e07f1215",
+      "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen - Deutschlandfunk",
+      "originalTitle": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen - Deutschlandfunk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutschlandfunk",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.deutschlandfunk.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHBncXl3ZjFDZ2lSazFtdEhsY3RUc1JlMWlLbGdQN3g1MXd1STd3ZXc1UHM1UVVtOV83c09VN1cxaXQ5NHpRdEt1UDRiR3ZENV9odVdSVW5qVzB5Z0lTR0JMemR3emcwc1lXV0ppM3NGSEFuZWhRZi0zVElNMlhHWXFNMzlTSkxKbjJXVE9fSkRkZHRVZHZCTVROMkdoclV0Ukx3cm9LeXR2M01ZSEV2NndqQ0ExemNvX3c?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen Deutschlandfunk Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis tagesschau.de Nach dem Bundesratsbeschluss - Dobrindt gegen AG zur Prüfung eines AfD-Verbots - Politik - SZ.de SZ.de AfD-Verbotsverf",
+      "keyChanges": [
+        "來源：Deutschlandfunk（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6f00e0cbcc08",
+      "title": "Schüsse auf Versicherungschef: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt - Panorama - SZ.de - SZ.de",
+      "originalTitle": "Schüsse auf Versicherungschef: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt - Panorama - SZ.de - SZ.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "SZ.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sueddeutsche.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc1YwUERBVkozQ21pbkI2NmE3cnd6R016cjNiTWthLTN2LVNiRVI4d1NPWVFDdktJRjFUY2NVeHRLUmVtN0xXekJYQ3RSc2VFcWNBdWdxMlZrU1ZwZXEyZ2tqX0NrM0hBdXVmRU4zTHZMRnhKNG05bkJLUWZweFJCR1NVcHpFbk0?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Schüsse auf Versicherungschef: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt - Panorama - SZ.de SZ.de Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt DIE ZEIT USA im Newsticker +++ US-Versicherungschef erschossen: 35 Jahre Haft für Mangione +++ Comdirect Tod von US-Versicherungschef: Luigi Ma",
+      "keyChanges": [
+        "來源：SZ.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-458fa0c3fec5",
+      "title": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만” - 한겨레",
+      "originalTitle": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만” - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52X1ZhMXlyYlFUOGdEdnZULWRYSlhUVUU4c1lubGliLWtDcVFOckVIZGdNQmdxTFY4bThlcVFyVTVKWUg1VXhHRFFwSWN2UTRCTkZTLU9jallpR2IxRFEyRURwRFN0SDhWbi1JcVVIaDR5VF92?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만” 한겨레 이 대통령, 트럼프에 황금 드라이버·골프공 선물···멜라니아에는 봉황 장식 비녀·K화장품 경향신문 [MBC 뉴스데스크 주요뉴스] 한미 정상, '겨울 백악관' 마러라고 리조트에서 2시간 회담‥이 대통령 \"핵잠·원자력 협의 가속화 당부\"‥트럼프 \"무역적자 못 풀면 주한미군 철수\" 압박 MBC 뉴스 [그래픽] 미국의 대한국 상품 무역수지 적자 추이(종합) 연합뉴스 \"동맹 현안 정면으로 다뤄\" vs \"돈 퍼주고 안보 털려\" YTN",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ee6db89c83b6",
+      "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치 - 조선일보",
+      "originalTitle": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치 - 조선일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "조선일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.chosun.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치 조선일보 “고려대생 2000명이 남기고 간 쓰레기”…사진 한 장에 ‘경악’ 동아일보 “새벽까지 광장 지켰다”…고려대, 첫 ‘탄핵 규탄’ 결의 KBS 뉴스 이 대통령이 발탁했던 이병태 “이재명 정권 끝났다” 문화일보 연세대·중앙대, 학생총회 날짜 확정… 서울대·이화여대도 소집 요건 충족 조선일보",
+      "keyChanges": [
+        "來源：조선일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-293f06bcfbdc",
+      "title": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\" - MBC 뉴스",
+      "originalTitle": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\" - MBC 뉴스",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "MBC 뉴스",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=imnews.imbc.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-19T11:42:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\" MBC 뉴스 박지원 “고대생들 감동적 토론…당에서는 정신 나간 소리” 국민일보 광주 시장서 호떡 건네받은 김민석···호남권 ‘집토끼 잡기’ 행보 이틀째 경향신문 “김민석 야위었네” 호떡-꽈배기 입에 넣어준 전남광주 상인들 동아일보 與, '曺 탄핵 역풍' 수습 안간힘…텃밭 호남서도 쓴소리 나와 뉴시스",
+      "keyChanges": [
+        "來源：MBC 뉴스（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ce42d4413a0a",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "originalTitle": "Chinese premiere of Dune: Part Three cancelled",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-19T11:41:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-97f8ecd314ef",
+      "title": "US says thousands of Somali refugees could be deported",
+      "originalTitle": "US says thousands of Somali refugees could be deported",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-19T11:41:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-75eebe5829ea",
+      "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords - The Guardian",
+      "originalTitle": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-19T11:41:59Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFdWZFlWU1U2QU01SS11Y0ZPYW1aUnZ4LUtoendPRDNhU3N1WDNQSTBhQ0dNcFI3MkxnOW40d3ZtdXRQTmJBd2lVRFFnSWNiWDNOT0tuRGY3ZzBaTFR5T0VoZHQzMWY3b3ZLcnJzcUpHWWMyN21BbGNnM2xpc04wUWVOZkQwRDcwaW9aUmhvMVBnby1lYTBZVzNB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords The Guardian Andy Burnham seems determined to scrap the Lords - but can he deliver? BBC King Charles ‘felt it was his duty’ to question House of Lords reform The Times Burnham locked in dispute with the King over abolishing House of Lords The Indepen",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-407497a9104a",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation - BBC",
+      "originalTitle": "Cambridge chancellor denies misconduct towards students after university investigation - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-19T11:41:59Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Q29Gc2s2ME1maVcwTnNNNkFnOEJiRHJTOUlBTG5HTmtHMWVoeXRKZ3o3SEdub0tfdHhsNU1OYjEzZEM5ajF1Z1VKWjNXVEg3OWVWaE5HUHBkRTQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Cambridge chancellor denies misconduct towards students after university investigation BBC Cambridge chancellor: University is trying to oust me after Arday The Telegraph Cambridge embroiled in new row over allegations against chancellor The Guardian Cambridge chancellor investigated for kiss with student The Times Cam",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-de9baa331837",
+      "title": "Luigi Mangione latest: 28-year-old jailed for more than 35 years over charges related to killing of healthcare CEO - Sky News",
+      "originalTitle": "Luigi Mangione latest: 28-year-old jailed for more than 35 years over charges related to killing of healthcare CEO - Sky News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-19T11:41:59Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcW8wU3I0RFZHU2gxUVBlUGJCbWVveEc4cTZLckowa01CZlYwandSQUF4ZGNzc3g3MzNaQlBaX3RBSDBfVnhwai0xSFdyeFVvajJZY2ZNaU1tWHJ1ZVFrekJNT1JLaUZiTWhKOWN0cDF1NHJGcV9XcVFhSW00a2I4MWE1cWNleGdaYi1aWE9fVDhoUFRXMUdIUlVWQXdpQk44SWU0Zng5U1E5TE1qTjI4ajc0ODd4VHVfb05MU0FsM1JYNDVuWkNVdGZuUEFwR0t6YlhtdlNQcEVPb0plNDJZQw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Luigi Mangione latest: 28-year-old jailed for more than 35 years over charges related to killing of healthcare CEO Sky News Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO BBC World in Brief: Mangione sentenced in federal trial; France manages to push through a budget The Economist L",
+      "keyChanges": [
+        "來源：Sky News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-479f362e57c3",
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive - Euronews.com",
+      "originalTitle": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive - Euronews.com",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Euronews.com",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.euronews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:41:58Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME1KNnB3MHUwQ1ItU1pPelZnZUxDeWtwTVNibUtsbmNtR2lSWXVYYjllNVBDUjhCUFJQQjN0V1IxcjRKWlVFNGJpVjZLckFjNzhVYjR2SGdrSDdnZEVLWjR3UFhORzNLS2ZYQ1hvXzlraGd5dHFHY0k4dWZONHJmdTFwOG9XVnRLYl9GT3hRMjZpY0NUS2NTd204Q1RMN1lWSTRzRVRMcG5WZHNQbktickpFcDNUTWpTSDBBcjBhMA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive Euronews.com At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing The New York Times Luigi Mangione was sentenced to just over 35 years. Here’s what that may mean for his state murder case CNN World in Brief: Mangi",
+      "keyChanges": [
+        "來源：Euronews.com（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2e771ddd41d1",
+      "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? - Fox News",
+      "originalTitle": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? - Fox News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Fox News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.foxnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:41:58Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmtHeFcwcndlM1lGVVh0dG1oMTNiX2VzcnBWNVNTbGEyVDJPZmtkSy1MQzRhOVNYclBGTEtUMVhVLTVtbldJLWI4NHdQcFc0SWN4YWhOemZTamJ2eE9vLXZTMVpwaTR3SUhxODhqMkVUejBSNl9zc1J5MjZ4N1V6VWFNMURha053YWZpdTkwM1pPZHJ5djNULUpEZWduSURTVUFoMdIBqgFBVV95cUxQeUJubm9XTmVjRXNySHU5ckgxLV8xV0hhRlhlZ1hmSENuci1TQjZPdzJ5V24wVTg0cG53dWI3TUxsR0RIRlFGbXZZdHptQ19QaTRyV003djdlYU93eGxVcGxvZEdiYTlaanN1bExBZFFnRGdxampQcHRzUTkxNEQycUp5UFpZOHBhMXJsNFpVLVNWUFB0dkhXS2FnU2toOEFUY2FQZWVUc0NxUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? Fox News The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway The New York Times Judge releases the 15-year-old girl arrested after the subway beating that killed Liang Jie Cai Spectrum News NY1 Jacky Liang",
+      "keyChanges": [
+        "來源：Fox News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d348ad4fb76a",
+      "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\" - CBS News",
+      "originalTitle": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\" - CBS News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CBS News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cbsnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-19T11:41:58Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMEZQdXhfeHhtbGtOdDU5TzE3NTRwZlRTNVpWdjZXSU9lR3QtR183YWk3ZW9pYi1aS0RXSjVoZXhlZld3a19sd0ZuS1c2aHY4RjdyZC01MmpEbEdPZTZwdm1VeXk0QQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\" CBS News U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana WSJ Pentagon ramps up military planning for potential operation targeting Cuba: US officials ABC News - Breaking News, Latest News and V",
+      "keyChanges": [
+        "來源：CBS News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0eb167973ca2",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:41:53Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612191639.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "鋒面通過及東北風增強，19日下午至20日晚上新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、花蓮縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b736fe2703a6",
+      "title": "降雨",
+      "originalTitle": "降雨",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:41:52Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191736.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "鋒面通過及東北季風影響，易有短延時強降雨，今(19日)晚至明(20日)上午基隆北海岸、北部山區及宜蘭地區(頭城)有局部大雨發生的機率，山區請留意坍方、落石及溪水暴漲。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-51da5c76dc9d",
+      "title": "雷雨",
+      "originalTitle": "雷雨",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-19T11:41:51Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/thunderstorm/cwa.gov.tw_thunderstorm_20261219174025_000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "115年12月19日17時40分氣象署發布大雷雨即時訊息，持續時間至18時40分；有短延時強降雨發生，並伴隨較強陣風，請慎防溪(河)水暴漲、低能見度",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-365abcd48bc8",
       "title": "datasette-import-from-url 0.1a1",
