@@ -1,8 +1,3536 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-21T14:39:30Z",
-  "totalRecords": 5215,
+  "lastUpdated": "2026-12-22T00:14:01Z",
+  "totalRecords": 5313,
   "entries": [
+    {
+      "id": "cbl-f53c97f33b37",
+      "title": "Fragments: December 21",
+      "originalTitle": "Fragments: December 21",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Martin Fowler Software Architecture",
+      "sourceId": "src-global-martinfowler",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=martinfowler.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:22Z",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Martin Fowler Software Architecture 公開資料流即時擷取報導：Fragments: December 21",
+      "keyChanges": [
+        "來源：Martin Fowler Software Architecture（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3182535bf4fc",
+      "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "originalTitle": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "category": "GitHub 釋出",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "CNCF Cloud Native Blog",
+      "sourceId": "src-global-cncf",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cncf.io&sz=64",
+      "bannerImage": "https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-56.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:21Z",
+      "url": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "GitHub 釋出"
+      ],
+      "aiSummary": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...",
+      "keyChanges": [
+        "來源：CNCF Cloud Native Blog（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2ab4a02847e8",
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "originalTitle": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "category": "GitHub 釋出",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "CNCF Cloud Native Blog",
+      "sourceId": "src-global-cncf",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cncf.io&sz=64",
+      "bannerImage": "https://www.cncf.io/wp-content/uploads/2026/12/Inside-Agent-Substrate-on-K8s.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:21Z",
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "GitHub 釋出"
+      ],
+      "aiSummary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+      "keyChanges": [
+        "來源：CNCF Cloud Native Blog（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ed402247548e",
+      "title": "Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes",
+      "originalTitle": "Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1607799279861-4dd421887fb3%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1600%26q%3D80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:20Z",
+      "url": "https://dev.to/mech_app_ai/silent-green-how-n8n-workflows-lie-to-you-and-what-heartbeat-monitoring-actually-fixes-1lc7",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "--- title : \"Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes\" description : \"Why a green execution status is not a correctness guarantee, and how to instrument n8n pipelines with validation gates and heartbeat nodes.\" pubDate : \"2026-12-22T00:08:14.163890Z\" category : \"automation",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0b5d325655d7",
+      "title": "Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure",
+      "originalTitle": "Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1504639725590-34d0984388bd%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1600%26q%3D80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:20Z",
+      "url": "https://dev.to/mech_app_ai/chicane-how-web-decoys-trap-ai-powered-attackers-before-they-reach-real-agent-infrastructure-2lia",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "--- title : \"Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure\" description : \"Chicane is an open-source decoy layer that intercepts AI-driven probing with ghost routes and synthetic credentials before requests reach real APIs.\" pubDate : \"2026-12-22T00:04:58.675294Z\" categor",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-55a0fe39a283",
+      "title": "Don't trust file.type: check a file's real magic bytes in the browser (~35 lines of JS)",
+      "originalTitle": "Don't trust file.type: check a file's real magic bytes in the browser (~35 lines of JS)",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzmwyjja5elu2fp0nwpsb.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:20Z",
+      "url": "https://dev.to/tidykit/dont-trust-filetype-check-a-files-real-magic-bytes-in-the-browser-35-lines-of-js-4ipd",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Someone renames payload.exe to avatar.png and drops it into your upload form. In the browser, file.type happily reports \"image/png\" . Meanwhile, a completely legitimate .heic photo from an iPhone or a .mkv video often comes back with file.type === \"\" . That's because File.prototype.type does not inspect the file's cont",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-005924b5f915",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Hugging Face Official AI Blog",
+      "sourceId": "src-global-huggingface",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64",
+      "bannerImage": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:20Z",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Hugging Face Official AI Blog 公開資料流即時擷取報導：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "keyChanges": [
+        "來源：Hugging Face Official AI Blog（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d59d85633626",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Hugging Face Official AI Blog",
+      "sourceId": "src-global-huggingface",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64",
+      "bannerImage": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:20Z",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Hugging Face Official AI Blog 公開資料流即時擷取報導：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "keyChanges": [
+        "來源：Hugging Face Official AI Blog（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fe43eadbfc33",
+      "title": "US NSF pushes for fast-track PhDs for science students",
+      "originalTitle": "US NSF pushes for fast-track PhDs for science students",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Nature Journal 國際科學期刊",
+      "sourceId": "src-gb-nature",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nature.com&sz=64",
+      "bannerImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04133-5/d41586-026-04133-5_54104490.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:19Z",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Nature Journal 國際科學期刊 公開資料流即時擷取報導：US NSF pushes for fast-track PhDs for science students",
+      "keyChanges": [
+        "來源：Nature Journal 國際科學期刊（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-07b8db05794f",
+      "title": "Quoting Artificial Analysis",
+      "originalTitle": "Quoting Artificial Analysis",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:19Z",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eaaaa909d21e",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "originalTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "category": "API 變動",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:19Z",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use d",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-531851ce0cf5",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "originalTitle": "Datasette Files (Datasette Advent Day 21)",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:15:19Z",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatica",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2fa8e7da8fa",
+      "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "originalTitle": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Nature Journal 國際科學期刊",
+      "sourceId": "src-gb-nature",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nature.com&sz=64",
+      "bannerImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04166-w/d41586-026-04166-w_54110496.png",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:18Z",
+      "url": "https://www.nature.com/articles/d41586-026-04166-w",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Nature Journal 國際科學期刊 公開資料流即時擷取報導：Rest Ye Merry, Scientists: a song for this year's science news",
+      "keyChanges": [
+        "來源：Nature Journal 國際科學期刊（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fd000545dc85",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "originalTitle": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Technology 科技新聞",
+      "sourceId": "src-gb-bbc-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:14Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "keyChanges": [
+        "來源：BBC Technology 科技新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f8dfa41d60d4",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "originalTitle": "China vows measures against US laws to restrict AI chip exports",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Technology 科技新聞",
+      "sourceId": "src-gb-bbc-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:14Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "keyChanges": [
+        "來源：BBC Technology 科技新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bdc40a40fce4",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:14Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b748746dd917",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "originalTitle": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:14Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8b2be1b33195",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "originalTitle": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:15:14Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8483c9a62abb",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "originalTitle": "Why biologists sense an AI reckoning ahead",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "MIT Technology Review 麻省理工科技評論",
+      "sourceId": "src-us-mit-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.technologyreview.com&sz=64",
+      "bannerImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:15:12Z",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cla",
+      "keyChanges": [
+        "來源：MIT Technology Review 麻省理工科技評論（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b5a52377b2da",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "originalTitle": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:15:04Z",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-54eeb2e08e15",
+      "title": "美國關稅版圖重洗牌，關稅退稅潮下的台廠權利保衛戰",
+      "originalTitle": "美國關稅版圖重洗牌，關稅退稅潮下的台廠權利保衛戰",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/02/03182927/shutterstock_2185656459.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:15:00Z",
+      "url": "https://technews.tw/2026/12/22/us-tariff-landscape-taiwanese-manufacturers-rights-protection-refund-wave/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "2026 年 2 月 20 日，美國最高法院就 Learning Resources 公司對川普提起的訴訟（L […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d9ed3ce2d5bf",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "originalTitle": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:15:00Z",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-11568af0187f",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "originalTitle": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:15:00Z",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c787cf8fa021",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "originalTitle": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:15:00Z",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b5fdcdaf960a",
+      "title": "澳大學找到碘氧化鉍薄膜晶體近乎完美對齊方法，光偵測器照光訊號為無光時十萬倍",
+      "originalTitle": "澳大學找到碘氧化鉍薄膜晶體近乎完美對齊方法，光偵測器照光訊號為無光時十萬倍",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/17145819/GabrielWafer.jpeg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:59Z",
+      "url": "https://technews.tw/2026/12/22/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "澳洲皇家墨爾本理工大學（RMIT）找到讓二維半導體碘氧化鉍（BiOI）薄膜晶體方向一致排列的方法，以此製成的光 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dcf48960045e",
+      "title": "每天只要 2 分鐘劇烈運動，失智症風險就可能降低 28%",
+      "originalTitle": "每天只要 2 分鐘劇烈運動，失智症風險就可能降低 28%",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/21180604/pedestrian.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:59Z",
+      "url": "https://technews.tw/2026/12/22/vilpa-movement-dementia-risk/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "一項大型觀察性研究發現，即使你從未規律運動，只要日常生活穿插幾分鐘劇烈短暫活動（VILPA），都可能有助降低失 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0e30858cd160",
+      "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+      "originalTitle": "Who is Saddam Haftar, the new military commander of east Libya?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b299b633b1a2-1797888867.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:14:56Z",
+      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ba42d8b1ee06",
+      "title": "Iraq condemns drone strike amid suspicion of assassination",
+      "originalTitle": "Iraq condemns drone strike amid suspicion of assassination",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797896252.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:14:56Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1e633bcad0e3",
+      "title": "ASX opens higher as energy stocks advance; Wall Street extends winning streak",
+      "originalTitle": "ASX opens higher as energy stocks advance; Wall Street extends winning streak",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.3125%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_266/t_crop_custom/q_86%2Cf_auto/573ec970d1c4adafe5a2b4bf2b8c0c4edb6a2db9",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:55Z",
+      "url": "https://www.smh.com.au/business/markets/asx-set-to-edge-up-wall-street-on-track-to-extend-winning-streak-20261222-p61o3f.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "The Australian sharemarket has opened higher, building on Monday’s gains, after US stocks tacked more onto their big rally from the end of last week.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f828475f3849",
+      "title": "Why millimetres of grass are worth millions of dollars to the Boxing Day Test",
+      "originalTitle": "Why millimetres of grass are worth millions of dollars to the Boxing Day Test",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_63/t_crop_custom/q_86%2Cf_jpg/9d465a90b43793cc804f90856115210717d5ed17",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:55Z",
+      "url": "https://www.smh.com.au/sport/cricket/why-millimetres-of-grass-are-worth-millions-of-dollars-to-the-boxing-day-test-20261222-p61j3j.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "MCG curator Matt Page made a bold call last year, and ended up with an Ashes Test that lasted just two days, costing Cricket Australia a fortune. It means his pitch for this year’s Test is under more scrutiny than ever before.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-60e28fa206da",
+      "title": "‘It gets all kinds of ugly’: Being the office cop is never easy during Christmas party season",
+      "originalTitle": "‘It gets all kinds of ugly’: Being the office cop is never easy during Christmas party season",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.49989749783228044%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_216%2C$y_107/t_crop_custom/q_86%2Cf_auto/c11dbc3b6c2b47dfaf43dbaa03d3f7922589cf29",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:55Z",
+      "url": "https://www.smh.com.au/national/it-gets-all-kinds-of-ugly-being-the-office-cop-is-never-easy-during-christmas-party-season-20261222-p61grd.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Unshockable? Know how to “emotionally compartmentalise”? If you want to work in human resources, these qualities come in handy.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bd6073d8585f",
+      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "originalTitle": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T213807Z_380948087_RC2LAPAFD4MN_RTRMADP_3_NORTHKOREA-POLITICS-1797889254.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:14:55Z",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0c78a4657620",
+      "title": "Murphy and Konstas called into Aussie Test squad after injuries",
+      "originalTitle": "Murphy and Konstas called into Aussie Test squad after injuries",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:54Z",
+      "url": "https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4aa94136532e",
+      "title": "Green run-out 'changed the momentum' leading to famous NZ win",
+      "originalTitle": "Green run-out 'changed the momentum' leading to famous NZ win",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:54Z",
+      "url": "https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The costly run-out of Cameron Green during Australia's failed run chase in Adelaide \"changed the momentum\" of the Test, according to Green's batting partner and captain Steve Smith.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fcdfd4a53be3",
+      "title": "Lauren Jackson to be inducted into FIBA Hall of Fame",
+      "originalTitle": "Lauren Jackson to be inducted into FIBA Hall of Fame",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:54Z",
+      "url": "https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-72bbd2780e28",
+      "title": "Australia call up spinner Murphy, NZ's Santner available for Boxing Day test",
+      "originalTitle": "Australia call up spinner Murphy, NZ's Santner available for Boxing Day test",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--NFTohEY2--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-21T235745Z_1_LYNXMPEMBK1W2_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=pKW1UMhT",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.channelnewsasia.com/sport/australia-call-up-spinner-murphy-nzs-santner-available-boxing-day-test-6730866",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Australia call up spinner Murphy, NZ's Santner available for Boxing Day test",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ccfaba321370",
+      "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+      "originalTitle": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--MbG6RfYx--/c_crop,h_562,w_1000,x_0,y_67/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Lance_Henriksen_44_25.jpg?itok=RKu3M8hy",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/lance-henriksen-aliens-actor-millennium-dead-6730401",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "He had worked with an enviable roster of directors, including Sidney Lumet, Steven Spielberg, James Cameron, Kathryn Bigelow and Sam Raimi.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4b2d42ded980",
+      "title": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+      "originalTitle": "Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--lp7v7ota--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T235012Z_1_LYNXMPEMBK1VO_RTROPTP_3_SOCCER-ENGLAND-CHE-AVL.JPG?itok=x7-V8ND1",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.channelnewsasia.com/sport/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-6730861",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-16ade7131b71",
+      "title": "Rewriting the script: Young Singaporeans leverage technology to create new opportunities",
+      "originalTitle": "Rewriting the script: Young Singaporeans leverage technology to create new opportunities",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/62c6469fe08d4b5a1dd6a2ac2faf07c66bcf065f1d5e6cfb977487f6a6945edd?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.straitstimes.com/singapore/rewriting-the-script-young-singaporeans-leverage-technology-to-create-new-opportunities",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Singapore trailblazers take to AI to overcome challenges, hoping to benefit many.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-23f70ad52ce7",
+      "title": "New advisory clarifies which acupuncture and moxibustion treatments are allowed",
+      "originalTitle": "New advisory clarifies which acupuncture and moxibustion treatments are allowed",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/39ca47d0a8da6c165f0a55dae49900aaa33cf345163282ac761e6ff1fa39395a?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.straitstimes.com/singapore/health/new-advisory-clarifies-which-acupuncture-and-moxibustion-treatments-are-allowed",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Practitioners who breach the Act over higher-risk treatments face suspension, cancellation of registration or a fine.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-91da533f891a",
+      "title": "Singapore emissions to continue climbing past 2028 target due to global headwinds for climate action",
+      "originalTitle": "Singapore emissions to continue climbing past 2028 target due to global headwinds for climate action",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/71e71b076e471d386792f342916beb474ba82330e2f894794096ddbfe261c3cc?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:53Z",
+      "url": "https://www.straitstimes.com/singapore/environment/spore-emissions-to-continue-climbing-past-2028-target-due-to-global-headwinds-for-climate-action",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "In a report to the UN, the country forecasts its carbon emissions to rise until 2035.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-90f5ee9819cf",
+      "title": "Seoul shares open lower despite Wall Street gains",
+      "originalTitle": "Seoul shares open lower despite Wall Street gains",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117950001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:52Z",
+      "url": "https://en.yna.co.kr/view/AEN20261222001800320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 22 (Yonhap) -- South Korean shares opened lower Tuesday, bucking ove...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-56bbb2cf1ea8",
+      "title": "(URGENT) Seoul shares open lower despite Wall Street gains",
+      "originalTitle": "(URGENT) Seoul shares open lower despite Wall Street gains",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:52Z",
+      "url": "https://en.yna.co.kr/view/AEN20261222001600320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "(END)",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5ef9109c93da",
+      "title": "More university student councils oppose chief justice impeachment",
+      "originalTitle": "More university student councils oppose chief justice impeachment",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:52Z",
+      "url": "https://en.yna.co.kr/view/AEN20261222001900315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 22 (Yonhap) -- A growing number of university student councils in Se...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d47c40d23704",
+      "title": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "originalTitle": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/de052622-283e-4e1f-8943-4652e8c6c6cc/AAABoplgxFQ/AAABnSSvrFg/16x9-big/gaza-weihnachten-gottesdienst-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:51Z",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dbb846844d97",
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "originalTitle": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/b5dad209-7d9d-4eda-8609-735146842721/AAABopnDrLU/AAABnSSvrFg/16x9-big/serbien-306.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:50Z",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-37c42aea182f",
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "originalTitle": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:48Z",
+      "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bec295d73144",
+      "title": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+      "originalTitle": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:46Z",
+      "url": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e7c45af0ee1c",
+      "title": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
+      "originalTitle": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:46Z",
+      "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU, hinter den Explosionen von Baric zu stecken. Worauf sich der Verdacht stützt, ist unklar. Für Serbiens künftige Regierung steht viel auf dem Spiel.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-923db67bc6b1",
+      "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+      "originalTitle": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80216918_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:45Z",
+      "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-790221460b5e",
+      "title": "「東京で一番」の銭湯は熱さ47度 常連客は「記者さんも入って」",
+      "originalTitle": "「東京で一番」の銭湯は熱さ47度 常連客は「記者さんも入って」",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261221003144_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:44Z",
+      "url": "http://www.asahi.com/articles/ASVDP24RHVDPUQIP00NM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：「東京で一番」の銭湯は熱さ47度 常連客は「記者さんも入って」",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-79cd1df14b23",
+      "title": "【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題",
+      "originalTitle": "【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261221001725_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:43Z",
+      "url": "http://www.asahi.com/articles/ASVDP0Q8FVDPUEFT00TM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a47219e86d84",
+      "title": "路面凍結の影響で第三京浜など通行止め 首都圏でスリップ事故相次ぐ",
+      "originalTitle": "路面凍結の影響で第三京浜など通行止め 首都圏でスリップ事故相次ぐ",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261222000828_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:43Z",
+      "url": "http://www.asahi.com/articles/ASVDP7STVVDPUTNB001M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：路面凍結の影響で第三京浜など通行止め 首都圏でスリップ事故相次ぐ",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-06bc638888a4",
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "originalTitle": "The lawsuits are starting. When could we see more Epstein files?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:42Z",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dc82a5e7159a",
+      "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+      "originalTitle": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:42Z",
+      "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-be5b6e554cbd",
+      "title": "2026: The images that stayed with us",
+      "originalTitle": "2026: The images that stayed with us",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:38Z",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0e9be0aea113",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "originalTitle": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:34Z",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c7683c51e735",
+      "title": "美眾院通過晶片出口管制法案 將交由川普簽署",
+      "originalTitle": "美眾院通過晶片出口管制法案 將交由川普簽署",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/22/phpMW4eyn.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:30Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5679857",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。 路透社報導，法案...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-971cf0b2a819",
+      "title": "美眾院331比0通過晶片出口管制法案！將送川普簽署 阻技術流向中國",
+      "originalTitle": "美眾院331比0通過晶片出口管制法案！將送川普簽署 阻技術流向中國",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/22/phpghKC28.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:29Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5679860",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國眾議院21日以331票贊成、0票反對，表決通過晶片出口管制法案。隨著外界對輝達（Nvidia）及其執行長黃仁勳的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9e9fa49f993f",
+      "title": "黃仁勳麻煩大了！輝達股東提2案 籲降低董事罷免門檻、公開遊說支出",
+      "originalTitle": "黃仁勳麻煩大了！輝達股東提2案 籲降低董事罷免門檻、公開遊說支出",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/22/phpEB8gjT.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:28Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5679869",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國人工智慧（AI）晶片大廠輝達（Nvidia）的積極主義派股東已提出2項股東提案，分別要求強化董事會問責及公司遊說透明度。在輝達董事對於執行長黃仁勳及與中國有關的國家安全疑慮所...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-37e5ad5bc69a",
+      "title": "How well does your favorite database simplify a WHERE filter?",
+      "originalTitle": "How well does your favorite database simplify a WHERE filter?",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=theconsensus.dev&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-22T00:14:26Z",
+      "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8b7df1b378ed",
+      "title": "Email notification fixes on github.com",
+      "originalTitle": "Email notification fixes on github.com",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "GitHub Changelog",
+      "sourceId": "src-global-github-changelog",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://blog.github.com/changelog-social/improvements.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:24Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "API 變動"
+      ],
+      "aiSummary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+      "keyChanges": [
+        "來源：GitHub Changelog（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4f6e0065c2a6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "originalTitle": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "GitHub Changelog",
+      "sourceId": "src-global-github-changelog",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:24Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "API 變動"
+      ],
+      "aiSummary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+      "keyChanges": [
+        "來源：GitHub Changelog（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8035ef74354d",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "originalTitle": "Issue timeline preview on by default and draft issue status",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "GitHub Changelog",
+      "sourceId": "src-global-github-changelog",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://blog.github.com/media/changelog/issue-timeline-preview-on-by-default-and-draft-issue-status/header_image.png",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:24Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "API 變動"
+      ],
+      "aiSummary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
+      "keyChanges": [
+        "來源：GitHub Changelog（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-51b4cef1d116",
+      "title": "연세대 학생총회도 개의…조희대 탄핵 입장 논의 - 한겨레",
+      "originalTitle": "연세대 학생총회도 개의…조희대 탄핵 입장 논의 - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTjZOanEzN0p2Zl9qWjNJOGpELVhHcFNXZUFmVHVxcFhRSmpWSkZ0TkM5aDlhYUZJQWRXTzhiT2hNbjQ0ck9zWlAzbHZ6eW42VUttcDlGZlM0ekZZVy1GVGJ0LUExYkJaRi1VZWNSY2Fxd0dY?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "연세대 학생총회도 개의…조희대 탄핵 입장 논의 한겨레 연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의 KBS 뉴스 [전국 주요 신문 톱뉴스](22일 조간) 연합뉴스 연세대·중앙대도 ‘曺 탄핵’ 규탄 결의…전국 대학으로 확산 국제신문 표결방해 논란속 연세대 밤샘 학생총회…6시간만에 ‘탄핵규탄’ 가결 매일경제",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-48bb0556ffd3",
+      "title": "김민석 ’성장통’ 발언 비판에 “새로 경험하는 문제란 의미“ 해명 - 연합뉴스TV",
+      "originalTitle": "김민석 ’성장통’ 발언 비판에 “새로 경험하는 문제란 의미“ 해명 - 연합뉴스TV",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "연합뉴스TV",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yonhapnewstv.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLSEZLbUVqdXBzYm9HT3JZWFNnZmtaam81bE9ENEpKR0RaeE5Ba1FINGk2NnlkS0Q2bE5pWHlUa0hROXBNcTMzMzNBVWxYSllZNkR5cFZheHAwNGdZSnE3QXhxQ09lZUk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "김민석 ’성장통’ 발언 비판에 “새로 경험하는 문제란 의미“ 해명 연합뉴스TV 김민석, 대학 총회에 \"무겁게 보고 있어‥행진 대학생에게 듣겠다\" MBC 뉴스 “정청래 ‘탄핵 당내 화합 위해 했다’는 말, 소추권 남용 입증할 중요 근거” 주간경향 김민석 \"성장통\" 발언에…\"운동권 성장통\"·\"86의 종말\"·\"테러\" 반발 JTBC 김민석 ‘성장통’ 발언 비판에 “새로 경험하는 문제란 의미” 해명 동아일보",
+      "keyChanges": [
+        "來源：연합뉴스TV（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-573eab33150f",
+      "title": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR] - 한겨레",
+      "originalTitle": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR] - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR] 한겨레 불통 인사·탄핵 역풍·트럼프 청구서… 민심 반등 기미 안 보여 세계일보 20%대 국정 지지율 “한준호 정리 필요…오기로 가면 안돼” 경향신문 ‘호남마저 급락’ 이 대통령 지지율 20%대…\"비상한 각오\" JTBC 김어준 “드디어 2자를 찍어버렸다”…“李대통령 지지층 와해되는 상황” 주간조선",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d6f0d41b7e0",
+      "title": "UMNO says no to all ministerial posts, calls on Malaysian PM Anwar to dissolve Parliament - The Straits Times",
+      "originalTitle": "UMNO says no to all ministerial posts, calls on Malaysian PM Anwar to dissolve Parliament - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDdIZ0FGNUN1dW1sdnZKWGtjNFFIcHF0SlV5dFhLQmlZS2tWci1vYWpmWFFGdy13dC11LW85WGd0aFlqbVpjbjZ0aUlMU0FaRlkzWGtEUTV1bTNiYjMyeW8wSXJnRVRKcGFfWEkxWVcyakVOeWRmUk5oRF9LRUM1ck5UTVViMDZWQllEOEh2QndSYlFQVVVuS1pQWjZtTEZWOE8zZnUyZGZtYTJ6NGFqMDFrZno?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "UMNO says no to all ministerial posts, calls on Malaysian PM Anwar to dissolve Parliament The Straits Times Anwar urged to press ahead with anti-graft reforms after BN exit Free Malaysia Today BN pulls plug on Anwar’s unity government, Zahid announces mass Cabinet resignations Malay Mail Malaysia’s King approves appoin",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4fae0a38110d",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - CNA",
+      "originalTitle": "US Senate passes export-control legislation amid Nvidia concerns - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamUycnpDeEx2M3I2aXVTU0tjRldPMzFBaG1sTEw0cWJYMXBxS2tmOEo1WXNJRDRVZXBydEdtN1hQS1lwV0xmUTIxZVNfcHVVOGwxaU80RE5MTmdDZmJTa0ZhX0Vxb2xabXNjQ2pQaWF1bmZHVHNianlNdGJYaWdaVkFiUUhfUzlZZWlnSmY3VS1NeUF5cEVDbHBVa0dwUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "US Senate passes export-control legislation amid Nvidia concerns CNA US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings The Straits Times China vows measures against US laws to restrict AI chip exports BBC US House unanimously passes export-control bill in emphatic rebuke to Trump The Gu",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c8c44f5b6bc3",
+      "title": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions - CNA",
+      "originalTitle": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREhBQUZQQlc5SUJXVTgxVzh6N1h5a3FDQmJBSXdxTlU0dVhDTjY1aXFzWkhBYVlrMVRzN0tXc2MzT0N1R2tmazhocXYzdEVQLWJ2QmFhMUI3RHU4U3VUdlZteTh5S3NZWi10WElBd2o2eHQxbl9BM2IxWk9kenUzYzhZOUVYN292RVBzMUVTOGhpOWpBN0dZV0lBcmZNTjBkS1QtOA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions CNA",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eb486d1cb705",
+      "title": "Victorian heat live updates: The message for Victorians facing extreme fire danger - The Age",
+      "originalTitle": "Victorian heat live updates: The message for Victorians facing extreme fire danger - The Age",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Age",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theage.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbTZnUVZ1bDhfNVY1anNwUjRnMGZ1ajZZRUMyaEhBNVFRUDNqaEJhczRwVE9Tak91VWJSRmpZNUNhbm5FSW9oUG5haTRieEtKdFUxZWhqUHMxQjFPN0RwZG9jejloWEdGZWNqek9qSEVKWTl1elVWVjhTT0hKbjM2M0VKZWRFOXJnclM3amtlLUlPQUtQVnNVbnlkb2dWZkdLcHcxX1dqZFl0ci1xczJ4dXM5YS1IWW04M3lmLUtaYm5nNXZkamJTVlFsQkg4ZG5qbXhGS2FOamxrVUZmTWl0VGVyOXNBVjczZjdmWnZtWDQ?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Victorian heat live updates: The message for Victorians facing extreme fire danger The Age Catastrophic fire warnings as heatwave sweeps across south-east Australia ABC News & Headlines – Australian Broadcasting Corporation Catastrophic fire threat grips South Australia The Australian Australia’s third major summer hea",
+      "keyChanges": [
+        "來源：The Age（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-553aeecf6454",
+      "title": "Greens leader oozes wilful ignorance over antisemitism - The Australian",
+      "originalTitle": "Greens leader oozes wilful ignorance over antisemitism - The Australian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Australian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theaustralian.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQajB0VDJ5NmNmWXRTVUxNUkdYaFEwaHZDWTlKYndyNmJrbEdKejk4cUVuV1BxdXRlWkxwcklHd2ttdk5QOGxWVGR4aDh4VTNOcmdMQzg0VVhXbldNUlpUemFEbXVaemxpNTA0TkFsMGdqMTN5NVZNOTROOTBpd3ZidzVmY3ZDWWZkTU41Q29YQWI5ZTNjTFZJajZZamZIbUYwMmlfeU9vVW1WMXhhenpTVG1NTlBLN01tNmlBVFRaSURlaEw2LWZpYWFKWUhzVVRoTnBIYnE1dDF0Yjd3R196U3k3SzlCZndXdV9Ga2llZW5ld29hQW9Z?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Greens leader oozes wilful ignorance over antisemitism The Australian See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：The Australian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d788289e51c7",
+      "title": "Woman charged with murder after son dies from head injury - ABC News & Headlines – Australian Broadcasting Corporation",
+      "originalTitle": "Woman charged with murder after son dies from head injury - ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-22T00:14:20Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVVCQ1hIS0FuUWdEZXdKRktuT3B6OVVXWF9lRkdXQzg4ZTRES3JGSmdzaE9KaXNzM0NickcydndyaWtuM1VyckJPcnBqSnpmUjQwdWMySHdKN01pc05SV2pmQU1RV2hGN29oZHNjSTY1QXAxd2NTRFhRRTN4ZnRqM3VwYTZVRDI4LXZuM21fTQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Woman charged with murder after son dies from head injury ABC News & Headlines – Australian Broadcasting Corporation See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：ABC News & Headlines – Australian Broadcasting Corporation（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-646ce17341a5",
+      "title": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens - Deutschlandfunk",
+      "originalTitle": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens - Deutschlandfunk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutschlandfunk",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.deutschlandfunk.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:19Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0lTNlZ5VWhNMXNQejRGRUZTaHItbXZDY19mQ2UySEdvMlJONUVKWHdfZUNPY3lDc1NuMmd0bzR4VVROaHpqMHluR3ltQXVNWG1sZ3JTRm5fYjZWSkdualAtYXA0Q2czZHk5ZEtROXpqVTVCTzdrRDBLazkxbmNUVmtVSUlkZmVEZllKZjl1MS14cDBpSzkxbmZFaEFXUk1NeWtHNmVBTXJPZEdxUmZ6dEw1X0V6c0E?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Mögliches Parteiverbotsverfahren - Weiter keine Einigung über Gremium zur Prüfung eines AfD-Verbotsverfahrens Deutschlandfunk Weitere Schlagzeilen und Meinungen in Google News",
+      "keyChanges": [
+        "來源：Deutschlandfunk（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e16d95a29c13",
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle - tagesschau.de",
+      "originalTitle": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:19Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2JJYjIyNER4dHBXelhMQWw2bmV2MUdVZXNoNHpiNWVuVmdlN1VQUmRGSkJvUzlPd3g2V0hnQVJ3Qmo0UmRzYmhoeW0yOC1YYkFGNkkyWlh4NC1zOVpTRVRFNy0yM0g5UFdlQnkzMHZPQW0wYkw2VjdKZkFYUGdXQWtWbkRQcEJHbE1MUXNn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle tagesschau.de Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer Spiegel Ukraine-Krieg im Liveticker: +++ 19:00 Russische Sabotage wäre \"großer Schock für Serbien\" +++ n-tv.de Sprengstofffabr",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8fd770cd4025",
+      "title": "Nachrichtenpodcast: Was Ticketschranken an Bahnhöfen bringen - DIE ZEIT",
+      "originalTitle": "Nachrichtenpodcast: Was Ticketschranken an Bahnhöfen bringen - DIE ZEIT",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "DIE ZEIT",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.zeit.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-22T00:14:19Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZ3Uk1uWnhKNzd6cVJCU1hBMUY4b3ZhVVMyN0hjaTVOQUJFMnF4MkMza1dVTjZ1LUpVbjNLOUVZbVJWcG1FYk1UZ1dWanBfdUltTWtSc24wcFJvU0lHX0dDNV9GZ29KYlNaZmNtaFRNRF9qa292d2hfOXk3NUlCdk4xRWdsUWVSZ1pVTG9BWWRXdWwzM0lsQUhNM2hpSG9D?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nachrichtenpodcast: Was Ticketschranken an Bahnhöfen bringen DIE ZEIT Zugangskontrollen an Bahnhöfen: Was für Bilgers Vorschlag spricht – und was dagegen Tagesspiegel Pläne des Verkehrsministers zur Ticketschranke für die Bahn tagesschau.de Bahnsteigsperren geplant: Noch ein Grund mehr, seinen Zug zu verpassen Golem.de",
+      "keyChanges": [
+        "來源：DIE ZEIT（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-038259ebf374",
+      "title": "小泉大臣への報告に「全身に無数のアザ」記載 2回目のメール「特別速報」 きょう国会で説明へ 「私的訓練」陸自隊員死亡事件 - Yahoo!ニュース",
+      "originalTitle": "小泉大臣への報告に「全身に無数のアザ」記載 2回目のメール「特別速報」 きょう国会で説明へ 「私的訓練」陸自隊員死亡事件 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:16Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10UWp0V3NsREJEcmUtMENTM3ZOMkVhOGUxOGJpWXZPNzktdzF1UDkxZDVFRW0wNHZ6U1FlYU5iWUdpWWkxOVZqSDhXS3hXb0lLb2F3eHBuMl9BbjBOaXBCdGxrOUh2TjJUeWt2aVZocTVHZ1dnd1RQOTFKZHlqNlk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "小泉大臣への報告に「全身に無数のアザ」記載 2回目のメール「特別速報」 きょう国会で説明へ 「私的訓練」陸自隊員死亡事件 Yahoo!ニュース 【画像まとめ】山口トンネル火災39人搬送 「助けて」女性の声 テレ朝NEWS 自衛官死亡 「全身に無数のアザ」メールで報告（ABEMA TIMES） Yahoo!ニュース 「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ 読売新聞 疑問視される小泉防衛相の文民統制 私的「訓練」以外でも過去に指摘 朝日新聞",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-83a7c66d07d3",
+      "title": "衆院選挙制度見直し法案が今国会で成立の公算、自民・維新・国民の幹事長会談で確認…３１議席減が柱 - 読売新聞",
+      "originalTitle": "衆院選挙制度見直し法案が今国会で成立の公算、自民・維新・国民の幹事長会談で確認…３１議席減が柱 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMOGU2WjR0SGJDTlBKWU9tSjd5bWJFVXJiUTdMaHp4Tk1fZ2Z6V2w5ZlBhbXJEZF9jR2FKSmFNcTN6WkRBWnp3bTdMc0ZwdzZoVy1MZUNZajZMRFFnb3RIM2NSSUxKZw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "衆院選挙制度見直し法案が今国会で成立の公算、自民・維新・国民の幹事長会談で確認…３１議席減が柱 読売新聞 自維国3党幹事長で定数法案の成立確認 榛葉氏、関大臣めぐる密約に言及 テレ朝NEWS 定数減法案きょう参院審議 自維国 あす成立目指す 静岡新聞DIGITAL 読む政治：衆院定数削減、審議入りでも見通しは…与野党ともに「弱さ」抱え 毎日新聞 国会あす会期末 定数削減法案などで最終盤の論戦へ NHKニュース",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-179972f32eac",
+      "title": "ハワイ視察でゴルフ４回、福岡県議会の秋田章二議員が辞職へ…「大変申し訳ない」 - 読売新聞",
+      "originalTitle": "ハワイ視察でゴルフ４回、福岡県議会の秋田章二議員が辞職へ…「大変申し訳ない」 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-22T00:14:16Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wQU00cjVMbjA0SlhnekJJZnpac196SVdRVGduaHZuaFVsdzlhR3NwNXRIOU5uTlVhLWowR3VxUklWYnFCVjJ6TG1NUlREN3l4eFF5VlB4OXFQM0piV2FDNUF2OXdwUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "ハワイ視察でゴルフ４回、福岡県議会の秋田章二議員が辞職へ…「大変申し訳ない」 読売新聞 「記憶にない」繰り返し余裕の笑みの蔵内氏、「議事を整理して」と逆要求や１０回以上抗議の場面も（読売新聞オンライン） Yahoo!ニュース 福岡県議会 藏内前議長 証人尋問後に記者会見 NHKニュース 最後に「私の責任は非常に大きい」と謝罪も… 福岡県議会・蔵内勇夫前議長が金銭授受疑惑を改めて否定 百条委員会に証人として出頭 TBS NEWS DIG 福岡県議会百条委、疑惑の否定連発の蔵内氏に県民「許せない」 産経ニュース",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8c35e0eaf981",
+      "title": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’ - The Guardian",
+      "originalTitle": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’ - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:14Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’ The Guardian Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her The Guardian As a woman, I thought the Joanne Young trial couldn’t get darker. It did The Times Joanne Young’s case must be a wake-up ",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ae5e4c0b53c9",
+      "title": "Cambridge chancellor asked to step back after misconduct allegations - BBC",
+      "originalTitle": "Cambridge chancellor asked to step back after misconduct allegations - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:14Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sRURxdUxyWWFsTVNpR0ZyeVl5ZTVzX3JMMzcwRkRhelJxX25VaEp1VDdYVm9FbmpQbzFIVW0xWThjTFFOMWhxM3ZqeTJIOFF3b0ZvY0hCR1lGTUk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Cambridge chancellor asked to step back after misconduct allegations BBC Cambridge chancellor asked to step back after misconduct claims Financial Times Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’ The Guardian Second accuser says Cambridge chancellor ‘put tongue in my ear’ T",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ff41fd7d2309",
+      "title": "Woman, 21, shot in face with BB gun on Concert Square - Liverpool Echo",
+      "originalTitle": "Woman, 21, shot in face with BB gun on Concert Square - Liverpool Echo",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Liverpool Echo",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.liverpoolecho.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:14Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFJCUkowUDRFdloyS2o0TzhLbTY1WFVRcUxZNlNBYWhQdjl2QjZ6NE5KUVkxR2FEUG5UYWcwNUM2TUtMcVd1Yl9yUXUtTnF5YTF3Zk5pTy03Rl9UZkQ4clRBS19jdXlMNVI1N0hqc0JFQXlmdjJpRVpmeEdTMjA4SmFudVk0N0pTZkHSAY8BQVVfeXFMTnllbzNTMmVPWF80cVJQV1pJZ1V0SEFGYVh0Z2N1Zkp4Sm1RV19WdVRWSnNpcXVKS0hhVWNHLXdwWk9XWDNsTjdPLVVHSDhweE9xWGhib29fT0RCQnFTUW9XREhaazJkcWtJTmRjM2tPT1RjWjMxbUw1SHVsWGEzZHRxVWctU2hfdUJMM0k3Vlk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Woman, 21, shot in face with BB gun on Concert Square Liverpool Echo",
+      "keyChanges": [
+        "來源：Liverpool Echo（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e237614b57f",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "originalTitle": "Congress approves warrantless surveillance — but swears change is coming",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:13Z",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday ",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7fe20fb56186",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "originalTitle": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:13Z",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cb0419bb4833",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:13Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f1f961718d3f",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "originalTitle": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:13Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-96c4c33989bc",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "originalTitle": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-22T00:14:13Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4be762ebdaeb",
+      "title": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat - Forbes",
+      "originalTitle": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat - Forbes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Forbes",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.forbes.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcm5BTVRZMVVmcU9vblM3RXozM2ZYYmRqdFRVeEFsUGpDeWR0WkNjZlN4MmdWd0Utcmk0U2VXOWxSWXhYellMMy1nX2FnNUltZUszd2RHbDEwXzVDT0JxQ2ZOQmdRRTBVNWV0MmNRdFp3X2dMUW55UVA5OVZvYVlseEJCZWF3UElJUUpZbW5IZlVNcXVYcmRUZzBMWUwzMmN2Q0JPa3lrcnFNYmFnYkxpQU9nSWFhbXNmVDJjd181Zk4xdjQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat Forbes Lauren Boebert resigns early from House after losing reelection CNN Boebert resigns immediately from Congress The Hill U.S. Rep. Lauren Boebert announces resignation on House floor in Washington, D.C. CBS News Maga supporter and former Trump al",
+      "keyChanges": [
+        "來源：Forbes（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2b3d48cac3c9",
+      "title": "JD Vance Gets Brutally Mogged - The Bulwark",
+      "originalTitle": "JD Vance Gets Brutally Mogged - The Bulwark",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Bulwark",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.thebulwark.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFNuck1PeXBBM29VOV8wVGJDdU82b3hTZ2RYaDJYZ1RvMzI3bi1qeUlwcENlUWRid1U3OVZaZ0daTmtYa0RCcWRxaVYwU0JMQ3Q5amgzWU4tWHMtYmo0ZGthRUcyNDFWOXJZbDR3OXI1YWc3MlNyVF9fUWkwTTVaOHJvdi02dw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "JD Vance Gets Brutally Mogged The Bulwark John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming The New York Times Vance held closed-door meeting with young GOPers after being jeered onstage Politico Vance faces boos at divided gathering of young conservatives CNN Opinion | JD Vance’s Third Way WSJ",
+      "keyChanges": [
+        "來源：The Bulwark（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4f7993056ed4",
+      "title": "The lawsuits are starting. When could we see more Epstein files? - NPR",
+      "originalTitle": "The lawsuits are starting. When could we see more Epstein files? - NPR",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZeC0xTHN3SmxsRDJRNk5lYkd3eE1pZXdiMDdhaDFwWEs1Q1RlZmZUUC1CNzYyVEhtQl9WUG5LRzlJdGhvbXFyZGZJb1BGR1NEWW9uVkJpSURheklURDJ3ZTFJTENsVWZRQ1hYR09lNWpjMy1uR1Rn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The lawsuits are starting. When could we see more Epstein files? NPR Trump Is Putting the Epstein Transparency Act on a Collision Course With John Roberts Slate Johnson defends Epstein veto override vote Politico Massie has ‘other information regarding guilt’ of men in Epstein files NewsNation Thomas Massie dismisses T",
+      "keyChanges": [
+        "來源：NPR（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-42d37af94475",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0637ac1b2641",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "originalTitle": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0354631dc5d2",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "originalTitle": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5affaa781740",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:12Z",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fd0ae0d92e4b",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "originalTitle": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "SEC 美國證管會官方新聞稿",
+      "sourceId": "src-us-sec",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sec.gov&sz=64",
+      "bannerImage": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-22T00:14:11Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "keyChanges": [
+        "來源：SEC 美國證管會官方新聞稿（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-114cd896f9a1",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:08Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261222050840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1ba7d29fe258",
+      "title": "低溫",
+      "originalTitle": "低溫",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:07Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612220635.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "輻射冷卻影響，天氣偏冷，今(22日)上午新竹、苗栗、南投、嘉義及金門有10度以下氣溫(黃色燈號)發生的機率，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eec0f882ad8f",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-22T00:14:06Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261222070840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-27508d615dc6",
       "title": "Fluid-Sinapis: Intelligent cloud native cache management",
