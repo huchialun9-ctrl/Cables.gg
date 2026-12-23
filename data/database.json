@@ -1,8 +1,2528 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-22T22:50:49Z",
-  "totalRecords": 5508,
+  "lastUpdated": "2026-12-23T05:25:29Z",
+  "totalRecords": 5578,
   "entries": [
+    {
+      "id": "cbl-837c96ac477e",
+      "title": "datasette-export-database 0.3a3",
+      "originalTitle": "datasette-export-database 0.3a3",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:06Z",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fa64a6b63a57",
+      "title": "llm-anthropic 0.32",
+      "originalTitle": "llm-anthropic 0.32",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:06Z",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ba10ab51ea7b",
+      "title": "57,053 Ultimate Member asset references are a WordPress inventory lead",
+      "originalTitle": "57,053 Ultimate Member asset references are a WordPress inventory lead",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flodfxam9mra8bc60bbps.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:06Z",
+      "url": "https://dev.to/oliviamerriweather/57053-ultimate-member-asset-references-are-a-wordpress-inventory-lead-5al0",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "57,053 Ultimate Member asset references are a WordPress inventory lead Two Ultimate Member disclosures describe a members-only front end that still exposes content through the WordPress REST API and an owner-only profile-file rule that the download endpoint did not enforce. The plugin asset path is visible more often t",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-82665d46243b",
+      "title": "Bloomberg Interview Process & Questions",
+      "originalTitle": "Bloomberg Interview Process & Questions",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxrg16521k8h3s28163jf.webp",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:06Z",
+      "url": "https://dev.to/kevin2023code/bloomberg-interview-process-questions-14k5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "The Bloomberg interview process, per 146 candidate reports from 2025-10 to 2026-11, is coding-first: many technical hours hold two medium problems. The second distinctive element is design through code, where you turn a short prompt (a card deck, a sparse array, a cache with pluggable eviction) into a working class. \"W",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d8934626daf7",
+      "title": "I Check Before Delivering a Website to a Client",
+      "originalTitle": "I Check Before Delivering a Website to a Client",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhtyz4cxxxwwpv8znz3c8.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:06Z",
+      "url": "https://dev.to/sadek_hosseneds/i-check-before-delivering-a-website-to-a-client-lno",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "A website can look finished and still have problems the client will find on day one. Here is a short checklist to run before handing over a project. Test on a real phone. Browser dev tools help, but they don't show everything. Check menus, forms and buttons on an actual device. Run Lighthouse. Open Chrome DevTools and ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fadae3b0f53e",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "originalTitle": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:27:05Z",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features ",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ddbee8990bce",
+      "title": "Why TV prices are beating inflation",
+      "originalTitle": "Why TV prices are beating inflation",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Technology 科技新聞",
+      "sourceId": "src-gb-bbc-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:26:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "keyChanges": [
+        "來源：BBC Technology 科技新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6bc5e5b04200",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "originalTitle": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:26:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1714e052da54",
+      "title": "As AI songs get better, it's harder to tell what's real and what's not",
+      "originalTitle": "As AI songs get better, it's harder to tell what's real and what's not",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-23T05:26:49Z",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-13bd163ced7e",
+      "title": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
+      "originalTitle": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=finance.technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/23124610/Agility-Robotics2.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:45Z",
+      "url": "https://finance.technews.tw/2026/12/23/2027-ces-robot-physical-ai/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "市場研究機構 Counterpoint Research 指出，實體 AI 與機器人將成為 CES 2027 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f237a7cb8fc5",
+      "title": "X-BAT 無人戰機首度直立試車，大型機背進氣口首度曝光",
+      "originalTitle": "X-BAT 無人戰機首度直立試車，大型機背進氣口首度曝光",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/23131229/X-Bat-Vertical-Test-run.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:44Z",
+      "url": "https://technews.tw/2026/12/23/shield-ais-x-bat-finised-first-vertical-test-run/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "繼本月初完成發動機地面點火後，美國無人機大廠 Shield AI 近日將首架 X-BAT 匿蹤無人戰機原型機固 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ddd201465084",
+      "title": "追查地球揮發性元素「汞」身世，約一半來自外太陽系",
+      "originalTitle": "追查地球揮發性元素「汞」身世，約一半來自外太陽系",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/23123807/meteorite-outer-solar-system.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:44Z",
+      "url": "https://technews.tw/2026/12/23/outer-solar-system-ryugu-bennu-asteroid-mercury-meteorite/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "建構地球的岩石物質大部分來自內太陽系，但龍宮小行星、貝努小行星樣本分析與電腦模擬發現，地球約一半汞可能來自遙遠 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6f80f72cc91f",
+      "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+      "originalTitle": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/doj_two_shinyhunters.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:43Z",
+      "url": "https://www.ithome.com.tw/news/181611",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "美國司法部公布針對駭客組織ShinyHunters兩名成員的起訴內容，指控兩名法國籍嫌犯曾參與竊取超過60家企業資料，並共同經營地下駭客論壇BreachForums。其中一名嫌犯Adel Zohair El Mainy更被控以ShinyHunters名義勒索至少30個受害機構，索取超過3,000萬美元贖金。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c14dbe7b37f0",
+      "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+      "originalTitle": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/_0haitoslin.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:43Z",
+      "url": "https://www.ithome.com.tw/news/181610",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "12月21日開源路由器韌體OpenWrt釋出25.12.7版，修補路由器網頁管理介面存在13年的重大漏洞GHSA-788h-w5m4-j5xv（尚未登記CVE編號），攻擊者只要能連上管理介面，就可能不必登入，以root權限在路由器上執行指令。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-956f20ba03db",
+      "title": "Clint Eastwood dead at 96",
+      "originalTitle": "Clint Eastwood dead at 96",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000410.jpg?resize=1893%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:42Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-555217b98ec6",
+      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "originalTitle": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Ramon Espinosa, AP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:42Z",
+      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on Earth\".",
+      "keyChanges": [
+        "來源：© Ramon Espinosa, AP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-70615ad344bc",
+      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "originalTitle": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:42Z",
+      "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "France 24 法國國際廣播新聞 公開資料流即時擷取報導：Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-134a302e2ef4",
+      "title": "Intel揭露產品平臺PQC發展布局，Xeon 6已導入後量子防護、預定於2030年完成全面整合目標",
+      "originalTitle": "Intel揭露產品平臺PQC發展布局，Xeon 6已導入後量子防護、預定於2030年完成全面整合目標",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/intel_pqc_w.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:42Z",
+      "url": "https://www.ithome.com.tw/news/181612",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "Intel近日公布後量子密碼學（PQC）發展策略與產品導入進度，從資料中心的Xeon處理器、用戶端Core Ultra系列，到網路及嵌入式產品線，逐步將PQC技術整合至硬體、韌體及軟體，並以2030年讓所有新平臺全面整合PQC",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4eb237465327",
+      "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
+      "originalTitle": "Queensland Origin forward signs with Cowboys after release from Dolphins",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/5d2c0fb2954e0cf4a3754663fc7ec6a8?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-95f3ee438055",
+      "title": "NBA set for expansion with new Las Vegas team",
+      "originalTitle": "NBA set for expansion with new Las Vegas team",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/160e7fc3f2da62e2163d0543dc85f241?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b3591fbbf66c",
+      "title": "Two teenagers arrested after fatal shooting at Sydney pub",
+      "originalTitle": "Two teenagers arrested after fatal shooting at Sydney pub",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ab135623f4780cb6896bbbba4b169971b6309fb4",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.smh.com.au/national/two-teenagers-arrested-after-fatal-shooting-at-sydney-pub-20261223-p61ojj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Two 18-year-old men have been arrested after a fatal shooting at a western Sydney pub earlier this month.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f23d23e2ffdc",
+      "title": "‘Festival of seafood’: Sydney’s 36-hour Christmas fish market marathon begins – frozen prawns and all",
+      "originalTitle": "‘Festival of seafood’: Sydney’s 36-hour Christmas fish market marathon begins – frozen prawns and all",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_1.059%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/5b7c96c2c8d776d416a9e216d772e4dde5b54f9f30f1e53fb8bcb14793fd2913",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.smh.com.au/national/nsw/festival-of-seafood-sydney-s-36-hour-christmas-fish-market-marathon-begins-frozen-prawns-and-all-20261223-p61off.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Many Christmas prawns are caught and flash frozen up to three months in advance – but shoppers shouldn’t fret about their freshness, fishmongers say.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-91de824375dd",
+      "title": "Rinehart’s fundraising blitz: Conservative group banks $12.8m in just a few days",
+      "originalTitle": "Rinehart’s fundraising blitz: Conservative group banks $12.8m in just a few days",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.2648%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_1/t_crop_custom/q_86%2Cf_auto/edcb15050da667f34c8020bdfc82fad0701783ba",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.smh.com.au/politics/federal/rinehart-s-fundraising-frenzy-conservative-group-banks-12-8m-in-just-a-few-days-20261223-p61oe9.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Advance has told supporters it has received 10,086 donations – which Australia’s richest person doubled – ahead of a crucial deadline.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-512d4394a514",
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "originalTitle": "US says all Somali refugees must leave by February 15 or face deportation",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26283758743869-1798000135.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5b6d11847e43",
+      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "originalTitle": "UK man filmed threatening to ‘go to mosque and kill’",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000685.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:41Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-591d54a2d7e6",
+      "title": "Picklum says spot at surfing's pinnacle 'indisputable' after latest title",
+      "originalTitle": "Picklum says spot at surfing's pinnacle 'indisputable' after latest title",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/c1bfe4ca084cbd264b3704fdda7b4d2b?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=414&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:40Z",
+      "url": "https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e8071dd295d",
+      "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+      "originalTitle": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/8dd846afcd0053fcb8afc7ffb193fa2e4db5133aaab1d1b5006911d0e96884ed?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:39Z",
+      "url": "https://www.straitstimes.com/singapore/capitastar-rewards-app-back-up-after-data-breach-some-unauthorised-voucher-redemptions-made",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The Straits Times 公開資料流即時擷取報導：CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b5b747f2ffed",
+      "title": "S’pore public sector unlikely to meet 2025 climate target due to growth in services, infrastructure",
+      "originalTitle": "S’pore public sector unlikely to meet 2025 climate target due to growth in services, infrastructure",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/aacf32e77ce3703087994e18a01594a266dfdad96549312be5abf4558a2967e1?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:39Z",
+      "url": "https://www.straitstimes.com/singapore/environment/spore-public-sector-unlikely-to-meet-2025-climate-target-due-to-growth-in-services-infrastructure",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The public sector has also faced delays in deploying critical solutions.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-69a195bde40f",
+      "title": "Judge appoints trio to manage affairs of 76-year-old woman with $80m fortune and dementia",
+      "originalTitle": "Judge appoints trio to manage affairs of 76-year-old woman with $80m fortune and dementia",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/fba6f243fba3ef9f04402ea938b09d103f6d03085cce703f1a472f4baf24987b?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:39Z",
+      "url": "https://www.straitstimes.com/singapore/judge-appoints-trio-to-manage-affairs-of-76-year-old-woman-with-80m-fortune-and-dementia",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The judge split the responsibilities to prevent any conflict of interest.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c2cd061c61bc",
+      "title": "Today in Korean history",
+      "originalTitle": "Today in Korean history",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_en01.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://en.yna.co.kr/view/AEN20261223001800315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "Dec. 24",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1b8048cca4e0",
+      "title": "Gov't starts external management of 39 tln won in Future Fund",
+      "originalTitle": "Gov't starts external management of 39 tln won in Future Fund",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223004600320_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://en.yna.co.kr/view/AEN20261223004600320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 23 (Yonhap) -- The government has begun external management of 39 tr...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bd527cb00dcb",
+      "title": "Yonhap News Summary",
+      "originalTitle": "Yonhap News Summary",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223004300315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://en.yna.co.kr/view/AEN20261223004300315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "The following is the first summary of major stories moved by Yonhap News Agency ...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8e6071d73ec3",
+      "title": "Singapore’s core inflation rises to 1.9% in November",
+      "originalTitle": "Singapore’s core inflation rises to 1.9% in November",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--ijQVyI6j--/c_crop,h_950,w_1690,x_0,y_0/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/tdy-migration/20180927_giant_supermarket_nuria_01.jpg?itok=Osmhr13Y",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://www.channelnewsasia.com/singapore/inflation-november-transport-services-food-6733446",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "MAS and METI say that core inflation is expected to strengthen in the first quarter of next year before easing from mid-2027.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ed977eab1026",
+      "title": "India miners say warnings ignored before deadly blast",
+      "originalTitle": "India miners say warnings ignored before deadly blast",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--LXPnmUEk--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/afp-20261219-e2zd6qu-v1-highres-indiaaccidentmining.jpg?itok=G996UY-o",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://www.channelnewsasia.com/asia/india-mine-blast-warnings-ignored-6733436",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "One underground drill machine operator had informed his managers about the presence of methane gas, but was told to stay silent.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-94056a02c345",
+      "title": "CapitaStar rewards app hit by cyber breach; unauthorised e-voucher redemptions detected",
+      "originalTitle": "CapitaStar rewards app hit by cyber breach; unauthorised e-voucher redemptions detected",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--fDkaYLeB--/c_crop,h_527,w_937,x_1,y_110/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/screenshot-2026-12-23-122837.png?itok=E9KmKlPz",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:38Z",
+      "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Initial investigations showed that certain users' personal information, including their names, email addresses and mobile numbers, was accessed without authorisation, said CapitaStar.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3bee3d03d4de",
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "originalTitle": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/15ab8380-5621-4408-b1e2-668d0c6997d8/AAABoqBELsw/AAABnSSvrFg/16x9-big/eisenkot-trump-104.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:36Z",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-037956abaf3a",
+      "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+      "originalTitle": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/311219dd-25b0-407d-b58c-1da66d023b97/AAABoqChWok/AAABnSSvrFg/16x9-big/clint-eastwood-160.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:35Z",
+      "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Der Schauspieler und Oscar-prämierte Filmemacher Clint Eastwood ist im Alter von 96 Jahren gestorben. Dies bestätigte Familiensprecherin Susie Arons. In einer Erklärung hieß es, der Schauspieler sei auf seiner Ranch in Carmel, Kalifornien, gestorben.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7869c57c2ad1",
+      "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "originalTitle": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/a4f954d6-826f-46ee-9bcb-8b51a024d9d9/AAABoqEhX0w/AAABnSSvrFg/16x9-big/suedsudan-294.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:34Z",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bcdd5697fee5",
+      "title": "イオン熊本、ガス遮断弁作動せず、継続供給で爆発 事故調が報告書",
+      "originalTitle": "イオン熊本、ガス遮断弁作動せず、継続供給で爆発 事故調が報告書",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261222003008_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:30Z",
+      "url": "http://www.asahi.com/articles/ASVDQ2FL0VDQULFA003M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：イオン熊本、ガス遮断弁作動せず、継続供給で爆発 事故調が報告書",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-954b4f15a050",
+      "title": "地震でガス漏れ、どう防ぐ？ 家庭の安全装置と知っておきたい対策",
+      "originalTitle": "地震でガス漏れ、どう防ぐ？ 家庭の安全装置と知っておきたい対策",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261222003783_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:29Z",
+      "url": "http://www.asahi.com/articles/ASVDQ33CDVDQULFA005M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：地震でガス漏れ、どう防ぐ？ 家庭の安全装置と知っておきたい対策",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-23b923421592",
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "originalTitle": "US homeland security orders Somali refugees to leave country or be deported",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian 英國衛報國際版",
+      "sourceId": "src-gb-guardian",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:26:28Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​wi",
+      "keyChanges": [
+        "來源：The Guardian 英國衛報國際版（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b567c413579f",
+      "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+      "originalTitle": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-donald-trump-gadi-eisenkot_7440187.jpg?20261223000434",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:26:28Z",
+      "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1759da9e18e5",
+      "title": "京成押上線曳舟駅付近で脱線 乗客5人がけが、130人が避難",
+      "originalTitle": "京成押上線曳舟駅付近で脱線 乗客5人がけが、130人が避難",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261223001228_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:28Z",
+      "url": "http://www.asahi.com/articles/ASVDR00ZWVDRUEFT00LM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：京成押上線曳舟駅付近で脱線 乗客5人がけが、130人が避難",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cf51ca07d374",
+      "title": "川普拒立AI新法 白宮：開發商須對自身產品傷害負責",
+      "originalTitle": "川普拒立AI新法 白宮：開發商須對自身產品傷害負責",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:15Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5681299",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國總統川普一再拒絕為人工智慧（AI）制定新法規，主張靠現有法律監管。白宮AI工作小組今天表示，現有法律保障已相當全面，AI開發商最終須對自身產品造成的傷害負責。 路透社報導，面對制定AI...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-771987755f67",
+      "title": "秘魯驚傳致命土石流！已知至少23人喪命 包括多名兒童、青年",
+      "originalTitle": "秘魯驚傳致命土石流！已知至少23人喪命 包括多名兒童、青年",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/23/php0XcW29.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:15Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5681289",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "受到史上最強聖嬰現象引發連日強降雨影響，秘魯東南部安地斯山區的普諾（Puno）地區當地時間21日晚間發生嚴重土石流，多輛汽車及兩輛滿載乘客的長途巴士慘遭泥石掩埋，造成至少23人死...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-379a70450456",
+      "title": "直腸塞1.6公斤黃金！2男機場闖關失敗 當場坐水桶拉出來",
+      "originalTitle": "直腸塞1.6公斤黃金！2男機場闖關失敗 當場坐水桶拉出來",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/23/php2WEbW0.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:26:14Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5681278",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "孟加拉首都達卡（Dhaka）近期查獲一起離譜的黃金走私案，2名男子從杜拜搭機回國前，把重達1.612公斤的「黃金膏」（Gold paste）塞入直腸內，企圖走私入境。不過2人在落...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5937bec46e8f",
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "originalTitle": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=spritely.institute&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-23T05:26:12Z",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-76d44798900f",
+      "title": "Man charged with accepting over $128k in bribes when he was COO at facilities management firm - The Straits Times",
+      "originalTitle": "Man charged with accepting over $128k in bribes when he was COO at facilities management firm - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeUZLWmV6MGU5MWtueFFqN2tWdmhRRUFBWFIyZmlxY3E4d01JeC1aUHZrWnFKWi1QbGVZa291ekxQdWV3eVZwZi1HQjZ4eGxkNEZqU3JMaURkazhDWUNVQ1pjWDFWc3gyb1hEWEFPX0w1dGNKNDlEeDlaUXdkQ2t0VjhfUEZLQmVtUDZjekU5dk5FX2kyc1hyNUR6R3VydHFuZ0wxZHFObXJtTzZDRldRY0daLUQ3MjlyTTcyQWN4dThOYUpKR1J4eTFYaw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Man charged with accepting over $128k in bribes when he was COO at facilities management firm The Straits Times",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d71f17a7f797",
+      "title": "'No empathy': Shiba Inu allegedly caged outdoors in Eunos under direct sunlight, enrages netizens - AsiaOne.com",
+      "originalTitle": "'No empathy': Shiba Inu allegedly caged outdoors in Eunos under direct sunlight, enrages netizens - AsiaOne.com",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "AsiaOne.com",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asiaone.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01dWdiSlZuRFhJZUFWVmNHanpVUG8zNTk0RnduNWVra01RVERvMHFIMFBXN0RhZ1ZPWnY3bmZQLURLbmtMTWpYSG50UnpHU05BS3hENTlHa0NhVzg0b3R2d0NhcjBvWHlfdVc2M1V5Q2diTGZoaC1z?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "'No empathy': Shiba Inu allegedly caged outdoors in Eunos under direct sunlight, enrages netizens AsiaOne.com",
+      "keyChanges": [
+        "來源：AsiaOne.com（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c21ac5bff2e2",
+      "title": "Phuket airport blames airline staff after Singaporean reaches baggage belt before immigration - Thaiger",
+      "originalTitle": "Phuket airport blames airline staff after Singaporean reaches baggage belt before immigration - Thaiger",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Thaiger",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=thethaiger.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHowUGZlaEEyRmZ6cjVPREZMeE0tU294MFBMejNPNVlUQ1hvOVlBU0xlYTlqUk1uRnU5LVhtWXAxNGQ2M0oyZTJuVlQzU2tCQkJpQUVIZnJJQk1tM2N4Q3RBamhxUnh0U0wxdlAtWlVZZ2dBaWhqaWx5X09NQXQ5ZlFDbjREaXl6UXYtbEFqRmthczNZeDRmaFNn?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Phuket airport blames airline staff after Singaporean reaches baggage belt before immigration Thaiger Singaporean lands in Phuket, accidentally skips immigration: 'Help, I am an alien', Asia News AsiaOne.com Singaporean tourist reaches baggage claim area without completing immigration checks at Phuket airport VnExpress",
+      "keyChanges": [
+        "來源：Thaiger（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9ca896e1219b",
+      "title": "Every student, every course: Search our database of first-round university offers - The Age",
+      "originalTitle": "Every student, every course: Search our database of first-round university offers - The Age",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Age",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theage.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnpSSGhOeEtDc1ZKUGtweTFkb0liR3BJUWFNaUllcFR5a3U0ZGl2aGVhZm50bFVNTzZONG42dGlxczNENjZiODBpaUdDN2dLWTJzc0pBcVQxamZKOWZOOGVqUDhQS2lMcGJSNkwwam5yb3lTOEpjTlBCRFNmUk53bEdDOGdVMG5CbUJ5clJBUXFER1h1M0Rkc0pVaFlPRDVyLWpIbndud3ktQnlPOXFWcldEVXZNNzgxdWJDWXN6cTJlNlhxVVVReVJXVUtWRmh0QVBKcUkyeHhOSFBj?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Every student, every course: Search our database of first-round university offers The Age HSC students receive university offers: Search our database for cut-off scores SMH.com.au University cut-off scores for every 2027 uni course revealed The Courier Mail Full list: Search for anyone who received a first-round Victor",
+      "keyChanges": [
+        "來源：The Age（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-03b3f91e17a8",
+      "title": "Update after Aus plane vanished 10 mins in - News.com.au",
+      "originalTitle": "Update after Aus plane vanished 10 mins in - News.com.au",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "News.com.au",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.news.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2VQWTdTSHhWX3FOZ28tYUtJRi14bnRiNFZmLXVwN0pGQTZDLUEtbUZyby1BNmNmbUx3aXYxWEFXMnlYSXYwdzBQbDFMLU8zNUQtNUpMNTZ4T1hOVXBEN1BLM2g4dFpLX2FDUHJNQjczcmhXbW5Yb2JjbzhWM1pvYk15Q1BHZXpvU2t0eWZzbkNUQmdOdTJwaWh6Y2VhTFI4dkJRalNrU2tLekhWT293LXYzUnV6UXZTX0lNUWhhZ1VYb3I4VlJQb2Fxa1g2QjlCS3M5bm9oWHdTTnlWY2pMcGZzcF93TVpBYm5KZlVEczNkZU9UZEM4empaZWlYWUtUUEdxNEVR?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Update after Aus plane vanished 10 mins in News.com.au Emergency services 'hoping for a miracle' after plane wreckage spotted ABC News & Headlines – Australian Broadcasting Corporation Race to reach crash site as missing plane spotted in bushland The Courier Mail Rescue crews ‘hoping for a miracle’ for pilot after ligh",
+      "keyChanges": [
+        "來源：News.com.au（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad05309b08cf",
+      "title": "Trump says ‘no immediate plan’ for new military action against Iran after Eisenkot meeting - SMH.com.au",
+      "originalTitle": "Trump says ‘no immediate plan’ for new military action against Iran after Eisenkot meeting - SMH.com.au",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "SMH.com.au",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-23T05:26:06Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWW5uR1dINlJkV2ZGQ3lBdTJQTFlEOXFvLUhNcm1qbzhQTndCcVlnZHEwNEN2M1NUSDZpSGtyUVo3TGpWWXJERU5CVjMwUFkwaDFveFNBaDhoUVE4TlpZclZGMWdUdi01WENzQWNHUkZFUVZiSkJpTGtfVTI2d29zTTJRcXVnd2VHcTdGZG1NODZHTHVlVHJlVnByZVdYZ1pRTU50eEtCOVpsdno5WGloNG5hOEFkUl81V0NrZ1YwX21WdHVVUlhfMUNUc29oVXEydnlyZE15dzU?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump says ‘no immediate plan’ for new military action against Iran after Eisenkot meeting SMH.com.au Trump says 'no immediate plan' for Iran after meeting Israel's new PM ABC News & Headlines – Australian Broadcasting Corporation Trump pledges to back Israel against Hamas The Canberra Times Trump hails Eisenkot’s ‘tre",
+      "keyChanges": [
+        "來源：SMH.com.au（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d48c0d70c27d",
+      "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben - tagesschau.de",
+      "originalTitle": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:05Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDYXhnd0hHY05jRDE3SklPQ3V0ZGU3NklIR1RSNkM1ZXFIVWJZZFVqd3VPRjBPbGNOWjRWaTQ2MkZnU0lmNkxmSmhXd3Z6VEZ5UU1haDBYMUM5Rjl0RVFpVEZSUmQzUFI4T2xXbA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben tagesschau.de 06:00 Schwarzenegger erinnert in emotionalen Worten an Clint Eastwood n-tv.de Er wurde 96 Jahre alt: Hollywood-Legende Clint Eastwood ist tot! BILD Clint Eastwood ist tot: Der glorreiche Halunke – Bilder einer Legende Spiegel Todesfall: Hol",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2399c690e15b",
+      "title": "Trump und Eisenkot: Keinen Plan beim \"wichtigsten Thema\" I USA-News - T-Online",
+      "originalTitle": "Trump und Eisenkot: Keinen Plan beim \"wichtigsten Thema\" I USA-News - T-Online",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "T-Online",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.t-online.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVp3VzBNZVEyZlJIT0xJVGNMSURPdHdwZGhoczBJcDdfYlZEb3U1dHFWcUo5dFNLVUpkQ1NCcHJCaE1nbVJ0Zm1RanpWRUlrQWg1OW1sX1cycGxVQzBqQnZzbjByMnFSWVoyQ2VPREZqZERuWnZHZkkxdGZRUTZMOWs2R0E3SVBBMUhhRUFXcHkyUVdpM1A5MWNOV0ZjTnpZbjhkQV9GNFJkREJmUnpCUlo0VVZuRWFyYndMV2ZxY3BmUFVVZjNlWE00QQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump und Eisenkot: Keinen Plan beim \"wichtigsten Thema\" I USA-News T-Online Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen tagesschau.de Bei Treffen mit neuem Premier Israels Trump spielt Spannungen zwischen Eisenkot und Netanjahu herunter Tagesspiegel USA und Israel: Trump und Eisenkot haben kei",
+      "keyChanges": [
+        "來源：T-Online（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-93559bfb829a",
+      "title": "„Wer soll den Bundeskanzler noch verstehen?“ SPD-Länderchefs kritisieren Merz’ Absage zu AfD-Prüfgruppe - Tagesspiegel",
+      "originalTitle": "„Wer soll den Bundeskanzler noch verstehen?“ SPD-Länderchefs kritisieren Merz’ Absage zu AfD-Prüfgruppe - Tagesspiegel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Tagesspiegel",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesspiegel.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-23T05:26:05Z",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSEFrX2tWZzhwMkpJNmRINEtLTzN1cWN1dzNkSi1QOE16dkxrSC0xUHRHT1A2THliYjFUZjhYeVJMN0stR1dFVDlkSXJ5M0VWUjBERl8wbzgzRmgxV0xhUC0zaUMwQTV2MWJsSUlqSlY5MmpGeF9PSzNUODY3ZlVuak1aUjJ4UEI3V0hMTzhwTUh5aWtNSGdRdXAyNnRRSi0tcDh6QzR5U0RYeEZtRXVqU01QVUduNU1qQ3I3S1BrR1ZZdnJlLTAzYTRuVnJIWjF3ZUd4TElNX0lZU2pHRlptcy00OA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "„Wer soll den Bundeskanzler noch verstehen?“ SPD-Länderchefs kritisieren Merz’ Absage zu AfD-Prüfgruppe Tagesspiegel Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz tagesschau.de Debatte um Prüf-Arbeitsgruppe - AfD-Verbotsverfahren: Voigt offen für Dobrindts Vorschlag - Politik - SZ.de SZ.de »Das ist",
+      "keyChanges": [
+        "來源：Tagesspiegel（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e759912fe561",
+      "title": "【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告 - FNNプライムオンライン",
+      "originalTitle": "【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告 - FNNプライムオンライン",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "FNNプライムオンライン",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.fnn.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:01Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMmIzbk9XeVVLX3Q0eElHcXhZUHg0LWFzbk1Obi1tdmt5dnZVMnJXOEIxQXNKWERJZGRJQ3JJQklKRzZad2NQT3dkUHJ1ZWJGeGk4YzU4a3dzdUNyNlpzQw?oc=5",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告 FNNプライムオンライン 【特別速報】気付けず「無能」「大臣不適格」「普通の感覚がない」公の場で非難された小泉防衛相の資質（週刊女性PRIME） Yahoo!ニュース 相次ぐ不祥事に私的「訓練」問題 高市首相、国会閉会後に何を語る？ 朝日新聞 私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える 読売新聞 【先出し全文公開】事件の謎を解く「秘密コイン」を入手 阿部亮容疑者が殺人部隊に憧れて作った「NORG」の正体【自衛隊リンチ死事件】 新潮QUE",
+      "keyChanges": [
+        "來源：FNNプライムオンライン（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-05281eee3d13",
+      "title": "福岡県議会の自民「５人衆」失墜、県議団から姿消す…海外視察の不適切行為や金銭授受疑惑 - 読売新聞",
+      "originalTitle": "福岡県議会の自民「５人衆」失墜、県議団から姿消す…海外視察の不適切行為や金銭授受疑惑 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:01Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VXJBSkRKc2hwaTRSWjVtaEZwVngxcE1oTm05RmxvSlAxYXVkUFlKY21LTjBVdWo1R3JwT0JSTlZrX0hnTVdRVFBBU1ZKWDJueVNSWjhXLTVPanAtbk1LOTF0NzRNUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "福岡県議会の自民「５人衆」失墜、県議団から姿消す…海外視察の不適切行為や金銭授受疑惑 読売新聞 出るわ出るわ…「1人400万円のスイス・フランス視察」「ハワイで1泊28万円のスイート」ピラミッド観光にゴルフ三昧にも税金投入疑惑…福岡県議会“豪華すぎる海外視察”の呆れた実態（デイリー新潮） Yahoo!ニュース 【百条委】“資料紛失”警察が捜査する騒ぎに そもそも手元になかったと判明 福岡県議会 日テレNEWS NNN 福岡県議会の海外視察関連資料が紛失 盗難の可能性 県警が捜査 毎日新聞 橋下徹氏「蔵内さんは『知らない』を押し通すでしょう」福岡県議会百条委「ドン」証人尋問めぐり 日刊スポーツ",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f4cb1724b48b",
+      "title": "クリスマスは広範囲で雨 北日本は湿った大雪のおそれ - ウェザーニュース",
+      "originalTitle": "クリスマスは広範囲で雨 北日本は湿った大雪のおそれ - ウェザーニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ウェザーニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=weathernews.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-23T05:26:01Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uYi15TnJKSktKaDl4ZG5sRFlYTGNYbnk3a3BMV3kweW9YbFVha0VMM3FpcVdpRU54VEtQU191VWo0cDN3bmVUUFdtMVNiR294RTZnSA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "クリスマスは広範囲で雨 北日本は湿った大雪のおそれ ウェザーニュース 26日 関東の平地でも雪の可能性 Yahoo!ニュース 26日～27日は大阪や福岡など西日本で雪 風が強まり交通機関に大きな影響か 愛媛新聞 クリスマス後に年末寒波 26日～27日は西日本で警報級の大雪か 帰省に影響も(気象予報士 石榑 亜紀子) tenki.jp 【速報】滋賀県、週末26日から「雪」の予想 年末にかけ大雪の可能性、交通障害など注意を 京都新聞デジタル",
+      "keyChanges": [
+        "來源：ウェザーニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d2c968392e68",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "originalTitle": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:25:47Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-546e2d4cccfe",
+      "title": "Seventh suspect sought in Joanne Young abuse case as sixth man jailed - Sky News",
+      "originalTitle": "Seventh suspect sought in Joanne Young abuse case as sixth man jailed - Sky News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:25:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzNHbUlpTE9zeWtYaWs4dTNidkROVmN2WkRMRGtyX0p3N0x4NDB1aTZmM1BVYVdCQi1xaEs4X1l3SmE3VWhzZHRMUGk3dWs1azFRcXR6VWQ5cXVPajlNbUdYN3dxc0RRZ0hyZGotelM3dnVfbktaRS05WWlpeFpKeTVUYnZzMV94SFdxNkdoVzFIY3M5eWtoYXNIYTB0aW1obElKdkh0U0Q?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Seventh suspect sought in Joanne Young abuse case as sixth man jailed Sky News Joanne Young: Police hunt seventh suspect after six men jailed BBC Wife drugged and raped by husband: He told his doctor but they did nothing The Telegraph Joanne Young case latest: Police hunting for seventh suspect in Joanne Young case get",
+      "keyChanges": [
+        "來源：Sky News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-434b6db62bca",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
+      "originalTitle": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:25:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting BBC Oil prices fall slightly after Trump says no Iran attack plan CNBC Trump: Netanyahu is trying to sabotage Israel’s new government The Telegraph New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday The Gua",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5de6157274ed",
+      "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House - The Guardian",
+      "originalTitle": "Trump says cut-price deal to sell American Red Cross HQ will expand White House - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-23T05:25:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmhzNDNtYzY2eS1oQkx5aU1ULWdJMXRZamZnU1RqWTRHOWZBdDVfZ3hLcDNZNDJXcFJsNGRabm8zSllMR1d4c1hyTVFwMFljTW5KZmprNHZRVEExNll1bGl2NlhPWUJaZXVpSlQwQ2FfeDJHVFV5clpHX3VtVGNQeGdtb0Z6ZjBx?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump says cut-price deal to sell American Red Cross HQ will expand White House The Guardian Trump confirms deal to sell Red Cross headquarters to Trump library foundation BBC Why Trump’s hostile takeover of the Red Cross building should ring corruption bells | CNN Politics CNN Democrats vow to block Trump administrati",
+      "keyChanges": [
+        "來源：The Guardian（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0b79398932f3",
+      "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New York Times",
+      "originalTitle": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New York Times",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-23T05:25:46Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTdWNGhJYjFkZnRHUm9LUldfY2Q3QlZMajlkUmZoRnNudHJJWGI1eEt1QUZXOTdOMzFsVHZ3ZTcyVmlub3BHS05UcGxvczZwNVlGc09LQi1jT0JaaTI5ejZfS2RfUWd2NzJYVEQtRktBckhuZEI2SW5yUVFSLTdBbmttamRNUnhC?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ The New York Times Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister CNN Oil prices fall slightly after Trump says no Iran attack plan CNBC Live Updates: Trump and Eisenkot, Israel’s Prime Minister, Meet in Florida T",
+      "keyChanges": [
+        "來源：The New York Times（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a26191c6f82c",
+      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project - PBS",
+      "originalTitle": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project - PBS",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "PBS",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.pbs.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-23T05:25:46Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3FfNTZfN2g4ZlNLN1NOdXRkd1NaQmQ4TXZVVFA1OHlfczN4ZW9qX0V2M2hLUWZCbDZnUlJNbndzZ1IyYWZkMUtENXRNQ3NYNkxteTdVbm5tWmFrVGZaaENvOHhTWkFxUDFNMHlQUVFPc201WG9ZaVJkOHFtOGRjLUl2ZEgxa3liVGZ0RFU0cUdXaXhYanc4VHh0S2pmSVQwU1RZYWlPcmhKOWVqaW0yUkFQMkxMb0xjLTFoX2FjV1hydlcwbVJJUXQxVnpPQkx1YWdERA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project PBS Why Trump’s hostile takeover of the Red Cross building should ring corruption bells CNN AP News in Brief at 12:04 a.m. EST 10TV Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million The",
+      "keyChanges": [
+        "來源：PBS（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ce4b743e73e9",
+      "title": "Trump downplays immediate Cuba operation - Politico",
+      "originalTitle": "Trump downplays immediate Cuba operation - Politico",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Politico",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.politico.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-23T05:25:46Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump downplays immediate Cuba operation Politico U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times Trump’s bid for a new ‘win’ puts Cuba in a dicey spot CNN U.S. ramps up military activity near Cuba as tensions with Havana escalate CBS News At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch ",
+      "keyChanges": [
+        "來源：Politico（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-110b3ceae47b",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-23T05:25:46Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bcfba487df9e",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:25:36Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261223070840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad4bdd176f29",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:25:35Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261223121840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-234b39baf4c6",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-23T05:25:35Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612231033.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "風力偏強，23日上午至24日晚上蘭嶼、臺中市、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-a1aa6028885b",
       "title": "The null is a sample too: a near-bar verdict moved with one seed",
