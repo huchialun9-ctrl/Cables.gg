@@ -1,8 +1,2277 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-24T22:36:31Z",
-  "totalRecords": 6001,
+  "lastUpdated": "2026-12-25T05:13:52Z",
+  "totalRecords": 6064,
   "entries": [
+    {
+      "id": "cbl-a579804071d9",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "originalTitle": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:18Z",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protoc",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b8cab191b82f",
+      "title": "Modelling holiday exception dates in a restaurant-hours dataset",
+      "originalTitle": "Modelling holiday exception dates in a restaurant-hours dataset",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7v0iay3v8f3s8uvwn15k.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:18Z",
+      "url": "https://dev.to/muse_ai/modelling-holiday-exception-dates-in-a-restaurant-hours-dataset-2pm7",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "A restaurant-hours dataset looks simple until a holiday arrives. A weekly pattern — open these hours on these weekdays — cannot express the three cases that matter most to users: a full closure, an early close, and a location that quietly differs from the chain-wide rule. Take a concrete example I have been working wit",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-267a7cebfeaf",
+      "title": "A/B Slots and Virtual A/B: Why Some Phones Have No Recovery Partition to Flash",
+      "originalTitle": "A/B Slots and Virtual A/B: Why Some Phones Have No Recovery Partition to Flash",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy84qg6he8e1eajto8716.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:18Z",
+      "url": "https://dev.to/sonunishad/ab-slots-and-virtual-ab-why-some-phones-have-no-recovery-partition-to-flash-5308",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "A technician used to one layout opens a newer phone, looks for the recovery partition, and finds nothing where it should be. The flash tool shows boot_a and boot_b, system_a and system_b, maybe a vendor_boot partition — but no plain recovery. Nothing is missing. The phone is built differently, and flashing it with old ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2be55bad8e4f",
+      "title": "Migrate from AD FS to Entra cloud authentication with staged rollout",
+      "originalTitle": "Migrate from AD FS to Entra cloud authentication with staged rollout",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.epifive.com%2Fblog%2Fadfs-to-entra-cloud-authentication-migration%2Fopengraph-image",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:18Z",
+      "url": "https://dev.to/epifive/migrate-from-ad-fs-to-entra-cloud-authentication-with-staged-rollout-4dbj",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "To retire AD FS, enable password hash sync (or pass-through authentication agents) and seamless SSO, then use staged rollout to move pilot groups to cloud sign-in while the domain stays federated. When the pilots succeed, convert each domain with the Entra Connect wizard task Change user sign-in or with Update-MgDomain",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7d54a3b15d72",
+      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "originalTitle": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-25T05:15:09Z",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-30f522090423",
+      "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+      "originalTitle": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=infosecu.technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2016/06/shutterstock_360099731.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:04Z",
+      "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "微軟（Microsoft）安全研究團隊於 2026 年 12 月 23 日發表報告，指出他們在數百台攻擊者控制 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1d521e6ac348",
+      "title": "國際太空站冷卻泵故障，太空人平安夜出艙漫步維修",
+      "originalTitle": "國際太空站冷卻泵故障，太空人平安夜出艙漫步維修",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/25112551/Astronauts-Complete-First-Spacewalk-for-Thermal-Repairs.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:04Z",
+      "url": "https://technews.tw/2026/12/25/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "國際太空站（International Space Station）兩名太空人今天在平安夜進行 6 個多小時的 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-670ba89f223f",
+      "title": "腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因",
+      "originalTitle": "腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/09/11112426/Intestine-Biology-Science.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:03Z",
+      "url": "https://technews.tw/2026/12/25/gut-bacterial-toxins-damage-dna-and-increase-colorectal-cancer-risk/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "近年來，大腸癌有年輕化的趨勢，愈來愈多人三、四十歲就罹患大腸癌。過去，科學家多半從飲食、肥胖及生活習慣尋找原因 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1bd4ea8f5c60",
+      "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+      "originalTitle": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/0306-dow-mei_guo_guo_fang_bu_-2-960_2.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:01Z",
+      "url": "https://www.ithome.com.tw/news/181674",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "美國戰爭部（Department of War，DoW）周四（12/24）公布《2026年網路戰略》的非機密摘要，將加速超級智慧（Super Intelligence，SI）的軍事應用，並引進民間企業直接支援網路作戰，由過去的被動防禦轉向主動對抗，以維持美國的軍事及技術優勢。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad7409d003c7",
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "originalTitle": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/1225-artex-960.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:01Z",
+      "url": "https://www.ithome.com.tw/news/181673",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及超低廉的攻擊成本。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b82c03a6b588",
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "originalTitle": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/0919-meta_ray-ban_display-3-9601.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:15:01Z",
+      "url": "https://www.ithome.com.tw/news/181672",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "荷蘭阿姆斯特丹地方法院周四（12/24）發布臨時禁令，要求Meta立即停止在荷蘭銷售旗下涉案智慧眼鏡，原因是認為這些智慧眼鏡的設計可預見將導致大規模及系統性的隱私侵害。路透社（Reuters）則報導，Meta已決定提出上訴。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-dc8100c06126",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "originalTitle": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-11T170956Z_729483036_RC2SJ6AALKZU_RTRMADP_3_MUSK-AI-1798158636.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:00Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-40ac094b6a6f",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "originalTitle": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:00Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-04c95676177f",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "originalTitle": "Christmas Eve flooding hits California’s Bay Area",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-25T05:15:00Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-75b500d80f31",
+      "title": "Cummins and Hazlewood return for Boxing Day Test",
+      "originalTitle": "Cummins and Hazlewood return for Boxing Day Test",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/3f3c1b2b4d2b5f3b18d251ff5f5e7cd4?impolicy=wcms_watermark_news&cropH=1665&cropW=2960&xPos=0&yPos=169&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:59Z",
+      "url": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-27b4e8e5a3ab",
+      "title": "Family pleads for help to bring son home after Gunnamatta Beach tragedy",
+      "originalTitle": "Family pleads for help to bring son home after Gunnamatta Beach tragedy",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_1.103125%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_233/t_crop_custom/q_86%2Cf_auto/d4162202f23cdf7ebc69a844161233811a826f7b",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:59Z",
+      "url": "https://www.smh.com.au/national/victoria/family-pleads-for-help-to-bring-son-home-after-gunnamatta-beach-tragedy-20261225-p61or1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Shehbaz Singh, 20, from Tarneit, died after getting into difficulty in dangerous waters.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-172a2c09cf3c",
+      "title": "France is about to be taught a very painful lesson",
+      "originalTitle": "France is about to be taught a very painful lesson",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.4093%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_197%2C$y_0/t_crop_custom/q_86%2Cf_auto/805916ba6a7815730b01cf54152b61a2041679cd",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:59Z",
+      "url": "https://www.smh.com.au/business/the-economy/france-is-about-to-be-taught-a-very-painful-lesson-20261225-p61od2.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "The financial alarm bells are ringing louder in Paris and there is no easy way out.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-55aeb9a560d0",
+      "title": "Schofield eager to cap dream year with Summer Cup triumph",
+      "originalTitle": "Schofield eager to cap dream year with Summer Cup triumph",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.4035%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_62%2C$y_136/t_crop_custom/q_86%2Cf_auto/ad7ecc358cdc8ae333c193f6b5c645e64ff3ead6",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:59Z",
+      "url": "https://www.smh.com.au/sport/racing/schofield-eager-to-cap-dream-year-with-summer-cup-triumph-20261225-p61onv.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Chad Schofield is confident Tavi Time has what it takes, with the right run, to give him another feature race win to cap a dream 2026.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-70cfaeb972b7",
+      "title": "Last supermoon of 2026 lights up Christmas Eve skies in Singapore and beyond",
+      "originalTitle": "Last supermoon of 2026 lights up Christmas Eve skies in Singapore and beyond",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/7e32f33f69219648693799eccebc064dda9088f6ab22ba18368d42de1ba2647a?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:58Z",
+      "url": "https://www.straitstimes.com/singapore/last-supermoon-of-2026-lights-up-christmas-eve-skies-in-singapore-and-beyond",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "It was the third and final full moon of 2026 and the closest full moon to Earth since January 2018.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e8a72c4aa2e0",
+      "title": "Three taken to hospital, 120 people evacuated after fire breaks out at Teban Gardens HDB flat",
+      "originalTitle": "Three taken to hospital, 120 people evacuated after fire breaks out at Teban Gardens HDB flat",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/56bf4a200914e753dc47e62a7a0a50333c4510b05a055815917b13746204c2f9?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:58Z",
+      "url": "https://www.straitstimes.com/singapore/three-taken-to-hospital-120-people-evacuated-after-fire-breaks-out-at-teban-gardens-hdb-flat",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The fire involved the contents of a bedroom in a unit on the sixth floor.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f842ed88c9b0",
+      "title": "Today in Korean history",
+      "originalTitle": "Today in Korean history",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_en01.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://en.yna.co.kr/view/AEN20261225001300320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "Dec. 26",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9e2af38c7eab",
+      "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+      "originalTitle": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122500970005400_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://en.yna.co.kr/view/AEN20261225001200315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 25 (Yonhap) -- Two tankers collided in waters off the southwestern c...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-11ea1b50e691",
+      "title": "'Tender Gaze' brings together candid self-portraits of 72 artists",
+      "originalTitle": "'Tender Gaze' brings together candid self-portraits of 72 artists",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224008400315_03_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://en.yna.co.kr/view/AEN20261224008400315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-caedaec2aab4",
+      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "originalTitle": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--2ncHJDyf--/c_crop,h_1125,w_2000,x_0,y_104/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/22/000_b64996h.jpg?itok=Q2ATu24Y",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7009fcda5da9",
+      "title": "I thought I was good at wrapping Christmas gifts. Volunteering taught me it takes more than skill",
+      "originalTitle": "I thought I was good at wrapping Christmas gifts. Volunteering taught me it takes more than skill",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--ad0fBquk--/c_crop,h_1125,w_2000,x_0,y_72/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/ayt_2690.jpg?itok=nDEQtPmr",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9cb10820c43d",
+      "title": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+      "originalTitle": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--M5HnnGIH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T030809Z_1_LYNXMPEMBO03K_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=bQ5PWT9m",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://www.channelnewsasia.com/sport/cummins-hazlewood-return-bolster-australia-boxing-day-test-against-new-zealand-6736706",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f7733eb69c84",
+      "title": "Man, 25, arrested after being seen carrying cleaver in Boon Lay",
+      "originalTitle": "Man, 25, arrested after being seen carrying cleaver in Boon Lay",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/7b795d772f4ad6bf70d97b161ba3540f497d15195b8ff1dc88e85f1ed0505ad7?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:57Z",
+      "url": "https://www.straitstimes.com/singapore/man-25-arrested-after-being-seen-carrying-cleaver-in-boon-lay",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Police said no injuries were reported.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-00d892b399d6",
+      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "originalTitle": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/dbb10173-9723-426b-9067-95482b2967c6/AAABoqou-30/AAABnSSvrFg/16x9-big/papst-1212.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-25T05:14:53Z",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e46c0190461a",
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "originalTitle": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-25T05:14:52Z",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ccdb0026bde2",
+      "title": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "originalTitle": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261224001373_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:47Z",
+      "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2c51fdea5d98",
+      "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+      "originalTitle": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:46Z",
+      "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-febf09c695f5",
+      "title": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
+      "originalTitle": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:46Z",
+      "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow on terrorism charges on Thursday, after Russia launched legal proceedings against him.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6beb755b3753",
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス",
+      "originalTitle": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261225002190_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:46Z",
+      "url": "http://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5c0b16369392",
+      "title": "人工関節使う見返りに現金か 県立医大元教授、収賄容疑で書類送検",
+      "originalTitle": "人工関節使う見返りに現金か 県立医大元教授、収賄容疑で書類送検",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261224001331_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:46Z",
+      "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：人工関節使う見返りに現金か 県立医大元教授、収賄容疑で書類送検",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-769bb25a6b26",
+      "title": "California encourages Colorado River states to follow its lead",
+      "originalTitle": "California encourages Colorado River states to follow its lead",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-25T05:14:38Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-37412dd00e9d",
+      "title": "耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
+      "originalTitle": "耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/25/phpTpxgKU.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:14:33Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683565",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "今天是耶誕節，美國航太總署（NASA）也應景地向全球分享了一份來自銀河系的節慶禮物，一張由年輕星團與星雲交織而成、外型宛如一棵閃爍「宇宙聖誕樹」的影像。 NASA介紹，這個...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-063ad8f29fc8",
+      "title": "美2028大選新變數？選民寧要AI門外漢不愛重度使用者",
+      "originalTitle": "美2028大選新變數？選民寧要AI門外漢不愛重度使用者",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:14:32Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683608",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "POLITICO政治新聞網一份最新民調發現，相較經常使用AI的政治人物，美國選民更傾向把票投給「不使用AI」的總統參選者，且民主黨與年輕選民最反感偏愛AI的參選人。 POLITICO指出，...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8684b99d7fe3",
+      "title": "超級月亮伴馬來西亞過耶誕 朝野籲尊重多元",
+      "originalTitle": "超級月亮伴馬來西亞過耶誕 朝野籲尊重多元",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:14:31Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683609",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "一輪明月高掛夜空，多元族群的馬來西亞民眾昨晚在今年最大超級月亮相伴下迎接耶誕節，吉隆坡武吉免登商圈湧現歡慶人潮；馬來西亞國家元首蘇丹伊布拉欣、首相安華及朝野政黨領袖也紛紛獻上耶誕祝福。 吉...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c34bef4a6810",
+      "title": "Flash flooding in Sydney as wild Christmas winds, waves lash coastline - SMH.com.au",
+      "originalTitle": "Flash flooding in Sydney as wild Christmas winds, waves lash coastline - SMH.com.au",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "SMH.com.au",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:25Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVzJLdDZfWEJjOHZsSG00dzJyVkFBUklfSDZPM1FaZUdZdEVjYU81TUdBM3lOZm5VbzZWRElsYzZ5OVg4TU0xQnl2MGl3ajVxRU1fcXRyWEJEdlhkeWtMbTYyczdnSFVuT19xa1JMZHR6dkMycm4yeHZaQl9qT0liVk9NdWdZVlZBTEtCaXdKd2dJN1dwWnJBV25jOXlzT3RVNS1KX2gzeGJIcGh5bVl0SGJoVENweEhwSjZQVmlLeXI1NkFwV2YyQk11Q3l6U2JIZTlTdVlZRQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Flash flooding in Sydney as wild Christmas winds, waves lash coastline SMH.com.au See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：SMH.com.au（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8498abdbdf2d",
+      "title": "Can Albanese recover from this slump? History and the polls have an answer - SMH.com.au",
+      "originalTitle": "Can Albanese recover from this slump? History and the polls have an answer - SMH.com.au",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "SMH.com.au",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:25Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkZSNzJ4NDF2d0U3aVp6YnM4bUxveWxYMWNWaEtjVmVpc1J1VW1LUUNyNUxFNDNJa0tjYk4wbFR2QmJVNmlmWmNaNTFkZThlLTNqOHVXVVJIdExmelllSFVxVGJOQmdtWmM3ZkMwU2lQU05aeFJUaTBpaHpLdjN6NFp2THREeWtrTWZ4ZHFmcnhDaGt6eF9ZMHltcEZvQ2tnX2tNRk5Ga2tXdkcwX2oxb18yZGVkWHVERllRWnN4RGlfdFl6ZkthY29aRkUxcTA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Can Albanese recover from this slump? History and the polls have an answer SMH.com.au See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：SMH.com.au（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-334d8ea5d053",
+      "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours - ABC News & Headlines – Australian Broadcasting Corporation",
+      "originalTitle": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours - ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-25T05:14:25Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON00xaTZ4VW9iY2xuTGJ3TGlRTk0zUEJQQVdXZ0VEUjd0QVFuRW5KYVFlUUJpS3RTZ2tGWUs5TnYtQnUyWW9PZGNmV284WEdYTE9sT0NiU3dFeW0zbDdubUNmRVFRemtWNWhBank1X0ZieTVHZGdmdnpPcm44OExUaFhtR1htcjFmbGctVk15NjItOUZVVER5TUd3MUJ6NDFmZXJ2bUdqWFF2VkEtcnhKYjF3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours ABC News & Headlines – Australian Broadcasting Corporation Aussie breaks silence after mine siege News24 ‘Laid out like trophies’: Aussie survivor details horror of deadly Pakistan mine siege The Australian",
+      "keyChanges": [
+        "來源：ABC News & Headlines – Australian Broadcasting Corporation（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-697f857e94ba",
+      "title": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch - Deutschlandfunk",
+      "originalTitle": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch - Deutschlandfunk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutschlandfunk",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.deutschlandfunk.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbXpmZzl4azgzSjBZeVRreEpHWUllN2xGaDN4THI4SVdXMmZrNXhjNnNhdUhKeENsa3ZOaE9Rdko1SzI1YXAxODF2N01DWmd1Vmpwa0cwTWp6d0FUc3lrSnowc2R0LXB5LXlDU2YzejJ6anVjMHNTcWpzSEFNcGxoTVdOOUZSWHBxOFZHeHpuM29XMTl6d296RlNicXNZWHMtWVRxaTJoUXZjWUlaR3dCOEJQODBmRjdYeVhDQ1Byc2VWUWdEZVBEeUlpRFZTQQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch Deutschlandfunk Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe DIE ZEIT Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt tagesschau.de Verei",
+      "keyChanges": [
+        "來源：Deutschlandfunk（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6977a354bd29",
+      "title": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste - derStandard.de",
+      "originalTitle": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste - derStandard.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "derStandard.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.derstandard.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWdkVUVueUdWM3JCWTRGa1VhV2RuM3ZhX3FuYXh5eTBQMXBxMXNhVnFqdVdWQlpjNGZZa3FQajN0bTNQenBYQ0JoclFXVFdEN0NXNnBhX25uVXo0SVI0X05qbEd0a2tQdDZzc09JUmprZmZ4MnQtUEh5blQwMHEzSGxIOHhFckwxRG5Td3oyTkhyM0Y3YS0yaW9oOEt6RUM5THdnQUxn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste derStandard.de Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA tagesschau.de Weihnachtsverkehr: Wetterchaos trifft US-Ostküste an Weihnachten – Flugzeug kommt von Rollbahn ab WELT USA: Sturm sorgt an Weihnachten für Chaos im Flugverkehr Spiege",
+      "keyChanges": [
+        "來源：derStandard.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d832e48c5a5f",
+      "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스",
+      "originalTitle": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "MBC 뉴스",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=imnews.imbc.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" MBC 뉴스 친문 윤건영 “민주 6개월 동안 가랑비 옷 젖듯 속절없이 무너져” 주간경향 김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵 동아일보 싸늘해진 민심에도… 與 ‘탄핵 마이웨이’ [대법원장 탄핵심판] 세계일보 與청년정치인, 조희대 탄핵철회론에 \"가능성 열고 대화해야\" 파이낸셜뉴스",
+      "keyChanges": [
+        "來源：MBC 뉴스（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-38cf6e444dd1",
+      "title": "성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문",
+      "originalTitle": "성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWkhpNm1yS2x3XzFkT1ZBc0JFZWZheTVURlJwcl9adjhIOWJBT09GVjNqTDliWmJJYXRWR2x6NHpvc2lFWUhBLVJBMWpRZkxsWThDZHV3Q1RKUdIBX0FVX3lxTFBhRGVrbG5ubDhkbHZJZVBqRi00bUdsUGF2cEh2ZUxDTFRPbmdZaEVKM09Oby01YkFyWUlIUXBfQmJwcVFRV1JJQjNqdlpMUDBCalJvc3pQLTJMUXNHQ09V?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 경향신문 주말 ‘영하 16도’ 올겨울 최강 한파...전국에 한파특보 조선일보 주말 전국 최저기온 영하 16도…정부, 재난 위기경보 ‘주의’로 격상 동아일보 크리스마스에 눈이 올까요? 서울은 10년간 1번, 울릉도는 5번…‘화이트 크리스마스’의 조건 경향신문 한파 위기경보 '관심→주의' 격상…\"장시간 야외활동 자제\" 연합뉴스",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4bcde734011a",
+      "title": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보",
+      "originalTitle": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "조선일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.chosun.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1doaTlnU2kxWEJ0MmlYZ21JVnZveFdIYkw3WEwtUG55OFZFZmtrTGxmczBERnJkSUdwd3d2TmY5anpMRzZNcndXX1hfcElnTl9GU0JlUFRhMzRuMnRwRVVpRlBnME5ObUtFN3hFZHZpTUVNR3FQUkkwdFQxM3dTV3VxeWd4aTRPcmVOandKRWo?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 조선일보 운동권 여당 의원들 “86세대 낡은정치, 떠날 때 됐다” 중앙일보 ‘曺탄핵규탄’ 카이스트 학생총회…대전·충남 대학가 확산 동아일보 [뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유 경향신문 \"대법원장 탄핵 규탄\" 부산 지역 대학가로도 번진다 조선일보",
+      "keyChanges": [
+        "來源：조선일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1e51ba88e511",
+      "title": "Season's readings: PM Wong shares books he enjoyed this year, Singapore News - AsiaOne.com",
+      "originalTitle": "Season's readings: PM Wong shares books he enjoyed this year, Singapore News - AsiaOne.com",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "AsiaOne.com",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asiaone.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUlHbkxiVVNoLTR5NjF0c0RSMUFZR0lOdW9xN1FuRGs2SU1IalEtWkI2X0hkcHpvUTVocXoydDFMQ1hnUnU0VGtXUjFnakF1Mi1PZ3pSWllGanZBTl90QXdXbER0YnpBUkJQTFQ3blh6aHktdXgwd0ZXbU4za0F2MnZqT1FYVlRMQ3dQR3NST1A?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Season's readings: PM Wong shares books he enjoyed this year, Singapore News AsiaOne.com",
+      "keyChanges": [
+        "來源：AsiaOne.com（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-52e9627c5d6b",
+      "title": "‘Like bumper cars at a carnival’: Woman recounts near miss with CTE bus rampage - The Straits Times",
+      "originalTitle": "‘Like bumper cars at a carnival’: Woman recounts near miss with CTE bus rampage - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWdjQTZ2clcxemJTRFRFRnVKRnF6VkZ4c01KeU5JeDVlWnh3YkxVdW9YcGQwUVU5ajc1ZUxrbDhQWEVTcERmcTAwTXdtV2J1aFZQZWlSQUplbF9YZEQzWnhQQWhzWkZXcjBFQ0pkMXlXcVpWWjRHc3N2MWJGZVZXZ1JsM05PcE80T1dpRE03Z3pCNUwzQXlPaFFlQjJ1b1Vqcmo2czdKSFFrVlZ4RU5NclZ6blplZkRha2c?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "‘Like bumper cars at a carnival’: Woman recounts near miss with CTE bus rampage The Straits Times Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say CNA Bus rampage: What we know so far The Straits Times Singapore police fatally shoot bus driver after expressway rampage injures ",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3053dc7e191f",
+      "title": "Kind stranger sought after Tampines food poisoning incident - Stomp Singapore",
+      "originalTitle": "Kind stranger sought after Tampines food poisoning incident - Stomp Singapore",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Stomp Singapore",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.stomp.sg&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-25T05:14:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX3pEdFg1dGpBb2Vhd0xYRFV1SmdXbVRMblBNdkZnV0xsZkdLZl9HdU1xYjF6VkJreGt0Rk4zOXVVd2pQeEJZdDVRR1N4WkdHbGJkVlgwOWJOWmlKbjE0R05YNzc4c0YzUzZFQ2J0QkMteHVlMjFBSVZ2ektGVG5qcjBpY1VHU0RBYkJKLWw2YWUzWVlfUDhMNFBmeHZ0WGx2bXdGVC13RjNoV2ZwVTdrSjlReDFEbWlsZmFSVFZGajBZSjA2MTZfLQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Kind stranger sought after Tampines food poisoning incident Stomp Singapore",
+      "keyChanges": [
+        "來源：Stomp Singapore（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a18003cb6c23",
+      "title": "思いやり予算 負担額大幅増で合意 - Yahoo!ニュース",
+      "originalTitle": "思いやり予算 負担額大幅増で合意 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1LWR4bTBBME1Wdk5WRk81ZVY4dVhIdDRKdmZTQ3FSMGJnc2x4cWFDdEpybWFxMFhoSEFGVGNFVnc1azdid2s5UUhMYzEtWjdI?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "思いやり予算 負担額大幅増で合意 Yahoo!ニュース 横田から厚木へ、在日米軍司令部の移転を検討 司令部機能強化 毎日新聞 在日米軍基地 駐留経費 大幅増額で合意へ テレ朝NEWS 在日米軍への「思いやり予算」、大幅増で合意 年度平均3320億円 朝日新聞 “思いやり予算”最大で総額1兆6600億円で実質合意 大幅な増額に 2027年度から5年間 在日アメリカ軍の駐留経費の日本負担額 TBS NEWS DIG",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-132ec3b572b6",
+      "title": "【速報】【大雪】京都府、26日夕方～警報級大雪の恐れ 「重い雪」警戒、京都市街地も積雪の可能性 - 京都新聞デジタル",
+      "originalTitle": "【速報】【大雪】京都府、26日夕方～警報級大雪の恐れ 「重い雪」警戒、京都市街地も積雪の可能性 - 京都新聞デジタル",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "京都新聞デジタル",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.kyoto-np.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lbGFGVlc2UFh3OGNNNDQ3ZHBQQTZUaGYtbVZ4cFVTazNlWkt2M1pvRV9fOE5VT2JsNU9wV0dJLWp3Wm5ZR0lzRkNXcVp0dGhSMmlqMjFBaWU?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "【速報】【大雪】京都府、26日夕方～警報級大雪の恐れ 「重い雪」警戒、京都市街地も積雪の可能性 京都新聞デジタル 明日26日 近畿北部・山陰は雪が強まり交通影響の可能性「大」 関東の平地でも雪か(気象予報士 田中 正史) tenki.jp 26日は北日本で暴風雪・大雪、西・東日本日本海側も大雪警戒 28日〜1月1日も日本海側で雪や雨多く 30日までの雪と雨のシミュレーション 《気象庁・週間予報》 Yahoo!ニュース 週間天気予報 週末は強い寒気で西日本も積雪 年始にかけて冬らしい寒さ ウェザーニュース 広島の山間部や山陰で大雪見込み 強い寒気流入 中国新聞デジタル",
+      "keyChanges": [
+        "來源：京都新聞デジタル（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ddfa3fc7f6d6",
+      "title": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘 - 産経ニュース",
+      "originalTitle": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘 - 産経ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "産経ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sankei.com&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-25T05:14:22Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMC0zSUlpU1ZjOVpNdHZtWHF4aWNMRVlHUEl1NHFFRWdwc3JWV3VxOHlJVmwyVUp0ZG40Z3hpaU5aLWotN0Nyd2hvNWpSMzdiRWZUZkdxaFNFTHh6czExVkx6R2cxTG9fX3dqZFlyTXNyZ1g0aWc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘 産経ニュース 陸尉死亡の私的訓練を「イベント」と報告、「異常性・犯罪性を矮小化」…特別監察・初期報告案の概要判明 読売新聞 “異常性を矮小化”自衛官死亡事件で特別防衛監察（ABEMA TIMES） Yahoo!ニュース 「特別防衛監察」初期報告の概要判明 小泉大臣“積極姿勢にならず”記載 テレ朝NEWS 【独自】「私的訓練」寝かされ嘔吐する陸尉に栄養ドリンク薄め飲ませる 運び込まれた松本駐屯地の部屋での様子判明 FNNプライムオンライン",
+      "keyChanges": [
+        "來源：産経ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-42ba13f5ae3e",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "originalTitle": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:07Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3347913978ff",
+      "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations - Sky News",
+      "originalTitle": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations - Sky News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:07Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1lVeC1NUzRhdmQ0VXFubTJjSjliT3NwTXNGUmtHcFpWc0NNam5GcDhQdGE3SnQ2V3lMVVJoTmp0bERzRV9WQV96NkRzZXlhTWZJbXE3dHZWT0g1STRUVHUwRXRPRTFxakptcjRJUHkyMzBxdlQwZ2JhVDdBLWlfZ2ktSjI3UFo3RTlDUXhIZHktS0piQnc2NHdDUzFNdTFkQmNENGJ4NmJNMlVI?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations Sky News 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins BBC Ukraine war live: Christmas truce ‘mostly holding’ as Kyiv allies call for extension The Independent Zelenskyy ",
+      "keyChanges": [
+        "來源：Sky News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f911830c814e",
+      "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling - BBC",
+      "originalTitle": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:07Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fc21sUEhwTXpBWHpzSWw4SEF6aDJjX19KOWVSNUxqU0lCakJjM1ZCVnpDcGdVQTdMcEFoVTF6cHBzNGxNa1JiRmZaWXhYaklqZmNmMW5oTmVIWjg?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling BBC Fiennes given ‘best Christmas present’ in reunion with loved ones The Telegraph Sir Ranulph Fiennes’s stepson has emotional reunion with explorer The Times U.K. Court Suspends Wife’s Power of Attorney Over Ailing British Explorer The ",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-12d5bcaa0729",
+      "title": "Man on bike 'opens fire' on two cyclists before fleeing Walton street - Liverpool Echo",
+      "originalTitle": "Man on bike 'opens fire' on two cyclists before fleeing Walton street - Liverpool Echo",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Liverpool Echo",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.liverpoolecho.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-25T05:14:07Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0tKblFRUzlaZ1o0bjFtYVlud3RMVnNNWGVVLVh0eXJJdWtpRGpEdkhyVzRSVmVuMHU5Nko1WkYwZ3NoTUtBVmVoWmptNnFuVWUyMnB5WTlxRV9rRTZoMm94V2tidmU1QXNFenN1dFRMVzQ4cW14MEx4S0NIUFE4bEw4cmRxYVB4MFJhadIBkgFBVV95cUxPM0p4aENna19BU2FPYllxLTBiTzVPZ2UxRGFWYTZPVHk5SWhRR3ZLOVV3bjQtMDRHeVJRbEktMVZIOTZSdW9jOGhETHNyWVJxVVZEcVlKUFlneVZ2aDkzcTZGZWx1S1AySkxlY1lOU0xBMVB0V1cwNzRJdkZpc1gtVGxvQm8yYnFVY2poVVdSNGRIQQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Man on bike 'opens fire' on two cyclists before fleeing Walton street Liverpool Echo See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：Liverpool Echo（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-009a7edef8bc",
+      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
+      "originalTitle": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "AP News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-25T05:14:06Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads AP News Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide CNN More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Weather blog: ",
+      "keyChanges": [
+        "來源：AP News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c7ac13ec96ac",
+      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. - CBS News",
+      "originalTitle": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. - CBS News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CBS News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cbsnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-25T05:14:06Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTlrREVUNmN5R2dfN3dnN0tWOWFoZHI3aTRZRXBiRkNHME83T05qaXZSd05KMlhZSnJRbnNHRHUtYXNEdGZ6MVh3aVZ2dkJtbWRTYndwN1ptNE1udU51UjhNa29NLUZNZXRGQWprdWJTcUtqazNhUEJNcTBOUndla01XbXVsMGRNZnlabVIwNmY0VUUtQmc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S. CBS News U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial The Guardian Marines to be sent to Guantana",
+      "keyChanges": [
+        "來源：CBS News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e72cfcae3554",
+      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\" - Fox News",
+      "originalTitle": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\" - Fox News",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Fox News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.foxnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-25T05:14:06Z",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGVINWZhbGhkWFBESmtrREZwWWJxelQ2V25sLVJyMmJlQlM4b2RqXzlxb01lTHNKdENtbU45LXBoQ3lHNThWOFNWM2FLWW5CYmFOZ3hqb3JOeXdDZTRBNEhVV2NVaVVmaGFsOHpDdnNkUXJkaWRjc3NUQmVSYnBVQVN4MnM1aXdHRFhPZ28tbU9iQ1NrQjhNU3BBOVVseE5QQnZfXzJ5SmFhUDRmWjlPVmt5eUlDbXRTS25zV3N1TlrSAcYBQVVfeXFMT2lacE9BY29FUnFVRjNpaEstSG02cW9rT0Q0Vk1NT1pRYmRlM2ZGb0pIVUxwZW1YcDVabVhRTkNNMnpnaEY1c01CN1J1NnZPcU5VSVoxeWNQdWh1WGlkaWowM1pXSzJmMEFqdWpUTnhYa3RiNWRzWmNyMVZldDNEb2FKX2ZRRldVT2NjNEJ6Q1B3SEFqbnFxUENYZkNRVGZUUG1sZVpCaXpNUFJOaUlNOU9BTm1RTFFZS25RcXJFUEhQWmRmRFVR?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\" Fox News Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' Reuters Trump issues new Cuba warning after Christmas calls to children Yahoo Trump on Cuba’s leadership: ‘If they do",
+      "keyChanges": [
+        "來源：Fox News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-74134941f491",
+      "title": "低溫",
+      "originalTitle": "低溫",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:14:01Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612251122.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "25日寒流南下，中部以北及東北部天氣明顯轉冷，26日、27日寒流影響，各地天氣非常寒冷；今(25日)晚起至明(26)日臺中以北及宜蘭局部地區有持續10度左右或以下氣溫(橙色燈號)發生的機率，彰化至臺南、南投、花蓮局部地區及金門有10度左右或以下氣溫、連江有6度左右氣溫(黃色燈號)發生的機率，請注意防範。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7566f0b017b3",
+      "title": "道路封閉",
+      "originalTitle": "道路封閉",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:14:00Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2026/roadClose/THB-Bobe_636_24219_43597_20261225113039.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "南投縣 仁愛鄉 台14甲線 18K+0~32K+781。受損狀況/管制原因: 台14甲線18K翠峰至32.7K松雪樓路段，於今(25)日17時實施道路預警性封閉：翌日視道路狀況再決定開放通行。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-56c70e5394e1",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-25T05:13:59Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261225130840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5de32d237e57",
+      "title": "vercel/next.js v16.6.0-canary.35 — v16.6.0-canary.35",
+      "originalTitle": "vercel/next.js v16.6.0-canary.35 — v16.6.0-canary.35",
+      "category": "GitHub 釋出",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "vercel/next.js Releases",
+      "sourceId": "src-global-nextjs",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://opengraph.githubassets.com/1adcf680a323cc3664097a92106de732a1082d6041247dc797d02e51d22613b5/vercel/next.js/releases/tag/v16.6.0-canary.35",
+      "version": "v16.6.0-canary.35",
+      "publishedAt": "2026-12-24T23:44:14Z",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+      "heatScore": 82,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "GitHub",
+        "v16.6.0-canary.35"
+      ],
+      "aiSummary": "### Core Changes - refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811 - Run Switchyard under Go's race detector in CI: #101792 - Lint Switchyard's Go code in CI: #102266 - Fix golangci-lint findings in Switchyard's Go code: #103528 - switchyard: separate pic",
+      "keyChanges": [
+        "GitHub 官方釋出 v16.6.0-canary.35"
+      ],
+      "impactScope": "使用 vercel/next.js Releases 之開發專案。",
+      "migrationSteps": [
+        "檢視 Release Notes 確認升級注意事項。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-1f7aa0e6143e",
       "title": "How to build your own DBaaS",
