@@ -1,8 +1,2853 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-28T15:55:41Z",
-  "totalRecords": 6806,
+  "lastUpdated": "2026-12-29T01:36:46Z",
+  "totalRecords": 6888,
   "entries": [
+    {
+      "id": "cbl-ba314cfb48a5",
+      "title": "Routing agent prompts to Ollama with pre-token cloud fallback",
+      "originalTitle": "Routing agent prompts to Ollama with pre-token cloud fallback",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ntwykeehywekrp842r1.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:38:12Z",
+      "url": "https://dev.to/perrylink/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3na",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to local Ollama and OpenAI-compatible serv",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a775cab7ff5a",
+      "title": "A maintainer asked what evidence I had that my change was better. I had none",
+      "originalTitle": "A maintainer asked what evidence I had that my change was better. I had none",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Froshansingh.systems%2Fblog%2Fdevto-cover9.png%3Fv%3Dd9d92bc7",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:38:12Z",
+      "url": "https://dev.to/lopster568/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none-2ohm",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns full span details: Prefer a small, targeted set of span IDs; r",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a582514b1a18",
+      "title": "Validating an Email Field Without a Giant Regex",
+      "originalTitle": "Validating an Email Field Without a Giant Regex",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk676emebrgbptvja4g5p.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:38:12Z",
+      "url": "https://dev.to/hiba_e/validating-an-email-field-without-a-giant-regex-4hah",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Long regular expressions for email addresses still reject some real addresses and accept some fake ones. For a shop's order form, a few plain checks catch the usual slips, like a missing @ or a space, and a short list of common domain typos lets the form suggest a fix. How it works // A light check that catches typing ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-78f633557744",
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "originalTitle": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:58Z",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ab9d8b93be4e",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "originalTitle": "Everything We Know About the US Attack on Cuba",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:58Z",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4e778757ea5d",
+      "title": "拒簽 AI 晶片出口管制法案，川普私下警告國會：恐促中犯台、引爆第三次世界大戰",
+      "originalTitle": "拒簽 AI 晶片出口管制法案，川普私下警告國會：恐促中犯台、引爆第三次世界大戰",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/29091413/55715207427_b0d3ff9f63_o.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:57Z",
+      "url": "https://technews.tw/2026/12/29/trump-refuses-chip-control-act/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "美國總統川普週日（12 月 27 日）在社群平台 Truth Social 發文表示，他不會簽署《2026 年 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3daef2a7ddf8",
+      "title": "蘋果記憶體荒有解？美國將長鑫存儲移出軍事企業清單",
+      "originalTitle": "蘋果記憶體荒有解？美國將長鑫存儲移出軍事企業清單",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/10/11120010/ddr5-cxmt.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:56Z",
+      "url": "https://technews.tw/2026/12/29/apple-products-memory-cxmt/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "全球記憶體供應吃緊，迫使蘋果尋求既有供應商之外的採購選項，其中中國 DRAM 大廠長鑫存儲（CXMT）一直是潛 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ecc1713922b0",
+      "title": "地熱發電走向規模化，Fervo 三座電廠提前商轉",
+      "originalTitle": "地熱發電走向規模化，Fervo 三座電廠提前商轉",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/29092549/frevo1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:56Z",
+      "url": "https://technews.tw/2026/12/29/geothermal-power-scaling-fervo-three-plants-commercial-operation/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "美國地熱開發商 Fervo Energy 於 28 日宣布，位於猶他州的 Cape Station 地熱開發計 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5c18416d175c",
+      "title": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+      "originalTitle": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/1229-linux-backdoor-2-960.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:54Z",
+      "url": "https://www.ithome.com.tw/news/181694",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "使用Ubuntu 26.10、Kali Linux Rolling及Debian不穩定版與測試版的企業，須確認Linux排程工具anacron的套件版本。Google資安研究人員於12月24日揭露，他們在稽核Debian軟體套件時，發現anacron早在2025年12月就遭植入後門，受影響的Debian套件版本為2.3-46至2.3-53。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c6eeac2968b4",
+      "title": "Google加速Android後量子密碼學轉型，從晶片安全開機延伸至應用程式簽署",
+      "originalTitle": "Google加速Android後量子密碼學轉型，從晶片安全開機延伸至應用程式簽署",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/1229-android_pqc.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:54Z",
+      "url": "https://www.ithome.com.tw/news/181683",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "Google正從硬體層級著手，加速Android生態系統的後量子密碼學（Post-Quantum Cryptography，PQC）轉型。Google於12月公布相關技術部署進展，已在Pixel 11導入後量子安全開機機制，並與裝置製造商及晶片業者合作，推動後續推出的Android裝置採用硬體支援的PQC防護機制。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-22b57aedac5d",
+      "title": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+      "originalTitle": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/1229-a16z-960.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:54Z",
+      "url": "https://www.ithome.com.tw/news/181650",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "美國創投業者Andreessen Horowitz（a16z）旗下Frontier團隊公布2027年科技發展趨勢展望，針對AI、密碼學及軟體開發等領域提出25項觀察與預測。在資安方面，a16z預期資安人員將運用欺敵技術因應AI代理發動的網路攻擊，企業將更加重視外部AI代理的操作權限管理，而密碼學系統的設計將更著重於演算法的替換能力。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-94e2a35936fd",
+      "title": "Man faces court after father’s body found in freezer",
+      "originalTitle": "Man faces court after father’s body found in freezer",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.9051%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_812/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/bbb4278433518d325c46f15428baaa3facc2e062db0f5d62fa7d016021df027a",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.smh.com.au/national/nsw/human-remains-found-in-nsw-house-man-arrested-20261228-p61p1a.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Steven Rogers-Irvine was charged with murder after his elderly father’s remains were found inside his NSW home.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-27bd09f1f59b",
+      "title": "Semiconductors, soybeans and Taiwan: inside Trump’s U-turn on chip exports",
+      "originalTitle": "Semiconductors, soybeans and Taiwan: inside Trump’s U-turn on chip exports",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.3234%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/24f9ee2cc9e6532ebee0541200c10fc8e5b64198",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.smh.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Whether it’s to appease Xi Jinping or avoid a confrontation with China, Trump won’t sign a bill restricting chip exports. It will come into force anyway.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9661d986869e",
+      "title": "Chariot eyes African lithium big league with Nigerian nod",
+      "originalTitle": "Chariot eyes African lithium big league with Nigerian nod",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/6c2afa13b93eb86f1e4b36fdc37ba0f8a7d0d73aa73eb387474610070355ecd0",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.smh.com.au/business/companies/chariot-eyes-african-lithium-big-league-with-nigerian-nod-20261229-p61p6z.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Chariot Resources is eyeing entry to an exclusive African lithium club after Nigeria approved three mining lease transfers, paving the way for drilling at Fonlo.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb000f589ea5",
+      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "originalTitle": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e8762a3b3866",
+      "title": "Trump blames Cuba for funding Black Lives Matter protests",
+      "originalTitle": "Trump blames Cuba for funding Black Lives Matter protests",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798503417.jpg?resize=1621%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-da13ff906675",
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "originalTitle": "Morocco’s Israel ties face public opposition over Gaza war",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_A8BU6GK-1776617989.jpg?resize=1200%2C675",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-640c6bc86da4",
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "originalTitle": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Bashar Taleb, AFP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+      "keyChanges": [
+        "來源：© Bashar Taleb, AFP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-58231f6329b6",
+      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+      "originalTitle": "Sudan clashes with Ethiopia over RSF cross border attacks",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/ffa70548-0305-11f2-8eea-b345180e84f4/w:1024/p:16x9/DN00001707-VOD-00013531.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand ",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-049e6ef719d0",
+      "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+      "originalTitle": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Rebecca Blackwell, AP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/9f1bb1c4-02ec-11f2-9704-c96e65c7c051/w:1024/p:16x9/AP26362457063506.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:52Z",
+      "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.",
+      "keyChanges": [
+        "來源：© Rebecca Blackwell, AP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eeb17ee74a4f",
+      "title": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
+      "originalTitle": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/7352fba3d65100b6e90ecd06a0d7a368?impolicy=wcms_watermark_news&cropH=365&cropW=650&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:51Z",
+      "url": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5feb0773c090",
+      "title": "Fastest Sydney Hobart yachts cross the finish line after 'long race'",
+      "originalTitle": "Fastest Sydney Hobart yachts cross the finish line after 'long race'",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/089b56e000de2f4c561ee26464a659aa?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=426&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:51Z",
+      "url": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3dee483133a3",
+      "title": "Live: Aussies come out swinging but lose Weatherald after explosive cameo",
+      "originalTitle": "Live: Aussies come out swinging but lose Weatherald after explosive cameo",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/32f4c03bbbd12818ffb2bb8afe7f12ad?impolicy=wcms_watermark_news&cropH=1834&cropW=3261&xPos=0&yPos=93&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:51Z",
+      "url": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Australia has made a positive start to its second innings after New Zealand was bowled out for 374 to limit its first-innings lead to 146 runs. Follow live.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-715b880e85cd",
+      "title": "As society ages and mental health concerns take hold, managing healthcare costs is key",
+      "originalTitle": "As society ages and mental health concerns take hold, managing healthcare costs is key",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/c654f69df41783f26081a867d89059ea939d2528870c7be8724f9622a7432011?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:50Z",
+      "url": "https://www.straitstimes.com/singapore/health/as-society-ages-and-mental-health-concerns-take-hold-managing-healthcare-cost-is-key",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Reducing unnecessary medical expenditure, preventive health among key measures.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-750a7b729bd8",
+      "title": "Lee reiterates push for balanced development, says nation's fate depends on it",
+      "originalTitle": "Lee reiterates push for balanced development, says nation's fate depends on it",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2026/12/29/AEN20261229002800315_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://en.yna.co.kr/view/AEN20261229002800315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Dec. 29 (Yonhap) -- President Lee Jae Myung on Tuesday reiterated his com...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7a1e8ff832c3",
+      "title": "(URGENT) Lee says push for balanced development must not be derailed by organizational egotism",
+      "originalTitle": "(URGENT) Lee says push for balanced development must not be derailed by organizational egotism",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://en.yna.co.kr/view/AEN20261229002700315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "(END)",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4696fe3369e3",
+      "title": "(URGENT) Lee reiterates push for balanced development, says nation's fate depends on it",
+      "originalTitle": "(URGENT) Lee reiterates push for balanced development, says nation's fate depends on it",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://en.yna.co.kr/view/AEN20261229002600315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "(END)",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-281d8a7c2b73",
+      "title": "CNA Now: US strikes on Cuba draw criticism and calls for restraint from allies, plus other news as it happens",
+      "originalTitle": "CNA Now: US strikes on Cuba draw criticism and calls for restraint from allies, plus other news as it happens",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--zwaVruSP--/c_crop,h_449,w_799,x_1,y_56/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T224745Z_1_LYNXMPEMBR1OM_RTROPTP_3_CUBA-CRISIS-USA.JPG?itok=qshI5UwQ",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-29-live-blog-cuba-6739686",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-913de3774e64",
+      "title": "After Dune furor, Hamilton the musical hits China problems",
+      "originalTitle": "After Dune furor, Hamilton the musical hits China problems",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--u7va1y2J--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/philanthropy-hamilton-fundraiser_94022.jpg?itok=7WYf7jDQ",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/hamilton-musical-china-hong-kong-not-approved-6740436",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Hamilton producer Jeffrey Seller said they were informed by local partners that approvals required to proceed have \"not been secured\".",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4eff95ac1bf3",
+      "title": "Mala chain A Hot Hideout to close flagship NTU store on Jan 22, 2027",
+      "originalTitle": "Mala chain A Hot Hideout to close flagship NTU store on Jan 22, 2027",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "https://cassette.sphdigital.com.sg/image/straitstimes/e940b24a526b623f3632b1d5f3952d1b4d12b70b35d1a4bed240fbdea9383ee1?t=og",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:49Z",
+      "url": "https://www.straitstimes.com/singapore/mala-chain-a-hot-hideout-to-close-flagship-ntu-store-on-jan-22-2027",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "A Hot Hideout currently has 12 outlets across Singapore.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-93b99da05a9e",
+      "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+      "originalTitle": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:48Z",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog,",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-022826982dd1",
+      "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+      "originalTitle": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:47Z",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad7c7cd1aaa9",
+      "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+      "originalTitle": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/19e637ea-cc25-49c6-bbb8-fbc1c8587bc6/AAABor9Fswk/AAABnSSvrFg/16x9-big/diaz-canel-130.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:46Z",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-349b6d2c57fb",
+      "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "originalTitle": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80218074_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:45Z",
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b2e9d977ec37",
+      "title": "「希望の星」が性加害 治療始めた専門家、3500人と向き合い本に",
+      "originalTitle": "「希望の星」が性加害 治療始めた専門家、3500人と向き合い本に",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261228004102_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:44Z",
+      "url": "http://www.asahi.com/articles/ASVDX349MVDXUTNB01RM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：「希望の星」が性加害 治療始めた専門家、3500人と向き合い本に",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ee85498a9a60",
+      "title": "Silvester: Warum kochen beim Böllerverbot so viele Emotionen hoch?",
+      "originalTitle": "Silvester: Warum kochen beim Böllerverbot so viele Emotionen hoch?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:44Z",
+      "url": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Feinstaub, Stress für Tiere und tonnenweise Müll: Millionen Deutsche wollen privates Silvester-Feuerwerk verbieten, andere wollen weiter böllern dürfen. Warum sind die Fronten so verhärtet?",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6f81db9d6975",
+      "title": "Putin admits Russian missile crossed into Finland",
+      "originalTitle": "Putin admits Russian missile crossed into Finland",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-29T01:37:43Z",
+      "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-72c3f6a38cee",
+      "title": "新潟3歳児死亡、保育施設の運営会社が検証委員会設置 保護者に通知",
+      "originalTitle": "新潟3歳児死亡、保育施設の運営会社が検証委員会設置 保護者に通知",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261229000991_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:43Z",
+      "url": "http://www.asahi.com/articles/ASVDY0CKKVDYUTIL001M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：新潟3歳児死亡、保育施設の運営会社が検証委員会設置 保護者に通知",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3a72f569ae1b",
+      "title": "「私的訓練」企画か、元自衛官の人物像 階級社会とは異なる関係性",
+      "originalTitle": "「私的訓練」企画か、元自衛官の人物像 階級社会とは異なる関係性",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261228001426_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:43Z",
+      "url": "http://www.asahi.com/articles/ASVDX0G4WVDXUTIL00MM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：「私的訓練」企画か、元自衛官の人物像 階級社会とは異なる関係性",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a3df424e3684",
+      "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+      "originalTitle": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:42Z",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-96b648e85c32",
+      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "originalTitle": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo630-hlbw/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:42Z",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-508fbd968c74",
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "originalTitle": "Cuba vows defiance after U.S. military strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:38Z",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a432d46ea390",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "originalTitle": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:34Z",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-828b0b37a08d",
+      "title": "美國真的打了！ 古巴民眾審慎樂觀：國家需要改變了",
+      "originalTitle": "美國真的打了！ 古巴民眾審慎樂觀：國家需要改變了",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2026/12/29/phpyecjyb.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:30Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5686435",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國於當地時間28日空襲古巴首都哈瓦那港口的軍用造船廠，在哈瓦那有多名受訪的古巴民眾都保持審慎樂觀（cautiously optimistic）的態度，他們認為國家需要改變了。 ...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-021c768d6ad8",
+      "title": "美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」",
+      "originalTitle": "美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:30Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5686456",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士今天手持標語走上街頭，譴責美軍行動並呼籲停止對古巴的攻擊。 ●巴黎民眾集會聲援古巴 川普與馬克宏隔空交鋒 法新社報導...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-40c21a9a666c",
+      "title": "美襲古巴川普稱因應直接威脅 法律爭議解析一次看",
+      "originalTitle": "美襲古巴川普稱因應直接威脅 法律爭議解析一次看",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:37:30Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5686455",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國總統川普今天表示，美軍攻擊古巴以摧毀無人機、飛彈及魚雷，稱這些武器對美國民眾及美國航運構成威脅。 路透社報導整理這次攻擊引發的法律問題如下： ●美襲古巴事件始末 川普為這次攻擊辯護...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6a5ca47c2c7f",
+      "title": "youre telling me a QR coded this?",
+      "originalTitle": "youre telling me a QR coded this?",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=media.ccc.de&sz=64",
+      "bannerImage": "https://static.media.ccc.de/media/congress/2026/2813-94ddd68c-f74c-585d-a604-5d20d84df0b6_preview.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:26Z",
+      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "By @rebane2001 Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-94cfaccb5d00",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "originalTitle": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sporks.space&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-29T01:37:25Z",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3c9d2ff6fecc",
+      "title": "트럼프 쿠바 공습에 민주당 “탄핵해야”···공화당은 ‘엄호’ 속 이견 - 경향신문",
+      "originalTitle": "트럼프 쿠바 공습에 민주당 “탄핵해야”···공화당은 ‘엄호’ 속 이견 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9icG5pUTJoTXUwRmtFVlNieVFLaEZUZjIxNlZRc0FMek5qZHZoSlE2Z2tTMXNMN3NSSElvYkd4UkNTakJLZVF1anZJM1FydVRqV3RiNElTRkVzdw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "트럼프 쿠바 공습에 민주당 “탄핵해야”···공화당은 ‘엄호’ 속 이견 경향신문 군복 입은 쿠바 대통령 \"미국 공격 않고 자위권도 포기 안 해\" MBC 뉴스 다카이치 일본 총리 \"미국 쿠바 공습, 사태 추이 지켜볼 것…법의 지배 중요\" news.sbs.co.kr \"이런 수준의 드론으로 미국에 닿을 수 있을까?\" 미·유럽 전문가들 의문 조선일보 맘다니 뉴욕시장, 트럼프 규탄…“명백한 국제법 위반” KBS 뉴스",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ee187afcb1df",
+      "title": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼” - 한겨레",
+      "originalTitle": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼” - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSU2RxcUdyV0VqWmJiaDNyb21xN21YM2w5MGFxajh5a2tzdFVMQk1CMUhxc0lSUzZXY2V3YmVfNHhCal8tcG9kYmItZnpBY2V5Y1Z5QkpFNnVudVFVYlIxSUVoR3JRWFhQdVE4?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼” 한겨레 李 “방해와 장애물 너무 많아 ‘돌멩이’ 도움 필요” 지지자에 호소 동아일보 [속보]이 대통령 “조직 이기주의·상식 밖 억지 주장엔 흔들림 없어야”…공공기관 이전 의지 강조 경향신문 李 \"국민과 약속 지키는 데 방해 너무 많아\"‥지방이전 지지 호소 MBC 뉴스 [속보]李대통령 “방해 너무 많아…대통령의 친구들, 돌맹이 도움 필요해” 문화일보",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0faf0938253a",
+      "title": "조희대 대법원장 탄핵심판 오늘 첫 준비기일…법관 증인 채택 등 쟁점 - 경향신문",
+      "originalTitle": "조희대 대법원장 탄핵심판 오늘 첫 준비기일…법관 증인 채택 등 쟁점 - 경향신문",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "경향신문",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.khan.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ya0NzcVlaSlozWGE5eEN4YVlWdDhtSDBZb1lCX1huSjJVTk9mS0lCRDRBeXlPRThkRU1BMUhVNXYxR1k5QThudENiOEVOOERPVlFYLTdmSjVad9IBX0FVX3lxTFB1TlhuU1U2YmdLdFJwQklaUVhJZ2ZzdHlYbFFvRktsZVQwX1ZsMHg3V1phUzVSbmRYdWlfVW1IT2lobi1XN2VPNjJmUzJmUlM1N24xSWZzc000bjI3cGFV?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "조희대 대법원장 탄핵심판 오늘 첫 준비기일…법관 증인 채택 등 쟁점 경향신문 헌재, 민주당 의원 동생도 대법관 피추천자 남편도 재판서 안 뺀다 문화일보 조희대 측 \"재판관 기피 신청 계획 없어…공정한 재판 기대\" 연합뉴스 [속보] 李대통령 \"균형발전에 나라운명…역사적 사명감으로 역량 집중\" 한국경제 국민의힘, 헌재 앞 피켓 시위 뉴시스",
+      "keyChanges": [
+        "來源：경향신문（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-784bf0ca6ddd",
+      "title": "UN Security Council to hold emergency meeting on Cuba - CNA",
+      "originalTitle": "UN Security Council to hold emergency meeting on Cuba - CNA",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmxtWlFhZGNhdS04UVVOd3hMamc4bUhxY2RiNWgtWThjX2xaSE14dGVRUlh6LTN5emVtZHFfR0RaMzVfUU42Zl9yaDk1ZUxWaFNhVW1LSVpiSHg4Wnlac0VicFQtdE90VDMtaFlQZVFURmttUDRPcnFkWi1jY19zTUNZVVg4Q3p6UGpSU20wYWlodw?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "UN Security Council to hold emergency meeting on Cuba CNA Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail Al Jazeera Trump warns US could go ‘all the way’ as Cuba’s leaders vow to figh",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a019e9069aea",
+      "title": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young? - CNA",
+      "originalTitle": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young? - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDZhUzlVVWE4TUxkTGw3T2RQMkdVZnQzeXlaUEhUbTJ5eElrT1hZTGRPX0gtYkE1OXZmSEpBaGZkNmZEbjBuV1R0dy1PZXFlMGZzSlFEVm9SNi1uRE5CVUppX3NqZEx1REtCNjdSLUxNMG9qQVZ4a1FneXhOSC0wVzkweUR3S3V4V0llaWZHMXN4eXlrYXF0NnpFY1dsWnFa?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young? CNA",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e965cae08b7b",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
+      "originalTitle": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Reuters",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters Singapore becomes first country to charge Megaspeed in Nvidia chip scandal BBC Megaspeed charged with conspiring to transfer US$161.8 million worth of servers containing Nvidia chips CNA Singapore Charges Megaspeed Over Transfer of Servers Wi",
+      "keyChanges": [
+        "來源：Reuters（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9d82ec9c57e2",
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’ - The Guardian",
+      "originalTitle": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’ - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXNMNFhlUU8yMldGRlp4NzV3RFJ6dWJKV2tyUDBEbEhWMmpMYUt1Wm9GUEFoNC05NkhRUkNLbm5hSUxLa3RaQlh0ZVdObTA0WkxpQ1RlNGlicjJZcXp4S250cnNvYjl3MjVEcXM0XzNzT20zY2ZIOWxDOUFZWnBIUnhZMGl6SDlFSS1mU1hvTU05bVVPblpBVGhlRmxaMWV4RnM0VmsxUzd1ZFJQSURYTXJjSVg2UFJBVzREV09hSVlwd2h3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’ The Guardian Why has the US attacked Cuba now? ABC News & Headlines – Australian Broadcasting Corporation 'Difficult to argue': Australia questions US strikes The Canberra Times James Morrow: Bad guys don’t play ",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-217210dbd3d8",
+      "title": "Power cut warning as South Australia braces for catastrophic fire day - ABC News & Headlines – Australian Broadcasting Corporation",
+      "originalTitle": "Power cut warning as South Australia braces for catastrophic fire day - ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdElMa0o4MjF3TGlEY2hRLUxyN3NLR0JEeklpNVJUSzRvaTcyQk1rOURBV3dTbndzM1l2ZGJLNFRYeVowdXYtR1MxM1NDS3AtekJLbEg1X29Jand2VEthQndKZk44RUVUN1lIYVlrMGotS2kyTmtvaERvSmowMmpOS3NJNW5aM1pfNlJwQjBUV1VLbWpkNlc4NGc5cDYtMk9sTVJUVnBLbG9DdWFrYjE3OQ?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Power cut warning as South Australia braces for catastrophic fire day ABC News & Headlines – Australian Broadcasting Corporation Live: Victoria and South Australia brace for catastrophic fire danger ABC News & Headlines – Australian Broadcasting Corporation Catastrophic fire danger in Victoria and South Australia as Me",
+      "keyChanges": [
+        "來源：ABC News & Headlines – Australian Broadcasting Corporation（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5679e8893215",
+      "title": "Man, teenage girl killed after being struck by jet ski - News24",
+      "originalTitle": "Man, teenage girl killed after being struck by jet ski - News24",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "News24",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.news24.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-29T01:37:20Z",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNkVJZzQwb0U1UDlXN2RJTUQwZVlLZk15ZDNsekRaM2p2QU5fRS1KU2dGTXhIaXlMdTVkdjZpTmRFS01haWxCYlJiM1ZKWE8xcUYyZWpNU3JWdXRxck5RbmFaWU5RQ0RFSXhtLUc3cXpRR0JsTWxjWGJ3NXRWWHEyRlhqWmFqWnlyUDJubHhXeFZ0TmVjcnBwWi03MTdMdXlaY19scWt6R0pvdElqOV9VeXU0T0tFZXN5Wlp2dzA4YnVLYUNicWpkbmVZeXdocGZPbTlIU2YyM1E3dkphRl9nZ193QWV6NjNtOUpsa2MyVEl6T2JrdzNyakN5WGNZQm8?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Man, teenage girl killed after being struck by jet ski News24 Premier flags tougher jet ski restrictions after two deaths at Melbourne beach ABC News & Headlines – Australian Broadcasting Corporation Man killed in horror Melbourne jet ski accident identified News24 Two arrested after man and teenage girl die in jetski ",
+      "keyChanges": [
+        "來源：News24（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c4df9e66343f",
+      "title": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht - Spiegel",
+      "originalTitle": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht - Spiegel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Spiegel",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.spiegel.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:19Z",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSGIzYU9ybmU2U29kbDZZTjY0TEVDdFItVnhEaW1CSHY0TzVQNERVWjlWSVdGbndtZTdnZXBjbUlMTFFkRDVqQzVZeC13ZnluajVNbVJiWXBpM3lwaWtwR2ZTX1lDb1hpTnh2SEpWQXZrd0pjZXJWa3BfVC1QZEl5c1AtSnozUmpGLXYyelJNMEVJci1qazY1WkJULUVfY1B1bTRHRTY3UVNIQzJtM3RVT3FBNjI1YVdXck9TX1FoOFFMeU1sc3BZdjJfRnl0cl93Q3psRGx1WlVqOXBZMGZBM2JJa0Y3OW5kVWVqQmRNNDQtdW0tZXlqdmJ5SlZaTjJjTzNyM0lhLThWazZs?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht Spiegel Nach den US-Angriffen - Kuba bricht diplomatische Beziehungen zu Washington ab Deutschlandfunk US-Angriff auf Kuba im Ticker: +++01:40 Brasilien, Kanada und Mexiko äußern sich gemeinsam +++ n-tv.de FAQ: ",
+      "keyChanges": [
+        "來源：Spiegel（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-310f3a5585e3",
+      "title": "Zwei Tote nach Hauseinsturz in Leverkusen – Suche nach Vermissten dauert an – Katze gerettet - WELT",
+      "originalTitle": "Zwei Tote nach Hauseinsturz in Leverkusen – Suche nach Vermissten dauert an – Katze gerettet - WELT",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "WELT",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.welt.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:19Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSkhQT1lra0MtLU5UZDBxVnNSa2lmYWxSVTM1bXVVcGdfeU1rSWQ1OXVSWHE1SURvT1dwaDNMVDQzYllQOUdZX2RHZjlicjBzU3hfaktkTW1OYTFyc2VFaTBIeFQxS1l2S2Z5ejdNaGQ4MTBUdjk3QUNnNmxrLUM5ekF3eGl5VUhvaGlFN3VQMVZUWEJvTUVDSlFFRk4tUDczMkg4NW1QTUl0dHNUYjd1elJCb0psaXBFM0YxTnNFSkp5a2h0cnBpbXh5UmYwY3piU0RseVNkVUkxaGJsVzRwWUhIVG15LThPTlc0OUdoZ1NDaTJ0cEFTRlZfTHU?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Zwei Tote nach Hauseinsturz in Leverkusen – Suche nach Vermissten dauert an – Katze gerettet WELT Hauseinsturz in Leverkusen: Retter ganze Nacht im Einsatz – „Ziel bleibt es, Menschenleben zu retten“ RP Online Viele noch unauffindbar - Leverkusen: Suche nach Vermissten und Einsturzursache - Panorama - SZ.de SZ.de Rettu",
+      "keyChanges": [
+        "來源：WELT（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2090575b12b",
+      "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\" - tagesschau.de",
+      "originalTitle": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\" - tagesschau.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "tagesschau.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-29T01:37:19Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VX0VMZzJGY3dGcVI2U2hPbjAzbzF3aHdrcEpIYnB1TXNtOXhGa3gxVjhpb2xueFJwVGZPWEo5UktNYkV5V0VMSjR3SUxZWlQ5bEQtckhUeks1Vk5id1JlRndjT3ZBZW16ZVFHVm9qdl8wUW9zeGlTaTE3Zw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\" tagesschau.de Russland und Finnland: Wladimir Putin erklärt Marschflugkörper-Vorfall mit technischem Fehler DIE ZEIT Ukraine News: Finnland: Putin räumt Eindringen russischer Rakete in Luftraum ein - Politik - SZ.de SZ.de Ukraine-Ticker: P",
+      "keyChanges": [
+        "來源：tagesschau.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-08f837c75fc5",
+      "title": "圧力かけ夜間にキューバ奇襲、ベネズエラ攻撃の成功体験が後押しか…体制転換につながるかは不透明 - 読売新聞",
+      "originalTitle": "圧力かけ夜間にキューバ奇襲、ベネズエラ攻撃の成功体験が後押しか…体制転換につながるかは不透明 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44M1k0WXFMNWdVaGVBOXNPeVFaY3RNOTFqR0JrMGc3M2lFNU94Q2ctMEl2MEdfNjlsMzhEUEhPZmFiX1BRUTYxaER0Wi1udmhDcVA0MW9nRWlaZnZ0MTNnWGhn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "圧力かけ夜間にキューバ奇襲、ベネズエラ攻撃の成功体験が後押しか…体制転換につながるかは不透明 読売新聞 ブラジル・メキシコ・カナダが米非難の共同声明（時事通信） Yahoo!ニュース トランプ政権が「強調」 キューバ無人機は「差し迫った危機」か 毎日新聞 米軍制服組トップ、キューバ空爆は「悪天候の週末の最も暗い時間帯」…民間人のリスク「最小限に」 読売新聞 〈コラム 筆洗〉歳末に出てくる、おばけがいるそうだ。「加牟波理（がんばり）… 東京新聞",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6bd7acba2b7e",
+      "title": "「緊張感を持ち続け、結果が出る仕事を」 高階恵美子新文部科学大臣が抱負述べる 政治資金パーティーは「開催したことはない」 - Yahoo!ニュース",
+      "originalTitle": "「緊張感を持ち続け、結果が出る仕事を」 高階恵美子新文部科学大臣が抱負述べる 政治資金パーティーは「開催したことはない」 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:17Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1udzIwXzcycXY5NjdhSEw2NWtaRUN0LXROMU1ZczlVbjhpM05WVUh2NHY4bHZQVmhJQnVGV2EwemVMY1Q4c2FPak9sTFYxMW1DdVZVNWxLazBoWGJ1cDQ2VllHcWh4RTdQODV0RVZlYUJkak4tYU9RYWo0cGtqVzA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "「緊張感を持ち続け、結果が出る仕事を」 高階恵美子新文部科学大臣が抱負述べる 政治資金パーティーは「開催したことはない」 Yahoo!ニュース 高市首相の9月人事「不記載議員」起用が裏目に 旧安倍派重視は継続 日本経済新聞 初入閣だった関氏、文科相辞任に地元・兵庫は落胆「裏切られた」…斎藤知事「大変残念」（読売新聞オンライン） Yahoo!ニュース 高階文科大臣が就任会見 「誠心誠意務めたい」 テレ朝NEWS 読む政治：高市首相の「盟友」関氏、辞任ににじむ未練 省内からは恨み節も 毎日新聞",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6cb0ceaf22a1",
+      "title": "【速報】ロ、フィンランドへのミサイル侵入認める - 47NEWS",
+      "originalTitle": "【速報】ロ、フィンランドへのミサイル侵入認める - 47NEWS",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "47NEWS",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.47news.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-29T01:37:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yQVk3dDJaWUNFQk1wNDVlMjl5V2xSbk82aWNyRURrUlZjT05YSkc2UXY2MUVpVEQwZ25nQzQ4Y3VpcjN5dG1XYzg4Yw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "【速報】ロ、フィンランドへのミサイル侵入認める 47NEWS プーチン氏、フィンランド領空へのミサイル侵入認める「技術的不具合」 日本経済新聞 フィンランドがロシアの巡航ミサイルを撃墜、事故か挑発か…NATO加盟国にじわじわ迫るウクライナの戦火(5/5) JBpress ポーランドの領空を侵犯したロシア製ドローンは弾頭を搭載していた──NATO加盟国に迫る戦争の脅威 ニューズウィーク日本版 プーチン大統領 巡航ミサイル侵入は「技術的な誤作動」と説明 再発防止を約束（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "keyChanges": [
+        "來源：47NEWS（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-06d9c5999566",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fdec2f6bd91c",
+      "title": "Can a word-guessing game keep AI under control?",
+      "originalTitle": "Can a word-guessing game keep AI under control?",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fc88b6b424fd",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "originalTitle": "Megaspeed now faces criminal charges in Singapore",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2b940060f529",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "originalTitle": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0a90312c5acb",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybers",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-38864552cf5d",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-86af98387084",
+      "title": "Macron and UN say US strikes on Cuba violated international law - BBC",
+      "originalTitle": "Macron and UN say US strikes on Cuba violated international law - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Macron and UN say US strikes on Cuba violated international law BBC Trump said Cuba's drones and weapons were a threat - what do analysts believe? BBC US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail Al Jazeera Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack The Guardian O",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7e47a074bb48",
+      "title": "Crowds gather in London to protest against US attack on Cuba - ITVX",
+      "originalTitle": "Crowds gather in London to protest against US attack on Cuba - ITVX",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ITVX",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.itv.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0pVQnVxdzJ1a185MFpCUEk3d085WVNPamNmelB5VEdwTWF6OG5NMndleEw2ZHlnNVFVc0ZZbXN4c2gzdWYzY3EzVF9HQnFvTFhjRlMyUm9PVU1qeWdVVUkxbi1WVW13dXEtbFNSdTdDTUt4UU93TzJFeFowYjN2Y1B6MVhrSVZESE96Q1M3ZjNFS204V3ZEeFVJNWo?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Crowds gather in London to protest against US attack on Cuba ITVX See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：ITVX（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2f1aca49476",
+      "title": "Putin admits Russian missile crossed into Finland following 'technical malfunction' - Sky News",
+      "originalTitle": "Putin admits Russian missile crossed into Finland following 'technical malfunction' - Sky News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-29T01:37:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmxlTjR6OS1XeHp4X3ZZOUs1NzF1OXJmWnhLZ3Q4cFNSZ2QtSjlzWktMTUNTNTRGTHBxWE5vMEh2d013WHZ4SkptdEZQQ1FHOElIQVVzZ2haeS1YZ0IwYldXMm9ndllidlV3RGxKckJVbXZtUXlVM2QtMXhwRnhGWnMzU3FIZDk1Y0xHQkJDVFBLdlFqdGpxNW9idVU5OWJPUThRbmNPNmZ3ZnhuY29hYkR6NDNTamst?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Putin admits Russian missile crossed into Finland following 'technical malfunction' Sky News Putin admits Russian cruise missile entered Finnish airspace BBC Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’ The Guardian Putin apologises to Finnish president for rogue missil",
+      "keyChanges": [
+        "來源：Sky News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-36ba77b5167f",
+      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat - The New York Times",
+      "originalTitle": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat - The New York Times",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:01Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdvUGUxZlFjaFVsYmVteUdiaDR4S3MyQWJfb1RSRHAwSFhiYzQ1TVliUDRnMXFSem5QUTAwMzFtQlJqSnpiU3Z3ZkQ4N19ibkEzdlVYdmZrTzFsaWZQQzJ1R2lObVprN0J4ckN2Q2lzTkxkZEZTbzdIbHVlMkU3UUdsb09KOHY1Y1psb1g1eVFTSUk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat The New York Times Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail Al Jazeera Trump’s One Moment of Inadvertent ",
+      "keyChanges": [
+        "來源：The New York Times（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c57044d7b74a",
+      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast - CNN",
+      "originalTitle": "Multiple dead as bomb cyclone nor’easter hammers East Coast - CNN",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CNN",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.cnn.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:01Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2g1MWtYQi1wdlk4WFhuZ3phZ3JjS3JRSF9Ja2tZRGkxdDB6NlVhd0JuV1NOX0FOMk90TGNybHZkbGVWN1dSM3BsS1NobFk4RXRFam5WVzh2ZTZ5WU1fcmc1TWNvNEkwQUdKRFAyQmkwRk9VaVVoZHhjS2tKSF84T2VIRjV4RGxzMllIM05qeU5tWDZyZmFjSVVUU3I5dw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Multiple dead as bomb cyclone nor’easter hammers East Coast CNN Fallen trees, live wires and flooding: Here's a look at nor'easter damage across Massachusetts CBS News Bomb cyclone slams East Coast, bringing high winds, flooding and heavy snowfall Yahoo Powerful nor’easter threatens 60 million with floods and high wind",
+      "keyChanges": [
+        "來源：CNN（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9f925a0da84a",
+      "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime - AP News",
+      "originalTitle": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime - AP News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "AP News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-29T01:37:01Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime AP News 1 dead in shooting at Sikh temple in San Joaquin County that injured 6, officials say ABC30 Fresno California authorities don't suspect 'anti-religious sentiment' in Sikh temple shooting KOMO 1 dead after Stockton-a",
+      "keyChanges": [
+        "來源：AP News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6151996e725c",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:36:56Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612290431.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "風力偏強，29日晨至29日晚上彰化縣、雲林縣、臺南市、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1e7cef05d4fa",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:36:55Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261229061840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-de730a495d2f",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-29T01:36:54Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261229080840_0001.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6e8435295b78",
+      "title": "vercel/next.js v16.6.0-canary.39 — v16.6.0-canary.39",
+      "originalTitle": "vercel/next.js v16.6.0-canary.39 — v16.6.0-canary.39",
+      "category": "GitHub 釋出",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "vercel/next.js Releases",
+      "sourceId": "src-global-nextjs",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://opengraph.githubassets.com/a5484f437a973acf92afb9c6d673e4b0d4bf6e609d662f19a16b46d1ab8c8391/vercel/next.js/releases/tag/v16.6.0-canary.39",
+      "version": "v16.6.0-canary.39",
+      "publishedAt": "2026-12-28T23:45:25Z",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
+      "heatScore": 82,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "GitHub",
+        "v16.6.0-canary.39"
+      ],
+      "aiSummary": "### Core Changes - Allow ESM default re-exports in middleware/proxy export validation: #103882 - fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893 - Skip colocated test and mock files in Pages Router validator typegen: #103884 - Do not inject strictNullChecks when tsco",
+      "keyChanges": [
+        "GitHub 官方釋出 v16.6.0-canary.39"
+      ],
+      "impactScope": "使用 vercel/next.js Releases 之開發專案。",
+      "migrationSteps": [
+        "檢視 Release Notes 確認升級注意事項。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-07a7529d9a5a",
       "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
@@ -5904,6 +8749,123 @@
         "前往官方原文查看完整細節。"
       ],
       "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3336fa9477ee",
+      "title": "[CISA KEV] CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "originalTitle": "[CISA KEV] CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "official",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CISA KEV 美國官方資安漏洞庫",
+      "sourceId": "src-us-cisa-kev",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=cisa.gov&sz=64",
+      "bannerImage": "",
+      "version": "CVE-2026-152654",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "heatScore": 95,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "資安公告",
+        "CVE-2026-152654",
+        "SonicWall"
+      ],
+      "aiSummary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "keyChanges": [
+        "受影響廠商與產品：SonicWall / SMA1000 Appliances",
+        "CISA 強制修補期限：2026-12-31"
+      ],
+      "impactScope": "使用 SonicWall SMA1000 Appliances 之組織環境。",
+      "migrationSteps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2c76b2debcd",
+      "title": "[CISA KEV] CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+      "originalTitle": "[CISA KEV] CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "official",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CISA KEV 美國官方資安漏洞庫",
+      "sourceId": "src-us-cisa-kev",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=cisa.gov&sz=64",
+      "bannerImage": "",
+      "version": "CVE-2026-139968",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "heatScore": 95,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "資安公告",
+        "CVE-2026-139968",
+        "Six Apart"
+      ],
+      "aiSummary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "keyChanges": [
+        "受影響廠商與產品：Six Apart / Movable Type",
+        "CISA 強制修補期限：2026-12-31"
+      ],
+      "impactScope": "使用 Six Apart Movable Type 之組織環境。",
+      "migrationSteps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-60b59a3387c8",
+      "title": "[CISA KEV] CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "originalTitle": "[CISA KEV] CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "official",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CISA KEV 美國官方資安漏洞庫",
+      "sourceId": "src-us-cisa-kev",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=cisa.gov&sz=64",
+      "bannerImage": "",
+      "version": "CVE-2026-155261",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "heatScore": 95,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "資安公告",
+        "CVE-2026-155261",
+        "Rocket Software"
+      ],
+      "aiSummary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "keyChanges": [
+        "受影響廠商與產品：Rocket Software / Rocket Terminal Emulator",
+        "CISA 強制修補期限：2026-12-31"
+      ],
+      "impactScope": "使用 Rocket Software Rocket Terminal Emulator 之組織環境。",
+      "migrationSteps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      ],
+      "aiEnriched": false,
       "diff": null,
       "comments": []
     },
