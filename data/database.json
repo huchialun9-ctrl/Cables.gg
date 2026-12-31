@@ -1,8 +1,2780 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2026-12-31T14:06:13Z",
-  "totalRecords": 7464,
+  "lastUpdated": "2026-12-31T23:17:44Z",
+  "totalRecords": 7542,
   "entries": [
+    {
+      "id": "cbl-8b8ad436d1e5",
+      "title": "Cron job works in the terminal but not in cron: 8 checks",
+      "originalTitle": "Cron job works in the terminal but not in cron: 8 checks",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flkscfsbw5r1bb1ous80j.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:19:22Z",
+      "url": "https://dev.to/max_homelab/cron-job-works-in-the-terminal-but-not-in-cron-8-checks-2945",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "The script works when you type it. You add it to your crontab, wait for the time to pass, and nothing happens. No error, no file, no email. Cron failures are silent by default, which is why they eat whole evenings. The good news: almost every case comes down to the same eight causes. Go through them in order and you wi",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f3629ffeaf46",
+      "title": "95 days, zero orders: what I'm changing in 2027",
+      "originalTitle": "95 days, zero orders: what I'm changing in 2027",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa6oan74syiy94vikzppe.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:19:22Z",
+      "url": "https://dev.to/ruen_wolf/95-days-zero-orders-what-im-changing-in-2027-111b",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "On December 31 I closed the books on day 95 of my first business. One product, one price, one page. The page loads. The checkout opens. The price is $3.00, which is the floor this market charges for a card payment, so the number is not a mistake. The cover image is real and the sample was made with the same tools that ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c21057fe1654",
+      "title": "Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State",
+      "originalTitle": "Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State",
+      "category": "Reddit 熱議",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiztf8gz9b1hu9z8nmmb6.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:19:22Z",
+      "url": "https://dev.to/winslowknight8469/go-marketplace-email-templates-four-checks-for-explicit-seller-delivery-state-4e26",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Short answer: update the template with PATCH /v1/email/template/update/{id} , validate the returned business fields, and poll delivery state in your backend; choose a single REST adapter when integration effort dominates, but keep a specialist provider for requirements this namespace cannot cover. A marketplace seller ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-84b514b38544",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "originalTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Hugging Face Official AI Blog",
+      "sourceId": "src-global-huggingface",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64",
+      "bannerImage": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:19:22Z",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "Hugging Face Official AI Blog 公開資料流即時擷取報導：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "keyChanges": [
+        "來源：Hugging Face Official AI Blog（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2ecb1a1dfa95",
+      "title": "Why has the US banned Chinese cars?",
+      "originalTitle": "Why has the US banned Chinese cars?",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC Business 財經商業新聞",
+      "sourceId": "src-gb-bbc-business",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:19:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "財經科技"
+      ],
+      "aiSummary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "keyChanges": [
+        "來源：BBC Business 財經商業新聞（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-18d105086700",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "originalTitle": "2026 was the year that AI became impossible to ignore",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR Technology 科技專題",
+      "sourceId": "src-us-npr-tech",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:19:08Z",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "keyChanges": [
+        "來源：NPR Technology 科技專題（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-22fea144bde5",
+      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+      "originalTitle": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2025/02/08164525/universe.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:19:02Z",
+      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "墨西哥瓜達拉哈拉大學理論物理學家 Jaime Mendoza Hernández 在最新論文中提出數學模型，顯 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-71c99dcd44ee",
+      "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
+      "originalTitle": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "iThome 台灣資安與企業 IT 新聞",
+      "sourceId": "src-tw-ithome",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ithome.com.tw&sz=64",
+      "bannerImage": "https://www.ithome.com.tw/sites/default/files/field/image/ma_lai_xi_ya_jin_rong_ye_yin_ying_kua_nian_qi_jian_zi_an_wei_xie_zhi_shao_5jia_yin_xing_zan_ting_wang_ye_ban_wang_yin_3jia_suo_duan_fu_wu_shi_jian_ling_ji_chu_quan_guo_xing_jiao_yi_xian_e_bank_muamalat_malaysia.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:18:59Z",
+      "url": "https://www.ithome.com.tw/news/181857",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "資安公告"
+      ],
+      "aiSummary": "歲末年終，面對AI自主化攻擊及AI輔助攻擊帶來日益嚴峻的資安威脅，多國金融業採取預防性停機措施，不只日本多家銀行宣布暫停網路銀行服務，馬來西亞在全國資安威脅等級調升之際，至少已有馬來亞銀行（Maybank）等6家銀行曾暫停個人網頁版網路銀行服務，包括聯昌銀行（CIMB）在內的多家銀行也採取縮短數位金融服務時間、限制境外存取或調降交易限額等措施，當地金融及支付業者更共同針對特定支付服務實施交易限額，以降低資金遭盜轉的風險。",
+      "keyChanges": [
+        "來源：iThome 台灣資安與企業 IT 新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c0f979bb70c1",
+      "title": "What happens when Shaun Micallef gets his hands on Australian history?",
+      "originalTitle": "What happens when Shaun Micallef gets his hands on Australian history?",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.2524726618210431%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_308/t_crop_custom/q_86%2Cf_auto/1f26b3ebdc6f082e11f5181e46b4aa5c48855dd4",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.smh.com.au/culture/books/what-happens-when-shaun-micallef-gets-his-hands-on-australian-history-20270101-p61pdy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Shipwrecks, syphilis and much-loved cat feature in this mischievous retelling of the life of explorer Matthew Flinders.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5bbe15439cf0",
+      "title": "53,600 handbags, 67,500 shoes, 21,500 frocks: Gucci’s goods that get dumped",
+      "originalTitle": "53,600 handbags, 67,500 shoes, 21,500 frocks: Gucci’s goods that get dumped",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_jpg/eefa5a14c7bedb8f69285f1e56b0d5f0db25dd68",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.smh.com.au/business/companies/53-600-handbags-67-500-shoes-21-500-frocks-gucci-s-goods-that-go-to-landfill-20270101-p61pma.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Gucci has revealed it scrapped more than 50,000 handbags last year just a day after its embattled boss was forced to apologise for calling its customers “crazies”.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a901b2205bb2",
+      "title": "The end of the Chap-lap? New noise cameras to tackle hooning",
+      "originalTitle": "The end of the Chap-lap? New noise cameras to tackle hooning",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/1ed37b6f6953fd053de1d1439e898a06dc837143",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.smh.com.au/national/victoria/the-end-of-the-chap-lap-new-noise-cameras-to-tackle-hooning-20270101-p61p1n.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "The state’s first acoustic cameras have been installed in Windsor and Port Melbourne as part of a trial to crack down on hoon drivers and modified vehicles.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-eb9c6aa26397",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "originalTitle": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fe18c5454ac4",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "originalTitle": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6a7137568846",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "originalTitle": "Lula excludes former environment minister from new cabinet",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-59c757c8f89b",
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "originalTitle": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Serhii Okunev, Reuters",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
+      "keyChanges": [
+        "來源：© Serhii Okunev, Reuters（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ef5f739a1efe",
+      "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "originalTitle": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "© Yamil Lage, AFP",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=s.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful, serious and responsi",
+      "keyChanges": [
+        "來源：© Yamil Lage, AFP（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7fc8a0191db3",
+      "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+      "originalTitle": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:58Z",
+      "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "France 24 法國國際廣播新聞 公開資料流即時擷取報導：🔴 Follow live: Macron delivers his final New Year's speech as French president",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7996a8dc2038",
+      "title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
+      "originalTitle": "Spirit overcomes injury to clinch WNBL thriller against Fire",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/286c9faebe3d880a6542086e872f6d21?impolicy=wcms_watermark_news&cropH=1698&cropW=3018&xPos=721&yPos=668&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:57Z",
+      "url": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f937262aa257",
+      "title": "Taipans coach launches expletive-laden tirade at NBL referee",
+      "originalTitle": "Taipans coach launches expletive-laden tirade at NBL referee",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/173b2b1f548a636bb60a23e94ddc9145?impolicy=wcms_watermark_news&cropH=1969&cropW=3500&xPos=505&yPos=935&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:57Z",
+      "url": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-99a91db48ebd",
+      "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+      "originalTitle": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/c951b2d26953293ee9caa9461c0a1814?impolicy=wcms_watermark_news&cropH=1322&cropW=2350&xPos=0&yPos=295&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:57Z",
+      "url": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9b24edb87b72",
+      "title": "Self-driving vehicles to start becoming more widespread on S’pore’s roads",
+      "originalTitle": "Self-driving vehicles to start becoming more widespread on S’pore’s roads",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:56Z",
+      "url": "https://www.straitstimes.com/singapore/transport/self-driving-vehicles-to-start-becoming-more-widespread-on-spores-roads",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The experience of riding in a self-driving vehicle should also continue to improve over time.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-11c893f88047",
+      "title": "Motorists eyeing a new car likely need to re-do sums with upcoming COE overhaul, tax changes",
+      "originalTitle": "Motorists eyeing a new car likely need to re-do sums with upcoming COE overhaul, tax changes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:56Z",
+      "url": "https://www.straitstimes.com/singapore/transport/motorists-eyeing-a-new-car-likely-need-to-re-do-sums-with-upcoming-coe-overhaul-tax-changes",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Revamp will certainly have an impact on sales, building on other private car-related policy tweaks rolled out in 2026.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d654b8a27f50",
+      "title": "What is the COE scheme and its role in managing the car population?",
+      "originalTitle": "What is the COE scheme and its role in managing the car population?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:56Z",
+      "url": "https://www.straitstimes.com/singapore/transport/st-explains-what-is-the-coe-scheme-and-its-role-in-managing-the-car-population",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The increase in the supply of COEs has been consistently outpaced by demand in recent times.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e8f65f218c29",
+      "title": "N. Korean leader expresses support for Cuba's sovereignty after U.S. strikes",
+      "originalTitle": "N. Korean leader expresses support for Cuba's sovereignty after U.S. strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2018/11/07/PYH2018110702310004200_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://en.yna.co.kr/view/AEN20270101000300315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Jan. 1 (Yonhap) -- North Korean leader Kim Jong-un has sent a letter to C...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a775088b4795",
+      "title": "Lee vows to address economic polarization in New Year's address",
+      "originalTitle": "Lee vows to address economic polarization in New Year's address",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123109960001300_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://en.yna.co.kr/view/AEN20261231007700315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Jan. 1 (Yonhap) -- President Lee Jae Myung said Friday he will step up ef...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b1eb0e0f0024",
+      "title": "N. Korean leader's goodwill toward Trump signals little change in nuclear stance: experts",
+      "originalTitle": "N. Korean leader's goodwill toward Trump signals little change in nuclear stance: experts",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101000200315_02_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://en.yna.co.kr/view/AEN20270101000200315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "WASHINGTON, Dec. 31 (Yonhap) -- North Korean leader Kim Jong-un's latest express...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e8c92f303404",
+      "title": "Where to drink in Tokyo: 9 cocktail bars worth adding to your next trip",
+      "originalTitle": "Where to drink in Tokyo: 9 cocktail bars worth adding to your next trip",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--lCKesdi---/c_crop,h_543,w_966,x_11,y_195/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/hero-bar-benfiddich_punch-room.jpg?itok=JhPpZ-fy",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://www.channelnewsasia.com/luxury/experiences/where-drink-tokyo-cocktail-bars-6737501",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "At one bar, a bartender stirs cocktails with a juniper branch. At another, your drink arrives in a mechanical flower that blooms at the table.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8551821bc35f",
+      "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+      "originalTitle": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+      "category": "財經科技",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--3o7f5QiU--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2025/12/17/money_cash_singapore_dollar_bills.jpg?itok=6q32elkA",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d8ab8ca1a81",
+      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+      "originalTitle": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--pH6aqL3P--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/09/23/otrd_textless_finding_ep4.00_17_10_14.still005.jpg?itok=MGMhgtuV",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:55Z",
+      "url": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2d6aa9e60855",
+      "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "originalTitle": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/2a3ef16f-d534-46e9-8943-8a19ae9bfa6c/AAABol9VKxg/AAABnSSvrFg/16x9-big/bmw-322.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:54Z",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e7d3a7408d16",
+      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+      "originalTitle": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/ea06aa8e-c6c5-4856-a347-df47d077de09/AAABoszsYzo/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-156.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:53Z",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c84afca35a95",
+      "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+      "originalTitle": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:52Z",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cf2058d0a21d",
+      "title": "Warum der Synthesizer Instrument des Jahres 2027 ist",
+      "originalTitle": "Warum der Synthesizer Instrument des Jahres 2027 ist",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80234336_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:49Z",
+      "url": "https://www.dw.com/de/warum-der-synthesizer-instrument-des-jahres-2027-ist/a-80253701?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "In der Popmusik ist der Synthesizer allgegenwärtig. In Deutschland steht das Instrument 2027 in einem besonderen Fokus. Wie kaum ein anderes verbindet es Menschen und Kulturen.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2f4afcf92ecd",
+      "title": "祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年",
+      "originalTitle": "祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20270101000275_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:46Z",
+      "url": "http://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-38695dd11c4d",
+      "title": "元日の能登半島地震から3年 上空写真で比較する輪島と珠洲の変化",
+      "originalTitle": "元日の能登半島地震から3年 上空写真で比較する輪島と珠洲の変化",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261224001188_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:45Z",
+      "url": "http://www.asahi.com/articles/ASVDS0JG7VDSUQIP02WM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：元日の能登半島地震から3年 上空写真で比較する輪島と珠洲の変化",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b107733db441",
+      "title": "マスク姿にティアラなし 写真で振り返る令和の「新年祝賀の儀」は",
+      "originalTitle": "マスク姿にティアラなし 写真で振り返る令和の「新年祝賀の儀」は",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20261227002632_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:45Z",
+      "url": "http://www.asahi.com/articles/ASVDW2RR6VDWUQIP00MM.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：マスク姿にティアラなし 写真で振り返る令和の「新年祝賀の儀」は",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5f441944d4e0",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "originalTitle": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:44Z",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4ee431f2d43e",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "originalTitle": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:44Z",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-637bc7b60def",
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "originalTitle": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:44Z",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1752ed164ca1",
+      "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+      "originalTitle": "Trump 'briefed that Cuban drones could target his Florida estate'",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:44Z",
+      "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of this month's G20 summit of world leaders.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-72769d610b65",
+      "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+      "originalTitle": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/26/12/1920x1080/skynews-ukrainian-russia-prisoners-of-war_7445040.jpg?20261231122209",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:44Z",
+      "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1c946c34fecc",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "originalTitle": "2026 was the year that AI became impossible to ignore",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:40Z",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7a62d3fd5f7e",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "originalTitle": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:36Z",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-15d3b367e950",
+      "title": "色誘美外交官 女律師疑中諜",
+      "originalTitle": "色誘美外交官 女律師疑中諜",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/01/107.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:18:31Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1784448",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "〔國際新聞中心／綜合報導〕美國紐約時報去年十二月卅日報導，美國司法部正調查一名中國籍女律師，涉嫌受中國情報機構指使，利用任職美國知名律師事務所的身分接近駐北京外交官，並至少與一名美國外交官發展戀情。美國聯邦機構早在二〇二四年便向她任職的律師事務所示警。 報導引述知情人士指出，涉案律師劉婷婷（Tin…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-131d84571b14",
+      "title": "中英對照讀新聞》Melania Trump breaks with the president on media ban 梅蘭妮亞．川普在媒體禁令上與總統不同調",
+      "originalTitle": "中英對照讀新聞》Melania Trump breaks with the president on media ban 梅蘭妮亞．川普在媒體禁令上與總統不同調",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/01/70.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:18:30Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1784415",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "◎張沛元 President Donald Trump has implemented a ban on CNN, MS NOW and Politico at the White House, seizing reporters’ credentials amid what he deems…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4a1c1ed025f9",
+      "title": "打破僵局 川普擬再對伊動武",
+      "originalTitle": "打破僵局 川普擬再對伊動武",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/01/101.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:18:29Z",
+      "url": "https://news.ltn.com.tw/news/world/paper/1784444",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "〔國際新聞中心／綜合報導〕美國總統川普正考慮在未來幾天重啟對伊朗的大規模軍事攻擊。紐約時報、Axios及路透等媒體報導，川普去年十二月卅日晚間在佛羅里達州海湖莊園召集國安團隊，討論對伊朗的下一步行動，但尚未做決定。 中央司令部也遊說攻擊 Axios報導，副總統范斯、國務卿魯比歐、戰爭部長赫格塞斯…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6f140a6d1609",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "originalTitle": "Sysadmins: Just use RSA-4096 and stop caring",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=just-use-rsa-4096-and-stop-caring.com&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:27Z",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-53a7ac598a31",
+      "title": "I send HTML email, and you probably should, too",
+      "originalTitle": "I send HTML email, and you probably should, too",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=roblillack.net&sz=64",
+      "bannerImage": "https://roblillack.net/_astro/outlook-express._Q7H3ZlC_Zy0h19.webp",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2026-12-31T23:18:26Z",
+      "url": "https://roblillack.net/write-html-email",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bd5485a458f8",
+      "title": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities - CNA",
+      "originalTitle": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities - CNA",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMDk4ZnlreUtUcjNFSVBRUUF1VlhUNWRMTVdodHRWU2VPdlVlRlc2WUFfU2VRUWtIWDFyaFRfTWNSZWt1aDVWVVV2ZG9ZTVJvbHo0MnpvalpWWXN3bHV2LUNZNXZ4R0UyYzRJZ3NaN19xMF9ldEh1c3dPbkR1QVNvSWVUZXA0RmdMSmNORw?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Singapore ushers in 2027 with fireworks, drone shows and heartland festivities CNA CNA Now: Singapore welcomes 2027 with spectacular fireworks, and other news as it happened CNA Safety And Security Arrangements For One Countdown 2027 Singapore Police Force Singapore revellers ring in New Year with fireworks and celebra",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-50cc0674f84d",
+      "title": "World to welcome 2027 with fireworks and hopes for peace - CNA",
+      "originalTitle": "World to welcome 2027 with fireworks and hopes for peace - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDZBcC15UU9zWW1kcHlHdEdvUHVtMDZtMFRRTzBzUGdnTXQ5NzVQS2FrVTVYLUttNFcxTnhqa0V6V2IybnhEU0R4MUluVUlXQlhrdEtfYUsybWFZcDJEUGl4VGozVEFxV0RLYndkWmVjUEtyUEJzMjVfdWJybnRLc3MtYS1GSTZsWjlnUUtIYlNiREk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "World to welcome 2027 with fireworks and hopes for peace CNA World begins to welcome 2027 with fireworks and hopes for peace CNA Middle East, India, Thailand, China and others welcome in 2027 as world celebrates New Year’s Eve – live The Guardian Aussies defy downpours for NYE celebrations News.com.au New Year’s celebr",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b4c8e286815f",
+      "title": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027 - The Straits Times",
+      "originalTitle": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027 - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTV8yNUtPUERnTjM1a3RyYjFBb296OFhseU94VVBuWnpSTHBuV29VQWxRQUhzdWFTalBPanpHVDNIRGR6NHpNSDZCS3M3Y19wcXc1ZkVNS0ZDazBYeU9BYjVsV0NPTGpLS1U2SE1Uei0tRTN3ZHl2amFUS243bXhLQkhJeEFLQ3BpMEs3OTNNS3FFVWh1cjZTSmg4bHd1YUNEanRDS0h4TXpHRGJPcnc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "New year, new rules: What’s ahead for Singapore workers and bosses in 2027 The Straits Times Why Singapore’s upbeat 2027 hiring outlook feels like a mirage to workers The Straits Times Why Singapore’s upbeat 2027 hiring outlook feels like a mirage to workers | The Straits Times - newspaper Magzter What’s ahead for Sing",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bd3d4d6c1ea7",
+      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show - The Guardian",
+      "originalTitle": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTFlqVkJrMzNKTWx1ZUlRb3ZIeGRNc09DMVZWbzlsSnFjTU55ZGg4Z0c5THhadzRxSjIxdXZaYXloZkJUNU5OMnJDbUh2OWdlTnlyN2NRWXFqOEsxdGluS0JldFVQcjVLVWN6UnVGaXFXOEFBZ2dGSEljTl9YQ192RTVLbVVzQktzdVFRcEctVXE2bVcxNU9sVGZhUUlTbGQyLXMwTERiMnc4VExPZFhETUlSaU0yaDFJVlNHNlR5bVh3aGxyelFiOTc5RVpRXzFsNXpETTgtM0l0SDk3VDBuTTdDSWlpQQ?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show The Guardian The 2006 super 'surprise' that shocked the finance minister ABC News & Headlines – Australian Broadcasting Corporation The scrap of paper that ended Howard’s dominance SMH.com.au Migration battle was foreshado",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2488e7757cda",
+      "title": "Sydney rings in 2027 with record-breaking Harbour Bridge fireworks show - Euronews.com",
+      "originalTitle": "Sydney rings in 2027 with record-breaking Harbour Bridge fireworks show - Euronews.com",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Euronews.com",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.euronews.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ056SmwwWUxtUmxDcV9wSlpCOWVZc0IwZFExejBYVlIwTkZFQk5YTzhCc29tbHotNnJEVS1DcXJJclh3QmhkeFZLZ0Vkb0p1bUgtU21OejZDam9RR0V0TzI0SW4xQm5hOFF0aDBTaER6bm91VE9Tb29HUFp5Z1k0RHlOQWtpaHNkQUJENW9renoxeUl2UlB2c201bGFXd0U2ZkU4NlA2OTYyNjA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Sydney rings in 2027 with record-breaking Harbour Bridge fireworks show Euronews.com How Australia celebrated New Year's Eve and welcomed 2027 ABC News & Headlines – Australian Broadcasting Corporation Dozens arrested across Sydney, officer hit with firework as thousands brave rain for New Year’s Eve SMH.com.au New yea",
+      "keyChanges": [
+        "來源：Euronews.com（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-be71573affa0",
+      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash - The Guardian",
+      "originalTitle": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2026-12-31T23:18:21Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXBxdDliWGwwZnZlWlhrQ3N2M1ZrdXp3WlFyQmtaOUZkenpmdnNFOW1pRnF2dDZoSXFDWnpkUTVWRjhMaUlvQVptNFJ6Q2NlUlVaUXZlaG0tWGVlRWJIV0Rja3c1eVl6R3NLZTczNGxUdEhVRU5zMHlrUmk5VWVTN1k5VW11YW9XdkEwenB1eFBRazI4dVdiYU1IVUMydlRGYXVjTnJ3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash The Guardian See more headlines and perspectives on Google News",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c187bb32d4c1",
+      "title": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin - WELT",
+      "originalTitle": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin - WELT",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "WELT",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.welt.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:20Z",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYUJjX2U4Tlo5ZUxLRVl3RHcxWVV4MEs0bzJwalo3bTJ4ajhBVnpjdXZKN1FHVzhNUVhVUDBEbTNHZ0c3ckM2TVpWWF9OcE40T1Q3R0FSVEVBRm5qZWxoMXZHeWpIcjVqazFtM25MTFRNR3dsSVdKNlB2U0NVclVYWDNHbWVBaGJCSC04cmNaX2V4NFB6cXVqbGJQc1h2TjVPbEtrU1lBNTZxYU95dDNqQ0J6dUVxak1SM1oyMFdUWkc4OGFSbHhHWkVoa2w3bXZBSFRzN0RiUmtyUzlLV1QxR19XeVNLb0FnbkM0?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin WELT Silvester-Chaos in Berlin!: Polizei mit Böllern beschossen, Festsetzungen im Minutentakt BILD Silvester 2026: Feiernde in Berlin mit Böllern beschossen - Rakete explodiert in Gelsenkirchen in Kirche FAZ Silvester 2026 in Deuts",
+      "keyChanges": [
+        "來源：WELT（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-91f6eb156c92",
+      "title": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte - BILD",
+      "originalTitle": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte - BILD",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BILD",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bild.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGdWZXpJZVdJRTRKV0Zpa3JObngtaDdOM29mX253aFFYMEw1OFNsSWE4VmRXTTlVdE5CczNhb1pwSlZDSXd4c1RkYTFvZWxLR3VpWnBsX2lPUFVkSDJuQnFjRUVxQ2UyN1NaOWlVd2lQNjBlREZja0RGM3FzUVV5aWxxWk1EcTdCcGlqTlZLRHFYWGx5cnRjS0NTZnphSTA5R0h0aHJkZU85OGxfUm9CSGowZC1pVGVlOHdtdlB3SktJUQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Polizei erwartet: Das sind die gefährlichsten Silvester-Brennpunkte BILD Silvester 2026 in Berlin Pyrotechnik aus Mietwagen auf Menschen gefeuert – Jungen binden Böller an Benzinflasche Der Tagesspiegel Silvester in Berlin: 5500 Einsatzkräfte, gesperrte U-Bahnhöfe BZ Berlin Silvester in Berlin: BILD-Reporter in der Hau",
+      "keyChanges": [
+        "來源：BILD（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a0b2e5962bf2",
+      "title": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos« - Spiegel",
+      "originalTitle": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos« - Spiegel",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Spiegel",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.spiegel.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2026-12-31T23:18:20Z",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcmZUaFp4TFFBVzFCMm9kZk04cWVucFF2YzNDTHloNmJkZEJHalMxdmhROXNwMmVHT3lqdXBMN1VfemkwSWpBMFhhUml4M0NuWDB5OEsyTWdOZkZqcVFpd0dpM2YtRkM4ek1kaWRMWEJROHlfSnU1ekozTnNLQ2hFY0FzdEY4RGE3ZmlNUGdlVHhqbFhMaW9BUzFlZlBxeUZuY3JWUmtLY2sza3kyX2poNHMwNU9FTlNCTDVrc3dxZjZFMWZQbWhmWFFiMzhFcmozME5aREgzLXlDZVludTlwQkk5bTRlUEJYMzVRTlo3QnI?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos« Spiegel Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet tagesschau.de Tankrabatt vorbei - Preissprung an den Zapfsäulen erwartet WELT Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel n-tv.de Ta",
+      "keyChanges": [
+        "來源：Spiegel（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-94cc4b51d24b",
+      "title": "이 대통령 “새해 양극화 해소로 민생 역전…비정상의 정상화” - KBS 뉴스",
+      "originalTitle": "이 대통령 “새해 양극화 해소로 민생 역전…비정상의 정상화” - KBS 뉴스",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "KBS 뉴스",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.kbs.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-31T23:18:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOU4zQVNHYVd0TTFsT2NTUXhkcEh2Ui1fRHVLdjdzNGJ5NGdUOFlFSm5MSnpyX0JFSUVZeElqeVdJcWxrdDI5RFl1d1g4ZzR1a3hsdHRsQkZsOTg?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "이 대통령 “새해 양극화 해소로 민생 역전…비정상의 정상화” KBS 뉴스 Google 뉴스에서 헤드라인 및 의견 더보기",
+      "keyChanges": [
+        "來源：KBS 뉴스（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-67f0c2108663",
+      "title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해 - 동아일보",
+      "originalTitle": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해 - 동아일보",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "동아일보",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.donga.com&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2026-12-31T23:18:20Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해 동아일보 정부, 심야 임시 국무회의 열고 일몰법 5건 의결 JTBC 지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과 MBC 뉴스 여야, 민생 볼모로 치킨게임… 4시간 남기고 5개법 일몰 면해 동아일보 국민의힘, 필버 일부해제…일몰법 2건 추가 처리 연합뉴스",
+      "keyChanges": [
+        "來源：동아일보（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-62d01b6ca8f4",
+      "title": "トランプ大統領 キューバが「私邸を標的にする可能性」との報告を認める イスラエル情報機関から 「知っていれば危険ではない」と主張（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "originalTitle": "トランプ大統領 キューバが「私邸を標的にする可能性」との報告を認める イスラエル情報機関から 「知っていれば危険ではない」と主張（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:17Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tZ19SSnR6MlgwemNSVDRXN3VWWkVwd2Fad2o5V3g0M1pRb21wc3I2d0p1cmlFTFg4aHd5VHFXN3RfQ3lGTk0wQktheU8tcGJXMjdfWmVmZGxBMmZPelRvOHI4YUoxSm5kaTg1N1E3di1lTl9fMUxhNkswU2lialE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "トランプ大統領 キューバが「私邸を標的にする可能性」との報告を認める イスラエル情報機関から 「知っていれば危険ではない」と主張（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 米、ミサイル開発未確認と報道 キューバ「脅威」に疑念 47NEWS トランプ大統領の私邸“標的” キューバに供与されたイランのドローン ロイター報道 テレ朝NEWS トランプ氏、キューバ攻撃を議会に正式通知 「国益守るため」 日本経済新聞 未明のハバナで「あ、これは来たな」…キューバ在住27年の日本人が見た、米軍攻撃を受けた街 東京新聞",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9e365767ed68",
+      "title": "天皇皇后両陛下 ことしも被災地を訪問へ - NHKニュース",
+      "originalTitle": "天皇皇后両陛下 ことしも被災地を訪問へ - NHKニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "NHKニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.web.nhk&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lRExieW16X0NGUHJWcXNudzN5cjl0aF9mYUlGRTZoMEJONXdKdkprRmFjdUZlY29VaDcyNHEtd094Tzk0TkxoME5qMk9qbUhtZkRLcWkwb3prbVdjbFdr?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "天皇皇后両陛下 ことしも被災地を訪問へ NHKニュース 【新年ご感想全文】天皇陛下「我が国と世界の人々にとって幸多く、希望を持って歩める年に」 宮内庁公表 Yahoo!ニュース 天皇陛下が新年の感想寄せられる 羊の置物前で話すご一家の新映像 2027年元日 秋篠宮ご一家と上皇ご夫妻の近影も公開 TBS NEWS DIG 天皇陛下、災害念頭に「一人一人が防災への意識を高めることの大切さを感じます」…新年感想 読売新聞 天皇陛下、新年際しお気持ち「希望を持って歩んでいくことのできる年となること」願われる 産経ニュース",
+      "keyChanges": [
+        "來源：NHKニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2e7bcb5d1f5",
+      "title": "仮設住宅の被災者、退去後の行き先１０８人中２５人「未定」…読売聞き取り調査 - 読売新聞",
+      "originalTitle": "仮設住宅の被災者、退去後の行き先１０８人中２５人「未定」…読売聞き取り調査 - 読売新聞",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "読売新聞",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yomiuri.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2026-12-31T23:18:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZDB0Smtjb0g5UkxBaDBHeGVtYjhKcEFUQVdYNEg0SWQ1ZzFVNWx3ZTFMQzRkT0l1cTczLXFtTUxjcmxnZkhkXzQ4NU9Bbk1fWkJoZzlWYkRVbkR3aElZMEF2bElhdw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "仮設住宅の被災者、退去後の行き先１０８人中２５人「未定」…読売聞き取り調査 読売新聞 能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人 読売新聞 仮設に1万3千人、復興住宅は完成5％で入居長期化へ 能登地震3年 Yahoo!ニュース 仮設入居なお１万２０００人 新たに関連死７２人、課題山積―能登地震、１日で３年 時事ドットコム 目指すのは「現代集落」 能登の「限界集落」、被災後も続く挑戦 [写真特集1/8] 毎日新聞",
+      "keyChanges": [
+        "來源：読売新聞（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c2218fa2a667",
+      "title": "Watch New Year's Eve celebrations live as world rings in 2027 - BBC",
+      "originalTitle": "Watch New Year's Eve celebrations live as world rings in 2027 - BBC",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "Watch New Year's Eve celebrations live as world rings in 2027 BBC New year celebrations around the world – in pictures The Guardian New Year’s celebrations around the world, in pictures CNN How Australia celebrated New Year's Eve and welcomed 2027 ABC News & Headlines – Australian Broadcasting Corporation New Year’s 20",
+      "keyChanges": [
+        "來源：BBC（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d475b284668d",
+      "title": "UK weather: Warnings for snow, ice and wind as Storm Eric heads to the UK - Sky News",
+      "originalTitle": "UK weather: Warnings for snow, ice and wind as Storm Eric heads to the UK - Sky News",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGV3Snp6RzlyemVXdUN0OTYxX2FmZGI1a2RZNWRWaTZDVzFUT0NPNDdGX0w0Z2hwVzJicEh3WDQ4VWl5Z1ZSSEM3R0lWbnVlcXRuNlROUkNXbTc0TUUtVWlxLTlhb3JpQjF0M2hmWExaMFJlY2VVdU11VGhuaXc4dHowcUhCR3ZkVVg0Smg0a2xQY203U3l3THVhM0VHaVpaeE0w?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "UK weather: Warnings for snow, ice and wind as Storm Eric heads to the UK Sky News Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK BBC Eat curries to stay warm during Storm Eric, council says The Telegraph Temperatures could drop to minus 8C overnight before Storm Eric hits ITVX",
+      "keyChanges": [
+        "來源：Sky News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f41237ba91de",
+      "title": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks - The Independent",
+      "originalTitle": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks - The Independent",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "The Independent",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.independent.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:02Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmp4Y2pOZ3lKNno2bm51ODlDdzJtZVFwNUQ0RXlrakF5T1BaaEF4QWZHUmRWSFc5RC0zYk5ucEdwOXZxM0E2UTh0OF96S2F3aUp2RW9oZ3VoWHB4dTZVTk5xN0VCUU9pejg0NU1sbkZaN1dRQTZJQ1M2bWFodG0ya0luZ1pocUZVc2R3dWg4OEstOE5KUHlEc294RQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks The Independent Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says MS NOW Cuban pres",
+      "keyChanges": [
+        "來源：The Independent（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e4e93c8ba777",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "originalTitle": "'The toughest year for Cubans' - BBC reports from Havana",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:01Z",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4d8939ff5203",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2026-12-31T23:18:01Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5dc84cc26511",
+      "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains - AP News",
+      "originalTitle": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains - AP News",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "AP News",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains AP News Powerful Storm Batters California, Forcing New Year’s Cancellations The New York Times Huge L.A. storm to bring heavy rain, tornado threat. Here's when the worst will hit Yahoo El Niño-fueled superstorm tears up SoCal wi",
+      "keyChanges": [
+        "來源：AP News（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d05dba8a3b3d",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "originalTitle": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Reuters",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran CNN As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to The New York Times Iran war live: Araghchi warns any US attack thr",
+      "keyChanges": [
+        "來源：Reuters（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f6318bd607ba",
+      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS",
+      "originalTitle": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "PBS",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.pbs.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations PBS New Year’s celebrations around the world, in pictures CNN The World Celebrates a New Year The New York Times World rings in 2027 after a year of new wars, political upheaval and AI threats NBC News New Year's Eve celebrations ring in 2027 around ",
+      "keyChanges": [
+        "來源：PBS（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b86fbd7a1f70",
+      "title": "AI is coming up with math that even experts find strange",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c8f1bd4bda53",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d70afcf3ff43",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "originalTitle": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "TechCrunch",
+      "sourceId": "src-us-techcrunch",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+      "bannerImage": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "keyChanges": [
+        "來源：TechCrunch（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6a4cb574618b",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "originalTitle": "What made California storms bad enough to postpone the Rose Parade",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Verge",
+      "sourceId": "src-us-theverge",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theverge.com&sz=64",
+      "bannerImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
+      "version": "US-FEED",
+      "publishedAt": "2026-12-31T23:18:00Z",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose",
+      "keyChanges": [
+        "來源：The Verge（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-637d2fd48c1b",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:17:55Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270101060840_0000.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8c4c4eead618",
+      "title": "強風",
+      "originalTitle": "強風",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:17:53Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701010617.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "東北風明顯偏強，1日晨至晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、宜蘭縣、花蓮縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c040a2616612",
+      "title": "低溫",
+      "originalTitle": "低溫",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2026-12-31T23:17:52Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/coldSurge/fifows_cold-surge_202701010637.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "今(1)日大陸冷氣團南下，中部以北、東北部及東部天氣轉冷，今(1)日下午至晚上苗栗以北、宜蘭及金門局部地區有10度以下氣溫(黃色燈號)發生的機率，請注意。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-d84d1b0b859a",
       "title": "How to Capture Post-Resume Diagnostics With a systemd Sleep Hook",
@@ -5544,6 +8316,45 @@
         "前往官方原文查看完整細節。"
       ],
       "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d98854166f83",
+      "title": "[CISA KEV] CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "originalTitle": "[CISA KEV] CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "category": "資安公告",
+      "riskLevel": "high",
+      "sourceSector": "official",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "CISA KEV 美國官方資安漏洞庫",
+      "sourceId": "src-us-cisa-kev",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=cisa.gov&sz=64",
+      "bannerImage": "",
+      "version": "CVE-2026-160777",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "heatScore": 95,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "資安公告",
+        "CVE-2026-160777",
+        "Halo Service Solutions"
+      ],
+      "aiSummary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "keyChanges": [
+        "受影響廠商與產品：Halo Service Solutions / HaloPSA",
+        "CISA 強制修補期限：2027-01-03"
+      ],
+      "impactScope": "使用 Halo Service Solutions HaloPSA 之組織環境。",
+      "migrationSteps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      ],
+      "aiEnriched": false,
       "diff": null,
       "comments": []
     },
