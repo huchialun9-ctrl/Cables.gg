@@ -1,8 +1,2744 @@
 {
   "schemaVersion": "2.0.0",
-  "lastUpdated": "2027-01-02T05:28:25Z",
-  "totalRecords": 7809,
+  "lastUpdated": "2027-01-02T13:16:41Z",
+  "totalRecords": 7885,
   "entries": [
+    {
+      "id": "cbl-c9bdd72a95d4",
+      "title": "No more trivial problems",
+      "originalTitle": "No more trivial problems",
+      "category": "API 變動",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Simon Willison Weblog (AI & Engineering)",
+      "sourceId": "src-global-simonw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:18:12Z",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "API 變動"
+      ],
+      "aiSummary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-",
+      "keyChanges": [
+        "來源：Simon Willison Weblog (AI & Engineering)（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d6439cc113d1",
+      "title": "When LLM Cost Trackers Count Audio Tokens but Miss Their Price",
+      "originalTitle": "When LLM Cost Trackers Count Audio Tokens but Miss Their Price",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F041jke2ai0fgds66z5em.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:18:12Z",
+      "url": "https://dev.to/linqiangmax/when-llm-cost-trackers-count-audio-tokens-but-miss-their-price-34gl",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "In a local replay of a gemini-3.1-flash-lite request with 10,000 input tokens (5,000 text, 5,000 audio) and 1,000 text output tokens ( B2 ), OpenLIT eb6bd93a with OpenTelemetry GenAI 1.4b0 recorded all 5,000 audio tokens on both the span and the OTel modality counters—and still priced all 10,000 inputs at the text rate",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-6f54385751c5",
+      "title": "Why New Memories Leak Into Old Questions",
+      "originalTitle": "Why New Memories Leak Into Old Questions",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcuotm4tz6mj28hiy3whi.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:18:12Z",
+      "url": "https://dev.to/everest_an/why-new-memories-leak-into-old-questions-317n",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "A memory search asked a very small question: \"deploy?\" Seven letters alone were not going to find the note from three weeks ago explaining why deploys are manual. So the search padded the question with words from whatever had been written in the last hour. The last hour is usually what you are working on, so it works. ",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-95d1b447ceb9",
+      "title": "The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil",
+      "originalTitle": "The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil",
+      "category": "Reddit 熱議",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "DEV Community 全球開發者社群",
+      "sourceId": "src-global-devto",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dev.to&sz=64",
+      "bannerImage": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgzoac45efcc32u2guxd.webp",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:18:12Z",
+      "url": "https://dev.to/lelabtechnique/the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-government-services-in-turmoil-2l6l",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "This article was first published in French: Le dark web cette semaine en France : 8 victimes revendiquées par 7 groupes, l'État dans la tourmente . From 25 December 2026 to 1 January 2027, 8 French victims were claimed on the dark web, by 7 different groups, including a brand-new one. In the press, the week was dominat",
+      "keyChanges": [
+        "來源：DEV Community 全球開發者社群（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-734aab28fe54",
+      "title": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
+      "originalTitle": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/28134457/ESA_European-Space-Agency.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:54Z",
+      "url": "https://technews.tw/2027/01/02/esa-approves-260-million-to-develop-europe-independent-spaceflight-capabilities/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "過去冷戰時代美國與蘇聯進行太空競賽，歐洲國家只是旁觀，如今中國也積極踏入太空，而美國則在民間企業太空探索領軍下 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1e968730406c",
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "originalTitle": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b2b289d63d1ee8addbf44a4/master/pass/The-Best-Gaming-Monitors-to-Buy-Right-Now.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:54Z",
+      "url": "https://www.wired.com/story/best-gaming-monitors/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0f8cc91f6dc5",
+      "title": "Exoskeletons Are Coming for Your Knees",
+      "originalTitle": "Exoskeletons Are Coming for Your Knees",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b169e2a800cc7e8616ba3ef/master/pass/vastnaut_04.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:54Z",
+      "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e8edbfb53c60",
+      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "originalTitle": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "WIRED 美國科技與數位文化",
+      "sourceId": "src-us-wired",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64",
+      "bannerImage": "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:54Z",
+      "url": "https://www.wired.com/story/best-handheld-vacuums/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "財經科技"
+      ],
+      "aiSummary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
+      "keyChanges": [
+        "來源：WIRED 美國科技與數位文化（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-b0082827a08a",
+      "title": "後巴菲特時代首戰告捷！波克夏 2026 漲 17.6% 完勝標普 500 與模仿者",
+      "originalTitle": "後巴菲特時代首戰告捷！波克夏 2026 漲 17.6% 完勝標普 500 與模仿者",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=finance.technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2024/07/18092631/shutterstock_2446113481.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:53Z",
+      "url": "https://finance.technews.tw/2027/01/02/barrons/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "股神巴菲特（Warren Buffett）辭世後，波克夏海瑟威（Berkshire Hathaway）正式邁入 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5a10c930c447",
+      "title": "「日行萬步」只是 60 年前廣告詞，哈佛研究揭穿戴裝置數字迷思：其實走 7,500 步就夠了",
+      "originalTitle": "「日行萬步」只是 60 年前廣告詞，哈佛研究揭穿戴裝置數字迷思：其實走 7,500 步就夠了",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "TechNews 科技新報",
+      "sourceId": "src-tw-technews",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=technews.tw&sz=64",
+      "bannerImage": "https://img.technews.tw/wp-content/uploads/2026/12/31113639/Woman-jogging-on-a-park-path-in-the-sunshine..jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:52Z",
+      "url": "https://technews.tw/2027/01/02/10000-steps-marketing-slogan-dont-replace-body-awareness/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "財經科技"
+      ],
+      "aiSummary": "Fitbit 等穿戴裝置以每日 10,000 步為目標，但這個數字並非來自醫學實驗室，而是源於 1965 年一 […]",
+      "keyChanges": [
+        "來源：TechNews 科技新報（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bbcb17c6e213",
+      "title": "Iran: US and Israel escalate war with major new strikes",
+      "originalTitle": "Iran: US and Israel escalate war with major new strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/b5e2ded2-06ac-11f2-90d3-59ec80bf33d0/w:1024/p:16x9/EN-IRAN-V2-00-03-59-08-Immagine002.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:49Z",
+      "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has reta",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0e16654ef7d2",
+      "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+      "originalTitle": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/9620c582-06a7-11f2-aef3-59ec80bf33d0/w:1024/p:16x9/EN-20270102-130118-130352-CS.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:49Z",
+      "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-12df880af3d9",
+      "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+      "originalTitle": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "France 24 法國國際廣播新聞",
+      "sourceId": "src-global-france24",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.france24.com&sz=64",
+      "bannerImage": "https://s.france24.com/media/display/55e748f0-06a8-11f2-836e-59ec80bf33d0/w:1024/p:16x9/capture-3b919433.jpg",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:49Z",
+      "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
+      "keyChanges": [
+        "來源：France 24 法國國際廣播新聞（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3d0a4f0a3e2b",
+      "title": "United Cup Highlights: Malečkova & Nouza (USA) v Sakkari & Tsitsipas (GRE)",
+      "originalTitle": "United Cup Highlights: Malečkova & Nouza (USA) v Sakkari & Tsitsipas (GRE)",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/fd5766631deb1b3113a772e33b8a33bb6df741c4",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.smh.com.au/sport/tennis/united-cup-highlights-maleckova-and-nouza-usa-v-sakkari-and-tsitsipas-gre-20270103-p61psl.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "The Sydney Morning Herald 雪梨晨鋒報 公開資料流即時擷取報導：United Cup Highlights: Malečkova & Nouza (USA) v Sakkari & Tsitsipas (GRE)",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d22d3f6a727c",
+      "title": "Greece powers past Czechia for 2-1 win",
+      "originalTitle": "Greece powers past Czechia for 2-1 win",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/292c881d91d46dbfdddb0a7068ec99762d073e9a",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.smh.com.au/sport/tennis/greece-powers-past-czechia-for-2-1-win-20270103-p61psk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Team Greece forces a tiebreaker and wins in front of a roaring Sydney crowd to take a 2-1 victory over Team Czechia on day two of the United Cup.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-80b45a8a2016",
+      "title": "Superquiz, Sunday, January 3",
+      "originalTitle": "Superquiz, Sunday, January 3",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Sydney Morning Herald 雪梨晨鋒報",
+      "sourceId": "src-au-smh",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.smh.com.au&sz=64",
+      "bannerImage": "https://static.ffx.io/images/$zoom_0.9805555555555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_242/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/24d8c9ba98147348592ea2ed292e48328b593d46",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.smh.com.au/national/superquiz-sunday-january-3-20270102-p61p9j.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "財經科技"
+      ],
+      "aiSummary": "Trivia buffs, test your knowledge with today’s interactive superquiz.",
+      "keyChanges": [
+        "來源：The Sydney Morning Herald 雪梨晨鋒報（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-a21b5ba792e9",
+      "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "originalTitle": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2259024305-1798892038.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-85c0d549be8f",
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "originalTitle": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6ae2f179-1793257849-1-1796652163.jpg?resize=1920%2C1312",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-d81fbc43b998",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "originalTitle": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Al Jazeera 國際新聞台",
+      "sourceId": "src-global-aljazeera",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=64",
+      "bannerImage": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517580-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878459.jpg?resize=1920%2C1440",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:48Z",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "國際焦點"
+      ],
+      "aiSummary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+      "keyChanges": [
+        "來源：Al Jazeera 國際新聞台（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f4e4fe825d43",
+      "title": "‘Thought we left this behind us in 2026’: S’poreans in Qatar hit by missile alerts, flight cancellations",
+      "originalTitle": "‘Thought we left this behind us in 2026’: S’poreans in Qatar hit by missile alerts, flight cancellations",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:47Z",
+      "url": "https://www.straitstimes.com/singapore/thought-we-left-this-behind-us-in-2026-sporeans-in-qatar-hit-by-missile-alerts-flight-cancellations",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "Life mostly carried on as usual, said Singaporeans that The Straits Times spoke to.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cbb60361ff7b",
+      "title": "Fire breaks out again at Tampines block, one year after blaze at another floor",
+      "originalTitle": "Fire breaks out again at Tampines block, one year after blaze at another floor",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:47Z",
+      "url": "https://www.straitstimes.com/singapore/fire-breaks-out-again-at-tampines-block-one-year-after-blaze-at-another-floor",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "The Jan 2 fire happened on the 10th floor while the fire a year ago broke out on the fifth floor in the same block.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c8d99fd3d9ab",
+      "title": "Man, 29, found dead in Sembawang River near Woodlands Avenue 10",
+      "originalTitle": "Man, 29, found dead in Sembawang River near Woodlands Avenue 10",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-straitstimes",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:47Z",
+      "url": "https://www.straitstimes.com/singapore/man-29-found-dead-in-sembawang-river-near-woodlands-avenue-10",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "國際焦點"
+      ],
+      "aiSummary": "A video of the incident on RedNote shows police officers along the canal beside Woodlands Avenue 10.",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-59a2cff1e266",
+      "title": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
+      "originalTitle": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "ABC News 澳洲廣播公司新聞",
+      "sourceId": "src-au-abc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.abc.net.au&sz=64",
+      "bannerImage": "https://live-production.wcms.abc-cdn.net.au/1063791258000b414bbc8548fe6c17ff?impolicy=wcms_watermark_news&cropH=1905&cropW=3387&xPos=699&yPos=0&width=862&height=485&imformat=generic",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:47Z",
+      "url": "https://www.abc.net.au/news/2027-01-02/pat-cummins-part-of-sandpapergate-open-forum/107551636",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering furore would have taken a toll on players, with Pat Cummins having now fronted the sport's truth forum.",
+      "keyChanges": [
+        "來源：ABC News 澳洲廣播公司新聞（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-587a63a525f7",
+      "title": "(3rd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran",
+      "originalTitle": "(3rd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102001253320_01_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://en.yna.co.kr/view/AEN20270102001253320",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Jan. 2 (Yonhap) -- South Korea's industry ministry said Saturday it is co...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-2a5ca58a3ad6",
+      "title": "(3rd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+      "originalTitle": "(3rd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102000953315_05_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://en.yna.co.kr/view/AEN20270102000953315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Jan. 2 (Yonhap) -- South Korea is taking steps to ensure the safety of so...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-adcd1b206dcb",
+      "title": "(2nd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+      "originalTitle": "(2nd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yonhap News 韓國聯合通訊社",
+      "sourceId": "src-kr-yonhap",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=en.yna.co.kr&sz=64",
+      "bannerImage": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102000952315_05_i_P2.jpg",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://en.yna.co.kr/view/AEN20270102000952315",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "SEOUL, Jan. 2 (Yonhap) -- South Korea is taking steps to ensure the safety of so...",
+      "keyChanges": [
+        "來源：Yonhap News 韓國聯合通訊社（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8d58696d22c1",
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "originalTitle": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--3k3MQb__--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/2027-01-02t103033z_275118396_rc23kpahjofi_rtrmadp_3_iran-crisis.JPG?itok=_26Bsay3",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator.",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e2c55fe4e2af",
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "originalTitle": "Middle East ports order vessels to leave after Iran threats",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--UY5HlIAB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-16T020042Z_1_LYNXNPEMAF05O_RTROPTP_3_CLIMATE-COP31.JPG?itok=nkz3zR_L",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Middle East ports order vessels to leave after Iran threats",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4d279ef3117a",
+      "title": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+      "originalTitle": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA 亞洲新聞台新加坡",
+      "sourceId": "src-sg-cna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "https://dam.mediacorp.sg/image/upload/s--3Deqmpjy--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-02T122428Z_2_LYNXMPEN010GA_RTROPTP_3_SOCCER-ZAF-SALES.JPG?itok=EGWnPEJ3",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:46Z",
+      "url": "https://www.channelnewsasia.com/sport/strikers-death-another-blow-overshadowing-breakthrough-success-african-champions-sundowns-6746766",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "CNA 亞洲新聞台新加坡 公開資料流即時擷取報導：Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+      "keyChanges": [
+        "來源：CNA 亞洲新聞台新加坡（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-79bf6f65dbcc",
+      "title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+      "originalTitle": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/c545acbf-c0a9-4046-a3dd-a183dbf2c3ba/AAABotZCBcU/AAABnSSvrFg/16x9-big/csu-logo-111.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:44Z",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f5e98826f2a0",
+      "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+      "originalTitle": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/a9d33043-ab17-4b78-a9e6-1dfec4800940/AAABotYFJ7U/AAABnSSvrFg/16x9-big/friedrich-merz-574.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:44Z",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-629509aaac07",
+      "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+      "originalTitle": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "ARD Tagesschau 德國公共新聞",
+      "sourceId": "src-de-tagesschau",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tagesschau.de&sz=64",
+      "bannerImage": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1280",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:43Z",
+      "url": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+      "keyChanges": [
+        "來源：ARD Tagesschau 德國公共新聞（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ad3bca77a1bb",
+      "title": "Russland und Ukraine nehmen Kampfhandlungen wieder auf",
+      "originalTitle": "Russland und Ukraine nehmen Kampfhandlungen wieder auf",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "https://static.dw.com/image/80334782_6.jpg",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:42Z",
+      "url": "https://www.dw.com/de/russland-und-ukraine-nehmen-kampfhandlungen-wieder-auf/a-80334889?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Die Neujahrs-Waffenruhe ist vorbei. In der Ukraine wurde umgehend Luftalarm ausgelöst. In wenigen Tagen soll es eine weitere Feuerpause geben.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-792abc2c9b7c",
+      "title": "d-you: Deutschlands nächster Digitalisierungsschritt",
+      "originalTitle": "d-you: Deutschlands nächster Digitalisierungsschritt",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:42Z",
+      "url": "https://www.dw.com/de/d-you-deutschlands-nächster-digitalisierungsschritt/a-80335104?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Andere Länder sind in Sachen Digitalisierung schon weiter. Nun zieht Deutschland nach: mit der digitalen Brieftasche fürs Handy.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-e383978fcd71",
+      "title": "高校生ら58人が集団食中毒 大阪市、弁当調理した飲食店を営業停止",
+      "originalTitle": "高校生ら58人が集団食中毒 大阪市、弁当調理した飲食店を営業停止",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20270102002576_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:41Z",
+      "url": "http://www.asahi.com/articles/ASW122VGGW12PTIL003M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：高校生ら58人が集団食中毒 大阪市、弁当調理した飲食店を営業停止",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f78052da2eb8",
+      "title": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+      "originalTitle": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutsche Welle 德國之聲",
+      "sourceId": "src-de-dw",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:41Z",
+      "url": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-rdf",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
+      "keyChanges": [
+        "來源：Deutsche Welle 德國之聲（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8ba97cf4cab8",
+      "title": "JALマイレージ会員に不審なメール 同社が注意呼びかけ",
+      "originalTitle": "JALマイレージ会員に不審なメール 同社が注意呼びかけ",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20270102003493_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:40Z",
+      "url": "http://www.asahi.com/articles/ASW1244VZW12UTIL007M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：JALマイレージ会員に不審なメール 同社が注意呼びかけ",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ac63a8f4e707",
+      "title": "北日本から東日本で大雪 Uターンにも影響 立ち往生で70代死亡",
+      "originalTitle": "北日本から東日本で大雪 Uターンにも影響 立ち往生で70代死亡",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "朝日新聞 Asahi Shimbun",
+      "sourceId": "src-jp-asahi",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asahi.com&sz=64",
+      "bannerImage": "https://imgopt.asahi.com/ogp/AS20270102002888_comm.jpg",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:40Z",
+      "url": "http://www.asahi.com/articles/ASW1236T6W12UTIL006M.html?ref=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "國際焦點"
+      ],
+      "aiSummary": "朝日新聞 Asahi Shimbun 公開資料流即時擷取報導：北日本から東日本で大雪 Uターンにも影響 立ち往生で70代死亡",
+      "keyChanges": [
+        "來源：朝日新聞 Asahi Shimbun（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-5d7824b1369b",
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "originalTitle": "What to do if you're having trouble getting your estrogen patch",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:39Z",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4fdfda3f721b",
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "originalTitle": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:39Z",
+      "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-094dd03be44a",
+      "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+      "originalTitle": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-canada-pipeline-scroll-01-ktbl/29int-canada-pipeline-scroll-01-ktbl-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:39Z",
+      "url": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ee133fa6feed",
+      "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+      "originalTitle": "India’s Darjeeling Tea Faces an Uncertain Future",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The New York Times 紐約時報國際版",
+      "sourceId": "src-us-nyt",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.nytimes.com&sz=64",
+      "bannerImage": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-india-darjeeling-01-mqcp/30int-india-darjeeling-01-mqcp-mediumSquareAt3X.jpg",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:39Z",
+      "url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+      "keyChanges": [
+        "來源：The New York Times 紐約時報國際版（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-9e2e37370b7c",
+      "title": "Avalanches kill at least 72 in remote part of Kashmir",
+      "originalTitle": "Avalanches kill at least 72 in remote part of Kashmir",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Sky News 英國天空新聞台",
+      "sourceId": "src-gb-sky",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.sky.com&sz=64",
+      "bannerImage": "https://e3.365dm.com/27/01/1920x1080/skynews-indian-kashmir-avalanche_7446173.jpg?20270102101500",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:39Z",
+      "url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said.",
+      "keyChanges": [
+        "來源：Sky News 英國天空新聞台（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f405d902ad25",
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "originalTitle": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:35Z",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-3a0d46893e88",
+      "title": "Trump to hold news conference on renewed attacks on Iran",
+      "originalTitle": "Trump to hold news conference on renewed attacks on Iran",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR News 美國公共廣播新聞",
+      "sourceId": "src-us-npr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:17:31Z",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+      "keyChanges": [
+        "來源：NPR News 美國公共廣播新聞（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-201bcecd3048",
+      "title": "中東航運危機升高！美軍暫停護航 伊朗威脅擴及波斯灣、阿曼灣碼頭",
+      "originalTitle": "中東航運危機升高！美軍暫停護航 伊朗威脅擴及波斯灣、阿曼灣碼頭",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690405_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:27Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5690405",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國、以色列再度對伊朗發動大規模空襲後，全球能源運輸命脈荷姆茲海峽航運風險再度升高，美軍已暫停協助船隻安全通過海峽，另一方面，伊朗對航運的威脅擴大到波斯灣和阿曼灣，警告這兩處海...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0d30aa7de39f",
+      "title": "跨年吃12顆葡萄拚好運卻先送醫？東京一天9人吃年糕慘噎住",
+      "originalTitle": "跨年吃12顆葡萄拚好運卻先送醫？東京一天9人吃年糕慘噎住",
+      "category": "國際焦點",
+      "riskLevel": "high",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/php6z383x.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:25Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5690386",
+      "heatScore": 86,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "在台灣，有人響應西班牙過年「吃12顆葡萄」轉運，結果幸運還沒到先送醫。日本正值新年期間，東京都內光是今天（2日）就有9人吃年糕卡喉嚨緊急送醫，東京消防廳呼籲民眾多加留意。 ...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fb4127da388e",
+      "title": "伊朗最高領袖生死未明 社群帳號發文祈求勝利",
+      "originalTitle": "伊朗最高領袖生死未明 社群帳號發文祈求勝利",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "自由時報 LTN 國際新聞",
+      "sourceId": "src-tw-ltn",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.ltn.com.tw&sz=64",
+      "bannerImage": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690433_1_1.jpg",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:17:24Z",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5690433",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "美國、以色列1日對伊朗發動新一輪大規模空襲，伊朗最高領袖穆吉塔巴（Mojtaba Khamenei）生死未明。不過，穆吉塔巴的社群帳號2日上午發布新貼文，內容提到祈求勝利，但是...…",
+      "keyChanges": [
+        "來源：自由時報 LTN 國際新聞（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-25845dbe07fb",
+      "title": "Thunderbolt: a runtime for the Bolt scripting language",
+      "originalTitle": "Thunderbolt: a runtime for the Bolt scripting language",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sr.ht&sz=64",
+      "bannerImage": "",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:22Z",
+      "url": "https://sr.ht/~sircmpwn/thunderbolt/",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "You can find the actual announcement post with some web searching: it’s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got “tired” of the proletarian dissent and banned the creator’s domain: Url is from banned origin drewdevault.com: I'm tired of merging hot takes, or cleaning up after ",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-fae3b56d7245",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "originalTitle": "Blood language: More sweat and tears than proper benchmarking",
+      "category": "Reddit 熱議",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GLOBAL",
+      "countryName": "全球跨國",
+      "region": "全球",
+      "originalLanguage": "EN",
+      "sourceName": "Lobsters & Reddit 開發者熱議",
+      "sourceId": "src-global-community",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "bannerImage": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "version": "GLOBAL-FEED",
+      "publishedAt": "2027-01-02T13:17:21Z",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GLOBAL",
+        "Reddit 熱議"
+      ],
+      "aiSummary": "Comments",
+      "keyChanges": [
+        "來源：Lobsters & Reddit 開發者熱議（全球跨國）"
+      ],
+      "impactScope": "關注 全球跨國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-008c4891c749",
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks - The Guardian",
+      "originalTitle": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks - The Guardian",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Guardian",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:18Z",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb1h2RzhDQnFqNHFxUzlka2RpZGdpWV8zWVdvYzgwc2R5UnFrMm9oMzhUd0xrVzQzV0YyUlRXVm56RjRYN0d2b2RBbVNub0ZaYnNod3pzdTQ5TGt0Vms4SmVteDZzeEVSR0hjNjBpQnh0dUdMNk1VWlZzRGh3LWhjcjIwcGpPamR5Wk5FUW9NVXl5U1NCR3F2Wnp4RlJSVnhfbmc2LTdlVTRtdUhDVkFvTC1Sb0hSeDBnTjJwb3dKdF91Y3l4V2ozXzEydXlQZ0lhRk9yU3I0dnFiWnA1dXZYWENUS2hMdXBKWHlkOWpRejN1b0ZmRGNOOTVB?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks The Guardian Iran's Supreme Leader targeted in fresh attacks, US President says ABC News & Headlines – Australian Broadcasting Corporation US-Israeli airstrikes provoke missile attacks by Iran on multiple targets ",
+      "keyChanges": [
+        "來源：The Guardian（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-54364daff775",
+      "title": "‘Like Call of Duty’: Brothel crime scene as armed police storm strip - The Daily Telegraph",
+      "originalTitle": "‘Like Call of Duty’: Brothel crime scene as armed police storm strip - The Daily Telegraph",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Daily Telegraph",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dailytelegraph.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:18Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM25TbXQ1eTJfT0tZTXpCRUhNMkk3d2w0b3JoNTBCYUtuMVBtYVJmQ1ZOekJPbUZMeGd4Rk5Oam9odERVZXVSREFWZGVtekVPLTl0LVdib2MteXUwNFRISi1MRm93b3RIV0p0RXdza3dJTzVKNnY0QjhHT2hfcHBKaUwxVDMtU0dzVnlxSUNtSUZPVk9xX0tHR3RvV21KbVpNXzN2WmNKM0JqNU5SbnJZdG5fcFhqQTdHcDZSSUtrUEtQM0F0QVNldmtNeDduc21GVnBHS1d6aDVPeVNXcTBvVEREM01PNnVsem1QU3RybHJFZ2l0N25WOHJBLS0?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "‘Like Call of Duty’: Brothel crime scene as armed police storm strip The Daily Telegraph",
+      "keyChanges": [
+        "來源：The Daily Telegraph（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-21602e35e755",
+      "title": "WA manhunt ends with wild police confrontation - News24",
+      "originalTitle": "WA manhunt ends with wild police confrontation - News24",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "AU",
+      "countryName": "澳洲",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "News24",
+      "sourceId": "src-au-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.news24.com.au&sz=64",
+      "bannerImage": "",
+      "version": "AU-FEED",
+      "publishedAt": "2027-01-02T13:17:18Z",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQ2dLdzdDVzNtQnhlUHVDd1habU1jR2JlLW9HbGJWenNNcThpcG0tSE51a2FRR3hLekpEaTdwYzc4Y1lCdnFoNmtFWmRaQ2x5c0tjRE83ZzdjT0stb1FWejE4UVBYWVJoNGlGZFRISEZUWFZoUHFuRGM1Rktmc3AzWUg5aUw3Rm9SYkpheWpQalFBelp4ZThwZmluVXNfa1htU0pzWnlNa292VjJZQ2pzU0MxbjVwUDE4LWVvbjR6eUN3RC1MRWMzVmtTa2VLTHgzYWNHWE9ZaFhTVjF0WHRPQmpnRTlVMHNxdVJqTlZzdnhrWk1MQ2ptSUJWcVd6Q0hyTm5iMFRFSy16cWdIWEd2MFZIVEE3Sk05ZVV5c2VyS09LZ1k?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "AU",
+        "國際焦點"
+      ],
+      "aiSummary": "WA manhunt ends with wild police confrontation News24 Community in shock, arrest video released after woman killed in random attack ABC News & Headlines – Australian Broadcasting Corporation Tristan Lemuel Archer: Alleged killer leaves locals shaken after Wheatbelt rampage on Dumbleyung-Wagin Road The West Australian M",
+      "keyChanges": [
+        "來源：News24（澳洲）"
+      ],
+      "impactScope": "關注 澳洲 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-c6af224d0e6b",
+      "title": "Nahost - US-israelische Großoffensive gegen den Iran - Iran fliegt Gegenangriffe auf Israel und Golfstaaten - Deutschlandfunk",
+      "originalTitle": "Nahost - US-israelische Großoffensive gegen den Iran - Iran fliegt Gegenangriffe auf Israel und Golfstaaten - Deutschlandfunk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutschlandfunk",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.deutschlandfunk.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbGxtUEtaUjVhZmtiWXFUM0dhM2VHdFdtUmJuSXE1ZVoyQXptdWR0UklzdWZHOVdFX0RBTTRHOGJ5V3RnX3hOdjkzLXJlSTg4VzZvLTF1Z1ZtNElHTVgxcGRvUGJYV05XZVVHa1NuR3ZHSlNlb3FTU19ZYmNPNXk2aEtfS3FfamY1amx5dXlEQWEyT2RYVnZNaHowN3Q2QV9ZZmhqSEZYVjBrLWZlb2x6TXpmSkZISk01YmZwT1o5VldkQlJ3RTRVU0hyTlo3ZG9UNmFF?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nahost - US-israelische Großoffensive gegen den Iran - Iran fliegt Gegenangriffe auf Israel und Golfstaaten Deutschlandfunk \"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet tagesschau.de Trump: Iran will Horror-Droge Fentanyl als Waffe einsetzen BILD Militärschlag: USA werfen „Mutter aller Bombe",
+      "keyChanges": [
+        "來源：Deutschlandfunk（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ab45214e4c9f",
+      "title": "Nürnberg: Mann stirbt nach Schlag in Silvesternacht – Verdächtige festgenommen - Bayern - SZ.de - SZ.de",
+      "originalTitle": "Nürnberg: Mann stirbt nach Schlag in Silvesternacht – Verdächtige festgenommen - Bayern - SZ.de - SZ.de",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "SZ.de",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.sueddeutsche.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQmR2S1JEVFFvbnpxOHBRZjRuaG1jWmk0RjgwbFdBdS1TT29aOHpzZW5pLUxiUURwNlN2enZxc3k3UjVpWm94Q3RsZ3NDei1uOHVSR3dYUUxhbE84MkRadm1PODZ1MFNwVk9CaG5sUDlnc0NUVFd0QWJUZVpFeFZ5eXd0bDJacG5oQ09vWmFtNUd1TGp1UDBnbmNnS0ltbGxtMk9CdFRjUWVsMmJZdHBrbjBKXy16YlE?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Nürnberg: Mann stirbt nach Schlag in Silvesternacht – Verdächtige festgenommen - Bayern - SZ.de SZ.de Nürnberg: 48-Jähriger tot – vier Jugendliche gefasst WELT Nürnberg: Vier Jugendliche nach Angriff auf 48-Jährigen festgenommen BILD Mann nach Auseinandersetzung gestorben: Vier Festnahmen BR Gewalttat in Nürnberg: Juge",
+      "keyChanges": [
+        "來源：SZ.de（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-343563b6cfe9",
+      "title": "Mit Ausweisfunktion - Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt - Deutschlandfunk",
+      "originalTitle": "Mit Ausweisfunktion - Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt - Deutschlandfunk",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "DE",
+      "countryName": "德國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "Deutschlandfunk",
+      "sourceId": "src-de-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.deutschlandfunk.de&sz=64",
+      "bannerImage": "",
+      "version": "DE-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbi1GYjlhTnhJYzhNOUNkMFpOYlFfR0NXNzF0VzJjbWJQQVJodF9iQjk0dDB6MVphc0NFMElnR0lXZ3VaMXZRYWRFS1ZmMVFVT0dnRGFzOG5XbU5qVVIxMjJtbFhPQzJoY05YSlRpNG1kUHhkNHVjQ2M1M21SSEx4TzlOc2NQMUdtdGJjeWxwUXhodmFZVS01SnJlWXlLRG5FWVlZZ1U2Ukc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "DE",
+        "國際焦點"
+      ],
+      "aiSummary": "Mit Ausweisfunktion - Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt Deutschlandfunk Neue App \"d-you\" holt die EUDI-Wallet nach Deutschland: So kommt der Personalausweis aufs Handy WDR D-You-Wallet der Bundesregierung offiziell gestartet heise online Personalausweis und Führerschein: Was die neue ",
+      "keyChanges": [
+        "來源：Deutschlandfunk（德國）"
+      ],
+      "impactScope": "關注 德國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-bb3de2028475",
+      "title": "트럼프, 참모 등 만류에도 이란 공습 강행…지난 달 이스라엘과 비밀 합의 - 한겨레",
+      "originalTitle": "트럼프, 참모 등 만류에도 이란 공습 강행…지난 달 이스라엘과 비밀 합의 - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uN3FsYnREd1hvZUlxZDRxMzRZWWgtZ0NHZl9RNGRhazVZaWlyU0IzdVB5VG5rVFZfTm5GQ0RmQ2x1cEhPMHlPN3I1c0ZVMkdrVkQwR3pXekhydXhRRllKQjdUMUIzVDNWd1NNUjFXSQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "트럼프, 참모 등 만류에도 이란 공습 강행…지난 달 이스라엘과 비밀 합의 한겨레 中 \"공습 반대·규탄…군사수단으론 해결 못 해\" 마켓인 \"이란 외무장관, 美 공격에도 최고지도자 모즈타바 생존\" 조선일보 [美 이란공격 재개] 유럽, 양측에 \"대화로 문제 해결\" 촉구(종합) 연합뉴스 정부, 이란 공습 재개에 자원 수급 긴급 점검…휘발유 최고가격제 재도입 검토 전기신문",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-19970f7dc15c",
+      "title": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고 - 연합뉴스",
+      "originalTitle": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고 - 연합뉴스",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "연합뉴스",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.yna.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ONmVkb21pR2NBTVdRUXJ2Mi05QlBDcVVaTjdiQnNlS09NZExWOUpFTG5XMUZIME5IZjN6a1VpcUtKbzhNNGhHR3lPTGZ4UjNiWUFpMUY2S1o4TlXSAWBBVV95cUxOQTBDMlNVem85OGd2LVUyeFBOOFpyMHJzOFhnb3k4b0xqVmtqcG5PMjNQQkw5bWsteDhQX0NWaHI1UzEyYTdsT0l0M0xjNzFSUnZBOWtIOVlUVDEtaVA2dUk?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고 연합뉴스 “유조선 접안하면 공격”···이란, 페르시아만·오만해 진입 금지령[미, 이란 공습 재개] 경향신문 이란 지도부 “결사항전”…“원유 수송로 봉쇄” 다시 꺼내 KBS 뉴스 이란 \"美·동맹국 경제 마비시킬 것\"‥공격 확대 경고 MBC 뉴스 [美 이란공격 재개] 호르무즈 해협 긴장감 고조…에너지 위기 재점화 우려 연합뉴스",
+      "keyChanges": [
+        "來源：연합뉴스（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-374250210718",
+      "title": "내일도 최저 영하 15도 ‘꽁꽁’…오후엔 전국 곳곳 ‘눈 소식’ - 한겨레",
+      "originalTitle": "내일도 최저 영하 15도 ‘꽁꽁’…오후엔 전국 곳곳 ‘눈 소식’ - 한겨레",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "KR",
+      "countryName": "韓國",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "한겨레",
+      "sourceId": "src-kr-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.hani.co.kr&sz=64",
+      "bannerImage": "",
+      "version": "KR-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mdzNxRXJuSk5ReGViMnVDSTFqNUtiSXNYY1BtdnJMaE8tSHJTOEtsWjVYZHdSbmhROFk5eHAxSnJxbFRudVI2YV9TbnlNNEN0V21IaDdjTlFIbUZPeTZ6Y3JPeHZvZjBaUFBmZ2tZbUFuZw?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "KR",
+        "國際焦點"
+      ],
+      "aiSummary": "내일도 최저 영하 15도 ‘꽁꽁’…오후엔 전국 곳곳 ‘눈 소식’ 한겨레 한파 속 서해안 많은 눈…내일 수도권에도 최대 7cm KBS 뉴스 [내주날씨] 영하권 추위 이어져…월·화요일 곳곳에 눈 연합뉴스 \"롱패딩 당분간 못 벗겠네\"…다음 주 아침 최저 영하 13도 이데일리 [국제포토] 동장군과 꿈나무 국제뉴스",
+      "keyChanges": [
+        "來源：한겨레（韓國）"
+      ],
+      "impactScope": "關注 韓國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-cd4838c0ebc2",
+      "title": "US’ use of Mother of All Bombs against Iran risks another sort of MOAB – Mother of All Blunders - The Straits Times",
+      "originalTitle": "US’ use of Mother of All Bombs against Iran risks another sort of MOAB – Mother of All Blunders - The Straits Times",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "The Straits Times",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.straitstimes.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN0JuTldFdDRERkRLNjJIRmJUOWZqT2N0bWIzc2ZaZTR4d2FZd2ZSMlp5Rk1odTM5Y1dIS0t4LW1pNzVOTGMtZ3ZmN0R0SUQ1dVZ1ODY1QkJ6bGwtdWNPSzQwa2tUbDhTOWVvU21DOVQwaDdTU3pEZ3ZOdkxMSGx1V0twemQ3dnVDSlBHMGp1TXVDekVnODlCYUZDX0ltdWlQcFdLcmJRbDRqYW5vMlBrTExBQXY2MkJ3Z1BvNE1qeWw2NDFa?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "US’ use of Mother of All Bombs against Iran risks another sort of MOAB – Mother of All Blunders The Straits Times A look at the ‘mother of all bombs’ that the US military says it used against Iran CNA Tehran retaliates with strikes across Middle East after US, Israel launch new strikes DW.com Iran targets at least 7 co",
+      "keyChanges": [
+        "來源：The Straits Times（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-7c0a3fe0e7e5",
+      "title": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving - CNA",
+      "originalTitle": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy1uMjBIU0FSckRvVG1WLURhWURJV0pWV0d6ZlJJWTFsRm44cG1PWmlDOUFQUWJFZFJtWnJKUHA1OXJObTdwdHRMTkxHVWdKYjNaazhBRlN3QktlS1JxajhxM0Z2WVZYMEpRZnQwZlhyNkpNbjJtcTVvNDBCTTYzeUxFLVVGQWpDeXZ3a2xrUkhNZzBPcU95S0I0R2xYYlFDVXc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving CNA MFA urges Singaporeans to defer all travel to Middle East; urges restraint by all parties The Straits Times Singapore urges citizens to defer travel to Middle East as fighting resumes 联合早报 Singapore ‘deeply conc",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-ce4a87a32483",
+      "title": "Snap Insight: An impatient Trump keeps giving Iran fewer reasons for restraint - CNA",
+      "originalTitle": "Snap Insight: An impatient Trump keeps giving Iran fewer reasons for restraint - CNA",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "SG",
+      "countryName": "新加坡",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "CNA",
+      "sourceId": "src-sg-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.channelnewsasia.com&sz=64",
+      "bannerImage": "",
+      "version": "SG-FEED",
+      "publishedAt": "2027-01-02T13:17:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2o4ekhjS2tkaE9nSkpZMHJneWZGbUx3NFlWOXB4NDNvbE0yVGZkNWNER2FBbTJKRmRyOFZUQ1BSdjdyS3o4b0JvTEFHM1AxQzZIY2VMQ0NWYU94VXJ0UEpSTTYxTEZOU3ZLem1vY1I2bXdHdDZFLXBzbHhYcVE0NG5DaWc4NWxsMHlfendlbEU3OTJHVGJwMlh5d1d6RVR5cGc?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "SG",
+        "財經科技"
+      ],
+      "aiSummary": "Snap Insight: An impatient Trump keeps giving Iran fewer reasons for restraint CNA Donald Trump doubles down on the war that cost him Congress CNA Why Trump’s renewed attack on Iran’s leadership is a huge gamble The Guardian Analysis: Trump reignites Iran war and readies for fight with Congress BBC The road back to war",
+      "keyChanges": [
+        "來源：CNA（新加坡）"
+      ],
+      "impactScope": "關注 新加坡 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f517e32fcb28",
+      "title": "首相 イラン巡り「国際法尊重を」 - Yahoo!ニュース",
+      "originalTitle": "首相 イラン巡り「国際法尊重を」 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:15Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yTDI3WFFyb3U1dk1LQmxjN3Y4N29rc09BV0xfQ0xpU1ZqemU0V1RTbmUxbEo5U1FBYW04d2ozTDM5T21adVdya0FFZGt4ZkRK?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "首相 イラン巡り「国際法尊重を」 Yahoo!ニュース 米イスラエル、イランに大規模攻撃（時事通信） Yahoo!ニュース 【ライブ配信予定】トランプ大統領が会見へ イラン攻撃再開 NHKニュース 米、イランの島に「全ての爆弾の母」を投下 中央軍が映像公開 CNN.co.jp イラン・モジタバ師の安否不明、最高幹部は殺害か…大規模攻撃したトランプ米大統領「これ以上交渉したくない」 読売新聞",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-64962752d411",
+      "title": "福島県で記録的な大雪 福島・新潟周辺など日本海側は3日朝にかけて大雪ピーク(気象予報士 日直主任) - tenki.jp",
+      "originalTitle": "福島県で記録的な大雪 福島・新潟周辺など日本海側は3日朝にかけて大雪ピーク(気象予報士 日直主任) - tenki.jp",
+      "category": "財經科技",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "tenki.jp",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=tenki.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:15Z",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zZGhxUWpZWEdXUWEzX1gtZE5Ya0RTdFdtWjVBOHhjMGJIS09PeTRyNUhGMUpGNW91SFZuaHp5Vi1qOVBWMEE1UXNGZU1PdDJzWjZ1U3BZX21yVk9YRm5Pd1I1enFILVFBTHc?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "福島県で記録的な大雪 福島・新潟周辺など日本海側は3日朝にかけて大雪ピーク(気象予報士 日直主任) tenki.jp 日本海側 3日朝にかけ大雪ピーク Yahoo!ニュース 福島県に「短時間大雪」の気象防災速報 交通影響に厳重警戒 NHKニュース ＜更新＞通行止め解除 国道49号と磐越道の一部区間 福島民報デジタル 北日本などで大雪、３日も東北や北陸などで「警報級」大雪の恐れ…気象庁「交通への影響に注意を」 au Webポータル",
+      "keyChanges": [
+        "來源：tenki.jp（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-1e1ebe22520d",
+      "title": "「車内で人が死んでいるようだ」北海道稚内市の国道で雪に埋もれた車 助手席に70代男性の遺体 車のマフラーは雪で埋没 - Yahoo!ニュース",
+      "originalTitle": "「車内で人が死んでいるようだ」北海道稚内市の国道で雪に埋もれた車 助手席に70代男性の遺体 車のマフラーは雪で埋没 - Yahoo!ニュース",
+      "category": "財經科技",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "JP",
+      "countryName": "日本",
+      "region": "亞太",
+      "originalLanguage": "EN",
+      "sourceName": "Yahoo!ニュース",
+      "sourceId": "src-jp-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=64",
+      "bannerImage": "",
+      "version": "JP-FEED",
+      "publishedAt": "2027-01-02T13:17:15Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bzdsMy1FRUdESGV6aFRSc3RUSXBTblNEN2hXbnkxR3RQQW52RGJuQXBwS0NWRG8wZWxDVjVlV2FOZDcyRHZ1SGVTOENGNlFC?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "JP",
+        "財經科技"
+      ],
+      "aiSummary": "「車内で人が死んでいるようだ」北海道稚内市の国道で雪に埋もれた車 助手席に70代男性の遺体 車のマフラーは雪で埋没 Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
+      "keyChanges": [
+        "來源：Yahoo!ニュース（日本）"
+      ],
+      "impactScope": "關注 日本 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f970abfd9849",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "originalTitle": "What we know about US and Israel's latest strikes on Iran",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:00Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-8d5fd87067a0",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "originalTitle": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:00Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4df90e4aa2d1",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "originalTitle": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "BBC World News",
+      "sourceId": "src-gb-bbc",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+      "bannerImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:00Z",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "keyChanges": [
+        "來源：BBC World News（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-70922fa1d4f6",
+      "title": "First snowfall in London as Storm Eric brings New Year’s Day weather warnings - London Evening Standard",
+      "originalTitle": "First snowfall in London as Storm Eric brings New Year’s Day weather warnings - London Evening Standard",
+      "category": "國際焦點",
+      "riskLevel": "medium",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "London Evening Standard",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.standard.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlh3eVhKZDZOaXZFZ013SkxydGh4OUZWYkdWUkg2c0NVWGJUSUJ2V3RsR0dGMzd6ZmNUaUVRcXFRaFBPZUxnVHk2RmZWME1EcG5vcXlzTXJXV012MzRJTXNMWlZCQWRhdlNWVVFlc2dkMXR1OG9mRVhqSGJ2TjdKSVVXUDhET3N5Qnd5c2hKcw?oc=5",
+      "heatScore": 64,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "First snowfall in London as Storm Eric brings New Year’s Day weather warnings London Evening Standard UK weather: New warnings for ice and snow - with 15cm possible in places Sky News Storm Eric causes disruption across the West BBC UK snow forecast as weather maps show England blanketed on Sunday with 54 counties hit ",
+      "keyChanges": [
+        "來源：London Evening Standard（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-97ffb0c04987",
+      "title": "All the cancelled London flights to Middle East as Trump launches strikes on Iran - London Evening Standard",
+      "originalTitle": "All the cancelled London flights to Middle East as Trump launches strikes on Iran - London Evening Standard",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "GB",
+      "countryName": "英國",
+      "region": "歐洲",
+      "originalLanguage": "EN",
+      "sourceName": "London Evening Standard",
+      "sourceId": "src-gb-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.standard.co.uk&sz=64",
+      "bannerImage": "",
+      "version": "GB-FEED",
+      "publishedAt": "2027-01-02T13:17:00Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTFnaGlrVzhqRmY3WTZjZDBhODdzbzhWT1ZCYTRwMUhWT1lUbVU5dEV2NkVnbnlBeU1HaFo2R2ZOUGd6akxVaW01RDFmdGwyR3RnZ2RnY3FIcWJKc1JZVEJ4RGVwcl9nQlNzeGI2U1B6QzRiVldEVk5tRTc3dHNoYmxMV3RpaWJtOTZoVkFrWDRudE9tOHp1cFZhbHV2NHVDYV9hRlVBMTdUZUdxRHNwZE5R?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "GB",
+        "國際焦點"
+      ],
+      "aiSummary": "All the cancelled London flights to Middle East as Trump launches strikes on Iran London Evening Standard Is it safe to travel to the Middle East right now? Latest advice The Times Is it safe to travel to Dubai? Latest Middle East advice after Trump strikes Iran The Independent Britain advises against travel to Middle ",
+      "keyChanges": [
+        "來源：London Evening Standard（英國）"
+      ],
+      "impactScope": "關注 英國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-4d47a4fb0f94",
+      "title": "The U.S. and Israel have launched new strikes against Iran - NPR",
+      "originalTitle": "The U.S. and Israel have launched new strikes against Iran - NPR",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "NPR",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.npr.org&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:16:59Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zNTZwVzh2VUNCSjVmNm5tRFVUYzRXM2Z0a1Y4bVgwRlpSc19oZGtmd0MtcDZ0QnJmQVJRSUN4VjlRZUJlUDR3SEdBSzF3NmwxeTAxVThGbDA3ZVhPYjBTekVyZ3hZVmIzYU5XYWNScV9tVFVQ?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "The U.S. and Israel have launched new strikes against Iran NPR Iran retaliates across Middle East after US and Israel reignite war CNN Tehran retaliates with strikes across Middle East after US, Israel launch new strikes DW.com Return to War The New York Times Live updates: Iran launches retaliatory strikes after major",
+      "keyChanges": [
+        "來源：NPR（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-afadb69aa2f8",
+      "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress - The Washington Post",
+      "originalTitle": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress - The Washington Post",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "The Washington Post",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:16:59Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post Inside the Cuban military drone facility hit by US airstrikes CNN Cuba shows strike damage as U.S. intelligence offers cautious assessment NPR U.S. intelligence chiefs warn of Cuba's growing drone capabilities Axios Read what",
+      "keyChanges": [
+        "來源：The Washington Post（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-281544629aa0",
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
+      "originalTitle": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "community",
+      "countryCode": "US",
+      "countryName": "美國",
+      "region": "北美",
+      "originalLanguage": "EN",
+      "sourceName": "Politico",
+      "sourceId": "src-us-google",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=www.politico.com&sz=64",
+      "bannerImage": "",
+      "version": "US-FEED",
+      "publishedAt": "2027-01-02T13:16:59Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "US",
+        "國際焦點"
+      ],
+      "aiSummary": "Oil prices set to rise on renewed Iran strikes, analysts say Politico Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran CNBC NPR special coverage: Trump holds press conference on renewed Iran strikes NPR Trump’s Advisers Were Divided Over Renewed Attack WSJ Scoop: Trump, Eisenkot speak ahea",
+      "keyChanges": [
+        "來源：Politico（美國）"
+      ],
+      "impactScope": "關注 美國 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": false,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-f3e6bd10e221",
+      "title": "道路封閉",
+      "originalTitle": "道路封閉",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:16:53Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2027/roadClose/THB-Bobe_635_24235_43634_20270102170625.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "花蓮縣 秀林鄉 台14甲線 32K+782~41K+533。受損狀況/管制原因: 為防範合歡山夜間低溫道路結冰。",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-23096a01560c",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:16:52Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102180840_0001.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
+    {
+      "id": "cbl-0bb5aeba2559",
+      "title": "水庫放流",
+      "originalTitle": "水庫放流",
+      "category": "國際焦點",
+      "riskLevel": "low",
+      "sourceSector": "official",
+      "countryCode": "TW",
+      "countryName": "台灣",
+      "region": "亞太",
+      "originalLanguage": "ZH",
+      "sourceName": "NCDR 台灣國家災害防救中心示警",
+      "sourceId": "src-tw-ncdr",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=alerts.ncdr.nat.gov.tw&sz=64",
+      "bannerImage": "",
+      "version": "TW-FEED",
+      "publishedAt": "2027-01-02T13:16:50Z",
+      "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102201840_0001.cap",
+      "heatScore": 48,
+      "commentCount": 0,
+      "tags": [
+        "TW",
+        "國際焦點"
+      ],
+      "aiSummary": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+      "keyChanges": [
+        "來源：NCDR 台灣國家災害防救中心示警（台灣）"
+      ],
+      "impactScope": "關注 台灣 公開資訊與新聞之團隊。",
+      "migrationSteps": [
+        "前往官方原文查看完整細節。"
+      ],
+      "aiEnriched": true,
+      "diff": null,
+      "comments": []
+    },
     {
       "id": "cbl-1f06b168d3eb",
       "title": "2026 in LLMs: The year of tools in a loop",
